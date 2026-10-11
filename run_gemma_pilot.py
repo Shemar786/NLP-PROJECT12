@@ -45,12 +45,18 @@ def main(args):
     if args.self_test:self_test();return
     if args.limit<0:raise ValueError('limit must be nonnegative')
     if args.max_tokens<2:raise ValueError('max_tokens must include BOS and at least one content token')
-    from huggingface_hub import hf_hub_download,HfApi
+    from huggingface_hub import hf_hub_download
     from transformers import AutoTokenizer,AutoModelForCausalLM
     torch.set_num_threads(4)
     device='mps' if args.device=='auto' and torch.backends.mps.is_available() else 'cpu' if args.device=='auto' else args.device
     if device=='mps' and not torch.backends.mps.is_available():raise RuntimeError('MPS unavailable; choose CPU')
-    api=HfApi();mr=api.model_info('google/gemma-2-2b').sha;sr=api.model_info('google/gemma-scope-2b-pt-res').sha
+    mr='c5ebcd40d208330abc697524c919956e692655cf';sr='fd571b47c1c64851e9b1989792367b9babb4af63'
+    sae_local=None
+    if args.sae_dir:
+        sae_local=Path(args.sae_dir).resolve()
+        provenance=json.loads((sae_local/'download_manifest.json').read_text())
+        if provenance['repo']!='google/gemma-scope-2b-pt-res':raise ValueError('Unexpected SAE provenance')
+        sr=provenance['revision']
     if args.model_dir:
         # Optional official files downloaded through the licensed browser session.
         local=Path(args.model_dir).resolve()
@@ -77,7 +83,7 @@ def main(args):
     for layer in args.layers:
         if layer not in CHECKPOINTS:raise ValueError('Supported pilot layers: 5 12 19')
         folder=f'layer_{layer}/width_16k/{CHECKPOINTS[layer]}'
-        fn=hf_hub_download('google/gemma-scope-2b-pt-res',folder+'/params.npz',revision=sr)
+        fn=sae_local/folder/'params.npz' if sae_local else hf_hub_download('google/gemma-scope-2b-pt-res',folder+'/params.npz',revision=sr)
         with np.load(fn) as p:sae=JumpReLU({k:p[k] for k in p.files},device)
         assert sae.p['W_enc'].shape==(2304,16384)
         features=[];maxima=[];frequencies=[];last_features=[];residual_mean=[];residual_last=[];diagnostics=[];synchronize(device);start=time.perf_counter();captured=[]
@@ -127,4 +133,5 @@ if __name__=='__main__':
     p.add_argument('--layers',nargs='+',type=int,default=[5,12,19]);p.add_argument('--limit',type=int,default=5,help='per category per split; 0 for full dataset')
     p.add_argument('--max-tokens',type=int,default=128);p.add_argument('--seed',type=int,default=42)
     p.add_argument('--model-dir',help='Optional local directory of official licensed model files with download_manifest.json')
+    p.add_argument('--sae-dir',help='Optional local directory restored from the verified SAE release')
     main(p.parse_args())

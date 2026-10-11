@@ -115,6 +115,7 @@ def main(args):
             print('Completed layer',layer,flush=True)
     category_candidates=[(v['category']['validation_macro_f1'],layer,name) for layer,data in result['layers'].items() for name,v in data['representations'].items()]
     intensity_candidates=[(v['intensity']['validation_mae'],layer,name) for layer,data in result['layers'].items() for name,v in data['representations'].items()]
+    intensity_candidates.extend((data['intensity_ranked_mean']['validation_mae'],layer,'intensity_ranked_mean') for layer,data in result['layers'].items())
     result['validation_selected_category']=max(category_candidates,key=lambda x:x[0])
     result['validation_selected_intensity']=min(intensity_candidates,key=lambda x:x[0])
     result['status']='completed probes'

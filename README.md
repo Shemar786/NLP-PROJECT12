@@ -44,4 +44,20 @@ HF_HOME="$PWD/cache/huggingface" .venv/bin/hf auth login
 
 The official Gemma files occupy about 10.46 GB; loading converts weights to FP16. Start small and inspect diagnostics before scaling. The collector/probe helpers have synthetic checks, but real-weight results will only be reported after actual execution. Generation steering and blind human evaluation remain subsequent stages.
 
-The repository includes the original ESConv data archive and the official EmoTwiCS v1 archive. Model and SAE weights are stored in GitHub Release assets with checksum manifests and reassembly instructions. Runtime caches and credentials are not project artifacts. See `Dataset_References.md` for ESConv and both required EmoTwiCS citations. Dataset licenses apply to their respective data; no ownership claim is made over those datasets or pretrained models.
+The repository includes the original ESConv data archive and the official EmoTwiCS v1 archive. The acquired SAE weights are published in the `sae-weights-v1` release with a checksum manifest. Gemma 2 base model weights will be added after licensed access is enabled, using release assets and reassembly instructions. Runtime caches and credentials are not project artifacts. See `Dataset_References.md` for ESConv and both required EmoTwiCS citations. Dataset licenses apply to their respective data; no ownership claim is made over those datasets or pretrained models.
+
+## Restore the uploaded weights
+
+Download all five assets from the [SAE weights release](https://github.com/Shemar786/NLP-PROJECT12/releases/tag/sae-weights-v1) into a directory named `release_assets`. This release contains all three actual 302,131,416-byte pretrained checkpoints. Restore the original checkpoint layout and verify every byte count and SHA256 digest:
+
+```bash
+.venv/bin/python restore_release_weights.py --release-dir release_assets --manifest SAE_Weights_Manifest.json --output weights
+```
+
+When the licensed Gemma base files are available locally, use both restored directories without downloading the SAE weights again:
+
+```bash
+.venv/bin/python run_gemma_pilot.py --model-dir weights/google--gemma-2-2b --sae-dir weights/google--gemma-scope-2b-pt-res --device auto --layers 12 --limit 1
+```
+
+The restoration utility also supports ordered multipart assets for larger model files. It checks the combined digest before placing a complete file at its destination.
