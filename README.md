@@ -1,0 +1,47 @@
+# Understanding and Steering Emotion Representations for Empathetic LLMs
+
+Project by Jin Jon and Shemar Stewart.
+
+The study retains the proposal's two questions: how emotion category and intensity are represented internally, and whether steering those representations improves empathy and response quality.
+
+## Progress report
+
+`NLP_Project_Progress_Report.tex` is a standalone LaTeX document with task definition, finalized dataset details, measured initial results, methodology, the final experimental plan, and references. It compiles with standard LaTeX packages. Both task datasets have been downloaded and audited. Licensed Gemma activation collection is the next experimental milestone; the report distinguishes completed lexical baselines from planned representation and steering experiments.
+
+## Local experiments
+
+The completed runs used an Apple M2 Pro MacBook with 16 GB memory and CPU execution. PyTorch reported MPS unavailable in that runtime. ESConv has five split seeds; EmoTwiCS preserves the release's temporal test split and a training-only validation holdout. Emotion-category targets and intensity/arousal targets remain specific to each corpus.
+
+- `run_baselines.py`: ESConv audit, lexical baselines, ablations, bootstrap diagnostics.
+- `run_emotwics.py`: Dutch turn-level multilabel cluster and arousal baselines.
+- `run_gemma_pilot.py`: official Gemma/Gemma Scope residual and SAE collector, hook checks, reconstruction, truncation, memory, throughput.
+- `run_representation_probes.py`: training-only feature screening and validation-selected residual/SAE probes with a matched lexical reference.
+- `prepare_data.py`: pinned ESConv restoration and validation/extraction of the official licensed EmoTwiCS archive.
+- `methodology.md`: full experimental protocol.
+- `Experiment_Artifacts.zip`: aggregate results, frozen split IDs, predictions, plots, data manifests, and original dataset license/readme files.
+
+To reproduce on Apple Silicon with Python 3.13:
+
+```bash
+unzip Experiment_Artifacts.zip
+unzip ESConv_Release.zip
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-lock.txt
+.venv/bin/python prepare_data.py --emotwics-archive "$PWD/EmoTwiCS_v1.zip"
+.venv/bin/python run_baselines.py
+.venv/bin/python run_emotwics.py
+```
+
+Obtain EmoTwiCS through [Ghent University's official access form](https://lt3.ugent.be/resources/emotwics/). The preparation utility checks release hashes. For Gemma, accept the [official model license](https://huggingface.co/google/gemma-2-2b), authenticate the local Hugging Face CLI privately, then run:
+
+```bash
+HF_HOME="$PWD/cache/huggingface" .venv/bin/hf auth login
+.venv/bin/python run_gemma_pilot.py --self-test
+.venv/bin/python run_gemma_pilot.py --device auto --layers 12 --limit 1
+.venv/bin/python run_gemma_pilot.py --device auto --layers 5 12 19 --limit 5
+.venv/bin/python run_representation_probes.py
+```
+
+The official Gemma files occupy about 10.46 GB; loading converts weights to FP16. Start small and inspect diagnostics before scaling. The collector/probe helpers have synthetic checks, but real-weight results will only be reported after actual execution. Generation steering and blind human evaluation remain subsequent stages.
+
+The repository includes the original ESConv data archive and the official EmoTwiCS v1 archive. Model and SAE weights are stored in GitHub Release assets with checksum manifests and reassembly instructions. Runtime caches and credentials are not project artifacts. See `Dataset_References.md` for ESConv and both required EmoTwiCS citations. Dataset licenses apply to their respective data; no ownership claim is made over those datasets or pretrained models.

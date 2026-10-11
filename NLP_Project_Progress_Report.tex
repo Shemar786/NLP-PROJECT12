@@ -1,0 +1,154 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{amsmath,booktabs,array,tabularx}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{5pt}
+\hypersetup{pdftitle={Understanding and Steering Emotion Representations for Empathetic LLMs: Project Progress Report},pdfauthor={Jin Jon and Shemar Stewart}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Understanding and Steering Emotion Representations\\for Empathetic LLMs}\par\vspace{5pt}
+{\large Project Progress Report}\par\vspace{5pt}
+Jin Jon \quad Shemar Stewart\\
+\href{mailto:hjon@wm.edu}{hjon@wm.edu} \quad \href{mailto:sjstewart@wm.edu}{sjstewart@wm.edu}\\
+October 10, 2026
+\end{center}
+
+\section{Task Definition and Motivation}
+Understanding a user's emotional state is an important capability for conversational systems that aim to provide empathetic and appropriate responses. Large language models (LLMs) can recognize affective states from textual conversations \cite{feng2024}, but recognizing an emotion category does not fully describe the user's needs. Even within one category, emotional intensity varies and may require different levels of acknowledgment, reassurance, or support.
+
+This project investigates how emotion category and intensity are represented internally in LLMs and whether those representations can improve empathetic response generation. Sparse autoencoders (SAEs) provide a feature space for analyzing the residual stream. The second stage intervenes on selected features through activation steering. The proposal's emotional-support and customer-service domains are retained through ESConv and EmoTwiCS.
+
+\textbf{Example input and expected outputs.} An illustrative input is ``I am afraid I will lose my job.'' The expected outputs are an emotion-category prediction, an intensity estimate, and a response that acknowledges the concern and offers context-appropriate support. For example, a supportive response could ask what happened at work and help the user consider a practical next step. The sentence alone does not supply a ground-truth intensity score; the experiment uses each corpus's annotations. A Dutch customer-service input is evaluated in Dutch with its native multilabel emotion inventory.
+
+\subsection*{Research Questions and Hypotheses}
+\textbf{RQ1.} How are emotion category and intensity represented within the internal representations of LLMs?
+
+\textbf{RQ2.} Can steering emotion-related representations enhance empathetic behavior, and does increased empathy lead to better response quality?
+
+\textbf{H1.} LLMs encode identifiable internal representations of emotion category and intensity. Specific internal features are expected to exhibit selective activation for different emotion categories, while a subset of features will show systematic correlations with emotional intensity even within the same emotion category.
+
+\textbf{H2.} Enhancing emotion-aware and empathetic behavior leads to better response quality. Steering emotion-related representations is expected to produce responses that better reflect the user's emotional state, and such increases in empathy are expected to translate into more appropriate and helpful responses.
+
+\textbf{Changes since the proposal.} No proposal feedback was supplied, and the research questions, hypotheses, corpora, and two-stage design are unchanged. Implementation details are now fixed: the local study targets Gemma 2 2B base with matching Gemma Scope SAEs; dataset-specific targets and splits are explicit; and lexical baselines precede representation analysis. The ESConv pilot excludes four very rare categories without merging them. EmoTwiCS arousal is treated as a separate intensity proxy. Both corpora have been obtained and evaluated with initial CPU baselines. These results do not yet establish either hypothesis.
+
+\newpage
+\section{Dataset Details}
+\subsection*{ESConv: Emotional Support}
+ESConv accompanies Liu et al.'s emotional-support dialogue study \cite{liu2021}. The official JSON release contains 1,300 conversations. The downloaded file is pinned to repository commit \texttt{f262d062ad74cb39b17ea476facc81568ddcba24}; its SHA256 is recorded in the reproducibility manifest. The release is used under CC BY-NC 4.0 for academic research.
+
+One example comprises the pre-chat situation description and consecutive initial seeker messages before the first supporter reply. Targets are the pre-chat emotion category and initial emotional intensity on a 1--5 scale. Supporter replies, final intensity, and post-chat ratings are excluded from predictors. Exact lowercased, whitespace-normalized duplicate inputs are removed before splitting, leaving 1,297 unique examples. Requiring at least 20 examples per category leaves 1,281 pilot conversations: anxiety 354, depression 334, sadness 306, anger 111, fear 94, shame 42, and disgust 40. Nervousness (13), pain (1), jealousy (1), and guilt (1) remain outside this category pilot.
+
+All 1,281 retained examples have valid initial intensity labels. Counts at scores 1--5 are 2, 37, 262, 561, and 419; 76.5\% have scores 4 or 5. The mean is 4.060. Low-intensity cases therefore provide limited statistical support. In 673 conversations the supporter speaks first, so the primary input contains only the situation description. Situation descriptions are research metadata and may be unavailable in a deployed chat.
+
+Conversation splits are stratified by category at 70/15/15, with seed 42 as the primary split and seeds 43--46 for sensitivity. The primary partition contains 896 training, 192 validation, and 193 test examples. IDs are frozen across methods. Exact-input deduplication does not guarantee participant or near-duplicate independence; the release does not provide participant identifiers for grouping in this pilot.
+
+\subsection*{EmoTwiCS: Dutch Customer Service}
+EmoTwiCS models emotions in Dutch Twitter customer-service conversations \cite{labat2024,labat2022}. Version 1 was downloaded from Ghent University's official access form under CC BY-NC-SA 4.0. The archive checksum and full-corpus checksum are recorded. Its 9,489 conversations involve 11 companies and provide 12,715 annotated customer turns. The release supplies 28 fine-grained emotion labels, nine emotion clusters, and five-point valence, arousal, and dominance scores. The initial pilot predicts the nine native clusters as multilabel targets and arousal as a numeric target.
+
+Each input concatenates the tweets within one customer turn. It includes no future operator reply. All customer turns pass annotation, nonempty-text, and dimensional-range checks. The native cluster counts are Neutral 6,583; Annoyance 3,307; Gratitude 1,217; Joy 699; Anger 693; Disappointment 472; Desire 370; Nervousness 177; and Relief 113. Counts may sum above the number of turns because labels are multilabel. Arousal counts at scores 1--5 are 11, 251, 7,976, 3,967, and 510.
+
+The official date/time split is preserved: 7,587 training and 1,902 test conversations. Holding out 20\% of official training conversations for validation with seed 42 produces the partitions below. Split files match the full corpus exactly and conversation IDs are disjoint. Customer identities are anonymized, so participant independence cannot be established. There are 21 distinct normalized texts shared by training and test and five shared by validation and test; a sensitivity analysis excludes all 25 affected test turns. The primary study keeps Dutch inputs and does not pool arousal with ESConv intensity.
+
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+EmoTwiCS partition & Training & Validation & Test\\\midrule
+Conversations & 6,069 & 1,518 & 1,902\\
+Customer turns & 8,205 & 2,067 & 2,443\\\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\section{Methodology}
+\subsection*{Completed Dataset and Lexical Pilot}
+The ESConv category baseline uses sublinear word unigram/bigram TF-IDF, minimum document frequency 2, and a 20,000-feature cap. Class-balanced logistic regression selects $C\in\{0.1,1,10\}$ by validation Macro-F1. Situation-only, opening-only, and fixed emotion-lexicon masking variants examine input availability and lexical dependence. Ridge regression predicts initial intensity; $\alpha\in\{0.1,1,10,100\}$ is selected by validation mean absolute error (MAE), with predictions clipped to $[1,5]$. Training majority, mean, and median predictors provide constant references. The median reference was added after the first pilot without retuning the regression.
+
+For EmoTwiCS, character 3--5 gram TF-IDF preserves Dutch spelling information with minimum document frequency 2 and a 30,000-feature cap. Nine independent balanced binary logistic regressions predict emotion clusters. Validation chooses $C$ from the same grid and a per-label threshold from $\{0.2,0.35,0.5,0.65,0.8\}$. Ridge predicts arousal using the same $\alpha$ grid and clipping. Training label prevalence, mean, and median provide references. Vocabulary fitting, model estimation, and normalization use training examples only.
+
+ESConv category evaluation uses Macro-F1 and unweighted average recall (UAR). EmoTwiCS uses multilabel Macro-F1, Micro-F1, macro recall, and exact match. Intensity/arousal evaluation uses Pearson $r$, concordance correlation coefficient (CCC), and MAE. Pearson is undefined for constant predictions. ESConv reports mean and sample standard deviation across five overlapping split seeds; this measures split sensitivity. Primary-seed intervals use 1,000 conversation bootstrap samples. EmoTwiCS bootstraps entire test conversations, retaining their customer turns, to respect within-conversation dependence.
+
+\subsection*{Stage 1: Emotion Representations}
+The representation study targets \texttt{google/gemma-2-2b} base \cite{gemma2024} and matching Gemma Scope residual-stream SAEs \cite{lieberum2024}. Zero-indexed layers 5, 12, and 19 use 16,384-feature JumpReLU checkpoints with released average active-feature counts approximately 68, 82, and 73. Model inference uses FP16 and SAE arithmetic FP32, batch size one, and an initial 128-token limit. The layer-12 checkpoint has been downloaded and its parameter shapes, finite values, and decoder norms verified. Real Gemma activation collection remains dependent on licensed model access.
+
+Residual-post hooks collect decoder-block outputs and compare the first hooked output with the next block's input to verify alignment. Diagnostics record truncation, active-feature count, residual norm, relative squared reconstruction error, process peak memory, elapsed time, and throughput. BOS is excluded from pooling. Residual mean/last vectors and SAE mean/max/nonzero-frequency/last vectors are saved. Gemma Scope encoding uses $z=\operatorname{ReLU}(xW_{\rm enc}+b_{\rm enc})\odot\mathbf{1}[xW_{\rm enc}+b_{\rm enc}>\theta]$, without subtracting decoder bias before encoding.
+
+Training-only category ranking and category/length/emotion-word-adjusted intensity associations precede feature selection. Validation selects regularization, feature count, and layer; test outcomes are reserved for evaluation. Residual probes and lexical baselines use identical examples. False-discovery correction, validation sign stability, category-preserving permutations, topic checks, and inspection of activating contexts will qualify feature interpretation. A successful probe alone does not establish a causal emotion representation.
+
+\subsection*{Stage 2: Steering and Response Quality}
+At a validation-selected layer, intervention preserves reconstruction error by adding $(z'_j-z_j)W_{{\rm dec},j}$ to the residual stream. Selected category/intensity features are amplified or suppressed; suppressed targets are bounded at zero. Strengths in training activation-standard-deviation units are chosen on validation. Fixed prompts, decoding, and token budgets compare unsteered, selected-feature, matched random-feature, and explicit-label responses. Base-model response coherence must first pass a fixed training-only few-shot pilot. Blind human comparisons assess empathy, appropriateness, helpfulness, and coherence separately; stronger emotional wording alone is insufficient evidence for H2.
+
+\newpage
+\section{Initial Results}
+All reported results were measured on the MacBook's Apple M2 Pro CPU with 16 GB unified memory. The local PyTorch session reports MPS unavailable. ESConv's five-split baseline run took approximately six seconds after initialization; the EmoTwiCS pipeline took 11.9 seconds. No Gemma representation, steering, or human-evaluation result is included at this stage.
+
+\subsection*{ESConv Proof of Concept}
+\begin{center}\small
+\begin{tabular}{lrr}\toprule
+Category input/reference & Macro-F1 & UAR\\\midrule
+Training majority & 0.062 (0.000) & 0.143 (0.000)\\
+Situation and opening & 0.356 (0.022) & 0.369 (0.039)\\
+Situation only & 0.340 (0.032) & 0.356 (0.023)\\
+Opening only & 0.123 (0.007) & 0.216 (0.034)\\
+Emotion words masked & 0.285 (0.018) & 0.302 (0.029)\\\bottomrule
+\end{tabular}
+\end{center}
+Values are five-split mean (sample SD). The combined input exceeds the majority reference, while masking lowers Macro-F1 by 0.071. Signal survives removal of the fixed lexicon, but remaining synonyms and topic information may still explain prediction. The opening-only result is limited by 673 empty inputs. Primary-seed combined Macro-F1 is 0.387, with a bootstrap 95\% interval of $[0.319,0.455]$. Anger recall is 0.706; disgust and shame have only six primary test examples each. These findings motivate lexical and topic controls in representation analysis.
+
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+ESConv intensity predictor & Pearson $r$ & CCC & MAE\\\midrule
+Training mean & Undefined & 0.000 & 0.634 (0.038)\\
+Training median & Undefined & 0.000 & 0.616 (0.032)\\
+TF-IDF Ridge & 0.174 (0.026) & 0.025 (0.019) & 0.631 (0.037)\\\bottomrule
+\end{tabular}
+\end{center}
+Ridge has weak correlation and low concordance, and its MAE is worse than the training-median reference. Primary-seed CCC is 0.035 with interval $[0.010,0.061]$; pooled within-category-demeaned correlation is 0.177. The pilot therefore shows no convincing absolute intensity-accuracy improvement and highlights the need for calibration and category-controlled analysis.
+
+\subsection*{EmoTwiCS Proof of Concept}
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+Cluster predictor & Macro-F1 & Micro-F1 & Macro recall & Exact match\\\midrule
+Training prevalence & 0.075 & 0.496 & 0.111 & 0.514\\
+Character TF-IDF & 0.458 & 0.657 & 0.508 & 0.481\\\bottomrule
+\end{tabular}\par\vspace{5pt}
+\begin{tabular}{lrrr}\toprule
+Arousal predictor & Pearson $r$ & CCC & MAE\\\midrule
+Training mean & Undefined & 0.000 & 0.523\\
+Training median & Undefined & 0.000 & 0.412\\
+Character TF-IDF Ridge & 0.474 & 0.395 & 0.407\\\bottomrule
+\end{tabular}
+\end{center}
+The selected cluster model uses $C=10$ and Ridge uses $\alpha=1$. Conversation-bootstrap intervals are $[0.429,0.486]$ for cluster Macro-F1 and $[0.360,0.426]$ for arousal CCC. Gratitude F1 is 0.909, whereas Nervousness and Relief F1 are 0.149 and 0.235, with 36 and 21 positive test turns respectively. The lexical model improves minority-sensitive metrics while exact match is below the prevalence reference, which mainly predicts Neutral. Arousal MAE improves only slightly over the median reference. Excluding overlapping test texts leaves Macro-F1 0.457 and CCC 0.390. These are turn-level lexical findings; they do not establish trajectory modeling, SAE selectivity, or cross-corpus comparability.
+
+\newpage
+\section{Finalized Plan}
+The corpora, native targets, release versions, and conversation splits are finalized for the initial study. The next milestone is a real-weight Gemma technical pilot, followed by representation analysis and controlled response steering. The original research questions and hypotheses remain the basis of the final evaluation.
+
+\begin{tabularx}{\textwidth}{@{}p{1.35in}X@{}}\toprule
+Stage & Deliverable and completion criterion\\\midrule
+Access and technical pilot & Complete licensed Gemma access and local download. Run layer 12 on a small balanced subset; verify hook alignment, finite values, reconstruction, truncation, memory, and throughput before scaling. Both corpora are already downloaded and audited.\\
+Representation analysis & Compare layers 5, 12, and 19 with residual and SAE probes on frozen splits. Select features using training/validation only. Report category and intensity metrics, category-adjusted stability, lexical/length/topic controls, and permutation checks. Repeat the technical collection and native-label evaluation for Dutch EmoTwiCS.\\
+Steering and evaluation & Establish coherent unsteered responses and a 20-conversation validation pilot. Freeze feature sets, intervention strength, prompt, and decoding. Generate matched unsteered, selected-feature, random-feature, and explicit-label responses for 100 ESConv test conversations, subject to actual stratum support. Obtain at least two blind raters per comparison.\\
+Final report & Report both research questions with paired effect sizes, bootstrap uncertainty, win/tie/loss counts, agreement, neutral or failed interventions, domain/language limits, and reproducibility details. Distinguish observed empathy--quality association from causal claims.\\\bottomrule
+\end{tabularx}
+
+Human evaluation will randomize response order and use separate 1--5 empathy, appropriateness, helpfulness, and coherence rubrics. Low-intensity ESConv cases and rare Dutch emotions constrain subgroup claims. Automated support-strategy and emotion-consistency measures are secondary proxies and must be checked against human judgments. Any instruction-tuned comparison requires a separate check that base-model SAEs remain appropriate for its activations.
+
+The experiment package records dataset hashes, model/SAE revisions when collected, dependency versions, source code, split IDs, per-example predictions, and aggregate metrics. Future choices will use validation rather than the existing test results. The main scientific uncertainty is whether emotion-associated features improve generated support \cite{arad2025}; frozen intervention settings, matched controls, and distinct response-quality outcomes test that uncertainty. Both hypotheses remain open until these experiments are completed.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{liu2021} S. Liu et al. (2021). Towards Emotional Support Dialog Systems. \emph{ACL-IJCNLP}, 3469--3483. \url{https://aclanthology.org/2021.acl-long.269/}
+\bibitem{labat2024} S. Labat, T. Demeester, and V. Hoste (2024). EmoTwiCS: a corpus for modelling emotion trajectories in Dutch customer service dialogues on Twitter. \emph{Language Resources and Evaluation}, 58, 505--546. \url{https://doi.org/10.1007/s10579-023-09700-0}
+\bibitem{labat2022} S. Labat, A. Hadifar, T. Demeester, and V. Hoste (2022). An Emotional Journey: Detecting Emotion Trajectories in Dutch Customer Service Dialogues. \emph{W-NUT}, 106--112. \url{https://aclanthology.org/2022.wnut-1.12/}
+\bibitem{gemma2024} Gemma Team et al. (2024). Gemma 2: Improving Open Language Models at a Practical Size. arXiv:2408.00118. \url{https://arxiv.org/abs/2408.00118}
+\bibitem{lieberum2024} T. Lieberum et al. (2024). Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2. \emph{BlackboxNLP}, 278--300. \url{https://arxiv.org/abs/2408.05147}
+\bibitem{feng2024} S. Feng et al. (2024). Affect Recognition in Conversations Using Large Language Models. \emph{SIGDIAL}, 259--273. \url{https://aclanthology.org/2024.sigdial-1.23/}
+\bibitem{arad2025} D. Arad, A. Mueller, and Y. Belinkov (2025). SAEs Are Good for Steering If You Select the Right Features. \emph{EMNLP}, 10241--10259. \url{https://aclanthology.org/2025.emnlp-main.519/}
+\end{thebibliography}\endgroup
+\end{document}
