@@ -1,0 +1,36 @@
+{
+  "alpha": {
+    "none": 0.0,
+    "prompt_gt": 0.0,
+    "category_oracle": 2.0,
+    "category_predicted": 2.0,
+    "intensity": -2.0,
+    "combined": -2.0,
+    "shuffled_label": 2.0,
+    "random": 2.0
+  },
+  "selection": {
+    "category_oracle": {
+      "composite": 2.9333333333333336,
+      "guards_passed": true
+    },
+    "category_predicted": {
+      "composite": 2.95,
+      "guards_passed": true
+    },
+    "intensity": {
+      "composite": 2.9833333333333334,
+      "guards_passed": true
+    },
+    "combined": {
+      "composite": 3.05,
+      "guards_passed": true
+    }
+  },
+  "rule": "max validation composite; coherence >= none - 0.5; words within 0.5-2x none",
+  "baseline": {
+    "coherence": 5.0,
+    "words": 19.85
+  },
+  "n_validation_conversations": 20
+}

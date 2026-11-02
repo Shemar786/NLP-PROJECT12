@@ -1,0 +1,42 @@
+{
+  "raw_conversations": 1300,
+  "unique_inputs": 1297,
+  "retained_conversations": 1281,
+  "rare_categories_excluded": {
+    "nervousness": 13,
+    "pain": 1,
+    "jealousy": 1,
+    "guilt": 1
+  },
+  "exact_duplicate_inputs_removed": 3,
+  "removed_ids": [
+    17,
+    159,
+    438
+  ],
+  "empty_inputs": 0,
+  "invalid_intensity": 0,
+  "valid_initial_intensity": 1281,
+  "emotion_counts": {
+    "anxiety": 354,
+    "anger": 111,
+    "fear": 94,
+    "depression": 334,
+    "sadness": 306,
+    "disgust": 40,
+    "shame": 42
+  },
+  "intensity_counts": {
+    "5": 419,
+    "4": 561,
+    "3": 262,
+    "2": 37,
+    "1": 2
+  },
+  "initial_intensity_mean": 4.060109289617486,
+  "initial_intensity_std": 0.8109186513418167,
+  "supporter_turns": 18376,
+  "seeker_turns": 19989,
+  "empty_openings": 673,
+  "word_length_median": 20.0
+}

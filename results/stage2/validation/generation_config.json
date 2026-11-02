@@ -1,0 +1,298 @@
+{
+  "layer": 17,
+  "pooling": "sae_max",
+  "sae": {
+    "repo": "google/gemma-scope-2b-pt-res",
+    "revision": "fd571b47c1c64851e9b1989792367b9babb4af63",
+    "folder": "layer_17/width_16k/average_l0_77",
+    "width": 16384
+  },
+  "model": {
+    "repo": "google/gemma-2-2b",
+    "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+    "dtype": "float16",
+    "device": "cuda"
+  },
+  "k": 8,
+  "unit_name": "active_mean",
+  "unit": "training mean SAE activation when active",
+  "decoder_row_norm": {
+    "min": 0.9999998211860657,
+    "max": 1.0000001192092896,
+    "mean": 1.0
+  },
+  "probe": {
+    "k": 128,
+    "C": 0.1,
+    "validation": {
+      "macro_f1": 0.375466548192534,
+      "uar": 0.39434354299554114
+    },
+    "test": {
+      "macro_f1": 0.3823028605101854,
+      "uar": 0.454519082995517
+    }
+  },
+  "decoding": {
+    "greedy": true,
+    "max_new_tokens": 80,
+    "repetition_penalty": 1.1,
+    "stop": "first newline"
+  },
+  "plan": [
+    [
+      "none",
+      0.0
+    ],
+    [
+      "prompt_gt",
+      0.0
+    ],
+    [
+      "category_oracle",
+      -10.0
+    ],
+    [
+      "category_oracle",
+      -5.0
+    ],
+    [
+      "category_oracle",
+      -2.0
+    ],
+    [
+      "category_oracle",
+      2.0
+    ],
+    [
+      "category_oracle",
+      5.0
+    ],
+    [
+      "category_oracle",
+      10.0
+    ],
+    [
+      "category_predicted",
+      -10.0
+    ],
+    [
+      "category_predicted",
+      -5.0
+    ],
+    [
+      "category_predicted",
+      -2.0
+    ],
+    [
+      "category_predicted",
+      2.0
+    ],
+    [
+      "category_predicted",
+      5.0
+    ],
+    [
+      "category_predicted",
+      10.0
+    ],
+    [
+      "intensity",
+      -10.0
+    ],
+    [
+      "intensity",
+      -5.0
+    ],
+    [
+      "intensity",
+      -2.0
+    ],
+    [
+      "intensity",
+      2.0
+    ],
+    [
+      "intensity",
+      5.0
+    ],
+    [
+      "intensity",
+      10.0
+    ],
+    [
+      "combined",
+      -10.0
+    ],
+    [
+      "combined",
+      -5.0
+    ],
+    [
+      "combined",
+      -2.0
+    ],
+    [
+      "combined",
+      2.0
+    ],
+    [
+      "combined",
+      5.0
+    ],
+    [
+      "combined",
+      10.0
+    ],
+    [
+      "shuffled_label",
+      -10.0
+    ],
+    [
+      "shuffled_label",
+      -5.0
+    ],
+    [
+      "shuffled_label",
+      -2.0
+    ],
+    [
+      "shuffled_label",
+      2.0
+    ],
+    [
+      "shuffled_label",
+      5.0
+    ],
+    [
+      "shuffled_label",
+      10.0
+    ],
+    [
+      "random_0",
+      -10.0
+    ],
+    [
+      "random_1",
+      -10.0
+    ],
+    [
+      "random_2",
+      -10.0
+    ],
+    [
+      "random_3",
+      -10.0
+    ],
+    [
+      "random_4",
+      -10.0
+    ],
+    [
+      "random_0",
+      -5.0
+    ],
+    [
+      "random_1",
+      -5.0
+    ],
+    [
+      "random_2",
+      -5.0
+    ],
+    [
+      "random_3",
+      -5.0
+    ],
+    [
+      "random_4",
+      -5.0
+    ],
+    [
+      "random_0",
+      -2.0
+    ],
+    [
+      "random_1",
+      -2.0
+    ],
+    [
+      "random_2",
+      -2.0
+    ],
+    [
+      "random_3",
+      -2.0
+    ],
+    [
+      "random_4",
+      -2.0
+    ],
+    [
+      "random_0",
+      2.0
+    ],
+    [
+      "random_1",
+      2.0
+    ],
+    [
+      "random_2",
+      2.0
+    ],
+    [
+      "random_3",
+      2.0
+    ],
+    [
+      "random_4",
+      2.0
+    ],
+    [
+      "random_0",
+      5.0
+    ],
+    [
+      "random_1",
+      5.0
+    ],
+    [
+      "random_2",
+      5.0
+    ],
+    [
+      "random_3",
+      5.0
+    ],
+    [
+      "random_4",
+      5.0
+    ],
+    [
+      "random_0",
+      10.0
+    ],
+    [
+      "random_1",
+      10.0
+    ],
+    [
+      "random_2",
+      10.0
+    ],
+    [
+      "random_3",
+      10.0
+    ],
+    [
+      "random_4",
+      10.0
+    ]
+  ],
+  "shots": [
+    "463",
+    "1290",
+    "1183"
+  ],
+  "header": "The following are conversations in which a caring supporter responds to a person who is going through a difficult time.\n\n"
+}

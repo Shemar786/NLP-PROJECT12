@@ -1,0 +1,6 @@
+data/
+Experimental_Artifacts/data/
+__pycache__/
+cache/
+*.npz
+*.npy

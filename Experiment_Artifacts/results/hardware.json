@@ -1,0 +1,9 @@
+{
+  "torch_version": "2.14.1",
+  "mps_built": true,
+  "mps_available": false,
+  "chip": "Apple M2 Pro",
+  "memory_gb": 16,
+  "cpu_cores": 10,
+  "gpu_cores": 16
+}

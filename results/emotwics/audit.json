@@ -1,0 +1,57 @@
+{
+  "raw_conversations": 9489,
+  "customer_turn_examples": 12715,
+  "skipped": {},
+  "company_conversation_counts": {
+    "NMBS": 1349,
+    "OrangeBENL": 1350,
+    "proximus": 627,
+    "Scarlet": 499,
+    "Telenet": 1353,
+    "TUIflyBelgium": 594,
+    "mobilevikingsBE": 937,
+    "delijn": 1413,
+    "BASE_nl": 881,
+    "BrusselsAirport": 240,
+    "FlyingBrussels": 246
+  },
+  "cluster_turn_counts": {
+    "Neutral": 6583,
+    "Disappointment": 472,
+    "Nervousness": 177,
+    "Annoyance": 3307,
+    "Joy": 699,
+    "Anger": 693,
+    "Gratitude": 1217,
+    "Desire": 370,
+    "Relief": 113
+  },
+  "arousal_turn_counts": {
+    "3": 7976,
+    "4": 3967,
+    "5": 510,
+    "2": 251,
+    "1": 11
+  },
+  "official_train_conversations": 7587,
+  "official_test_conversations": 1902,
+  "participant_ids_available": false,
+  "language": "Dutch",
+  "unit": "customer turn, tweet texts concatenated; no future/operator reply text",
+  "exact_normalized_text_overlap": {
+    "train_validation": 32,
+    "train_test": 21,
+    "validation_test": 5
+  },
+  "split_turn_counts": {
+    "train": 8205,
+    "validation": 2067,
+    "test": 2443
+  },
+  "split_conversation_counts": {
+    "train": 6069,
+    "validation": 1518,
+    "test": 1902
+  },
+  "seed": 42
+}

@@ -1,0 +1,49 @@
+{
+  "status": "official SAE checkpoint downloaded and parameter audit completed; no model activations evaluated",
+  "repo": "google/gemma-scope-2b-pt-res",
+  "revision": "fd571b47c1c64851e9b1989792367b9babb4af63",
+  "file": "layer_12/width_16k/average_l0_82/params.npz",
+  "sha256": "afae57c7fdfe6faace4b97d9fe9a184deb08bda8852a4c40b308cf6c72ed8384",
+  "bytes": 302131416,
+  "parameters": {
+    "W_dec": {
+      "shape": [
+        16384,
+        2304
+      ],
+      "dtype": "float32",
+      "finite": true
+    },
+    "W_enc": {
+      "shape": [
+        2304,
+        16384
+      ],
+      "dtype": "float32",
+      "finite": true
+    },
+    "b_dec": {
+      "shape": [
+        2304
+      ],
+      "dtype": "float32",
+      "finite": true
+    },
+    "b_enc": {
+      "shape": [
+        16384
+      ],
+      "dtype": "float32",
+      "finite": true
+    },
+    "threshold": {
+      "shape": [
+        16384
+      ],
+      "dtype": "float32",
+      "finite": true
+    }
+  },
+  "decoder_row_norm_min": 0.9999998211860657,
+  "decoder_row_norm_max": 1.0000001192092896
+}

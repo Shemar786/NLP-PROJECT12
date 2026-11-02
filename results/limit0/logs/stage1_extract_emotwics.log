@@ -1,0 +1,42 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.53it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.62it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.29it/s]
+emotwics 320/12715 examples 5s
+emotwics 640/12715 examples 10s
+emotwics 960/12715 examples 14s
+emotwics 1280/12715 examples 19s
+emotwics 1600/12715 examples 24s
+emotwics 1920/12715 examples 28s
+emotwics 2240/12715 examples 33s
+emotwics 2560/12715 examples 38s
+emotwics 2880/12715 examples 43s
+emotwics 3200/12715 examples 48s
+emotwics 3520/12715 examples 53s
+emotwics 3840/12715 examples 58s
+emotwics 4160/12715 examples 63s
+emotwics 4480/12715 examples 68s
+emotwics 4800/12715 examples 74s
+emotwics 5120/12715 examples 79s
+emotwics 5440/12715 examples 84s
+emotwics 5760/12715 examples 90s
+emotwics 6080/12715 examples 96s
+emotwics 6400/12715 examples 101s
+emotwics 6720/12715 examples 107s
+emotwics 7040/12715 examples 113s
+emotwics 7360/12715 examples 119s
+emotwics 7680/12715 examples 125s
+emotwics 8000/12715 examples 131s
+emotwics 8320/12715 examples 138s
+emotwics 8640/12715 examples 144s
+emotwics 8960/12715 examples 150s
+emotwics 9280/12715 examples 157s
+emotwics 9600/12715 examples 164s
+emotwics 9920/12715 examples 170s
+emotwics 10240/12715 examples 177s
+emotwics 10560/12715 examples 185s
+emotwics 10880/12715 examples 192s
+emotwics 11200/12715 examples 199s
+emotwics 11520/12715 examples 207s
+emotwics 11840/12715 examples 215s
+emotwics 12160/12715 examples 223s
+emotwics 12480/12715 examples 232s
+emotwics 12715/12715 examples 239s
+Saved results/limit0/stage1/emotwics

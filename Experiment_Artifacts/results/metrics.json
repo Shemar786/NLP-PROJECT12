@@ -1,0 +1,650 @@
+{
+  "audit": {
+    "raw_conversations": 1300,
+    "unique_inputs": 1297,
+    "retained_conversations": 1281,
+    "rare_categories_excluded": {
+      "nervousness": 13,
+      "pain": 1,
+      "jealousy": 1,
+      "guilt": 1
+    },
+    "exact_duplicate_inputs_removed": 3,
+    "removed_ids": [
+      17,
+      159,
+      438
+    ],
+    "empty_inputs": 0,
+    "invalid_intensity": 0,
+    "valid_initial_intensity": 1281,
+    "emotion_counts": {
+      "anxiety": 354,
+      "anger": 111,
+      "fear": 94,
+      "depression": 334,
+      "sadness": 306,
+      "disgust": 40,
+      "shame": 42
+    },
+    "intensity_counts": {
+      "5": 419,
+      "4": 561,
+      "3": 262,
+      "2": 37,
+      "1": 2
+    },
+    "initial_intensity_mean": 4.060109289617486,
+    "initial_intensity_std": 0.8109186513418167,
+    "supporter_turns": 18376,
+    "seeker_turns": 19989,
+    "empty_openings": 673,
+    "word_length_median": 20.0
+  },
+  "results": [
+    {
+      "seed": 42,
+      "task": "category",
+      "variant": "majority",
+      "parameter": null,
+      "macro_f1": 0.062463851937536154,
+      "uar": 0.14285714285714285
+    },
+    {
+      "seed": 42,
+      "task": "category",
+      "variant": "combined",
+      "parameter": 0.1,
+      "macro_f1": 0.3871374745481194,
+      "uar": 0.43675147353627447
+    },
+    {
+      "seed": 42,
+      "task": "intensity",
+      "variant": "train_mean",
+      "parameter": null,
+      "pearson": null,
+      "ccc": -4.208384847970379e-32,
+      "mae": 0.6835908586232421
+    },
+    {
+      "seed": 42,
+      "task": "intensity",
+      "variant": "train_median",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.6580310880829016
+    },
+    {
+      "seed": 42,
+      "task": "intensity",
+      "variant": "ridge",
+      "parameter": 10.0,
+      "pearson": 0.17548770846376852,
+      "ccc": 0.03450695891548812,
+      "mae": 0.6763014437202681
+    },
+    {
+      "seed": 42,
+      "task": "category",
+      "variant": "situation",
+      "parameter": 1.0,
+      "macro_f1": 0.35744013596033336,
+      "uar": 0.3734217551755002
+    },
+    {
+      "seed": 42,
+      "task": "category",
+      "variant": "opening",
+      "parameter": 10.0,
+      "macro_f1": 0.12240325850928066,
+      "uar": 0.22520969740553223
+    },
+    {
+      "seed": 42,
+      "task": "category",
+      "variant": "masked",
+      "parameter": 1.0,
+      "macro_f1": 0.2862642189792462,
+      "uar": 0.3034915608755579
+    },
+    {
+      "seed": 43,
+      "task": "category",
+      "variant": "majority",
+      "parameter": null,
+      "macro_f1": 0.062463851937536154,
+      "uar": 0.14285714285714285
+    },
+    {
+      "seed": 43,
+      "task": "category",
+      "variant": "combined",
+      "parameter": 1.0,
+      "macro_f1": 0.3251063850794309,
+      "uar": 0.3373225232121834
+    },
+    {
+      "seed": 43,
+      "task": "intensity",
+      "variant": "train_mean",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 1.1280737228418975e-30,
+      "mae": 0.5895922002220578
+    },
+    {
+      "seed": 43,
+      "task": "intensity",
+      "variant": "train_median",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.5751295336787565
+    },
+    {
+      "seed": 43,
+      "task": "intensity",
+      "variant": "ridge",
+      "parameter": 100.0,
+      "pearson": 0.1688514501642544,
+      "ccc": 0.005302370725052862,
+      "mae": 0.5875134749904485
+    },
+    {
+      "seed": 43,
+      "task": "category",
+      "variant": "situation",
+      "parameter": 0.1,
+      "macro_f1": 0.3018714630096327,
+      "uar": 0.33396191326772257
+    },
+    {
+      "seed": 43,
+      "task": "category",
+      "variant": "opening",
+      "parameter": 10.0,
+      "macro_f1": 0.12327735243786297,
+      "uar": 0.24965236336080324
+    },
+    {
+      "seed": 43,
+      "task": "category",
+      "variant": "masked",
+      "parameter": 10.0,
+      "macro_f1": 0.25408336363918294,
+      "uar": 0.2562505968571003
+    },
+    {
+      "seed": 44,
+      "task": "category",
+      "variant": "majority",
+      "parameter": null,
+      "macro_f1": 0.062463851937536154,
+      "uar": 0.14285714285714285
+    },
+    {
+      "seed": 44,
+      "task": "category",
+      "variant": "combined",
+      "parameter": 1.0,
+      "macro_f1": 0.3547340828789923,
+      "uar": 0.36283974459348955
+    },
+    {
+      "seed": 44,
+      "task": "intensity",
+      "variant": "train_mean",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.6112081328645448
+    },
+    {
+      "seed": 44,
+      "task": "intensity",
+      "variant": "train_median",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.5958549222797928
+    },
+    {
+      "seed": 44,
+      "task": "intensity",
+      "variant": "ridge",
+      "parameter": 10.0,
+      "pearson": 0.2160249276364717,
+      "ccc": 0.045164115846339,
+      "mae": 0.6061544688164154
+    },
+    {
+      "seed": 44,
+      "task": "category",
+      "variant": "situation",
+      "parameter": 0.1,
+      "macro_f1": 0.30799772013809834,
+      "uar": 0.32658474017626377
+    },
+    {
+      "seed": 44,
+      "task": "category",
+      "variant": "opening",
+      "parameter": 1.0,
+      "macro_f1": 0.11608046076558298,
+      "uar": 0.16167228243954584
+    },
+    {
+      "seed": 44,
+      "task": "category",
+      "variant": "masked",
+      "parameter": 0.1,
+      "macro_f1": 0.29408900250008807,
+      "uar": 0.31537956245300053
+    },
+    {
+      "seed": 45,
+      "task": "category",
+      "variant": "majority",
+      "parameter": null,
+      "macro_f1": 0.062463851937536154,
+      "uar": 0.14285714285714285
+    },
+    {
+      "seed": 45,
+      "task": "category",
+      "variant": "combined",
+      "parameter": 10.0,
+      "macro_f1": 0.36365823902017524,
+      "uar": 0.3512852097360683
+    },
+    {
+      "seed": 45,
+      "task": "intensity",
+      "variant": "train_mean",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.6250809585492227
+    },
+    {
+      "seed": 45,
+      "task": "intensity",
+      "variant": "train_median",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.6217616580310881
+    },
+    {
+      "seed": 45,
+      "task": "intensity",
+      "variant": "ridge",
+      "parameter": 100.0,
+      "pearson": 0.14788843844332594,
+      "ccc": 0.004294808044164799,
+      "mae": 0.6233210598002885
+    },
+    {
+      "seed": 45,
+      "task": "category",
+      "variant": "situation",
+      "parameter": 1.0,
+      "macro_f1": 0.3614969897390385,
+      "uar": 0.37460978594336286
+    },
+    {
+      "seed": 45,
+      "task": "category",
+      "variant": "opening",
+      "parameter": 10.0,
+      "macro_f1": 0.11864663614819704,
+      "uar": 0.2045984384091801
+    },
+    {
+      "seed": 45,
+      "task": "category",
+      "variant": "masked",
+      "parameter": 0.1,
+      "macro_f1": 0.30221948967176093,
+      "uar": 0.33627681024100464
+    },
+    {
+      "seed": 46,
+      "task": "category",
+      "variant": "majority",
+      "parameter": null,
+      "macro_f1": 0.062463851937536154,
+      "uar": 0.14285714285714285
+    },
+    {
+      "seed": 46,
+      "task": "category",
+      "variant": "combined",
+      "parameter": 1.0,
+      "macro_f1": 0.35048734053664576,
+      "uar": 0.3570182082494834
+    },
+    {
+      "seed": 46,
+      "task": "intensity",
+      "variant": "train_mean",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 3.1662054116124727e-31,
+      "mae": 0.6612058197631383
+    },
+    {
+      "seed": 46,
+      "task": "intensity",
+      "variant": "train_median",
+      "parameter": null,
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.6269430051813472
+    },
+    {
+      "seed": 46,
+      "task": "intensity",
+      "variant": "ridge",
+      "parameter": 10.0,
+      "pearson": 0.16269445403933835,
+      "ccc": 0.036274417324396166,
+      "mae": 0.6610866135983119
+    },
+    {
+      "seed": 46,
+      "task": "category",
+      "variant": "situation",
+      "parameter": 1.0,
+      "macro_f1": 0.36968854133926904,
+      "uar": 0.36953042086399773
+    },
+    {
+      "seed": 46,
+      "task": "category",
+      "variant": "opening",
+      "parameter": 10.0,
+      "macro_f1": 0.13347676583695128,
+      "uar": 0.2369670960171508
+    },
+    {
+      "seed": 46,
+      "task": "category",
+      "variant": "masked",
+      "parameter": 1.0,
+      "macro_f1": 0.2870973355583794,
+      "uar": 0.30051862290810044
+    }
+  ],
+  "summary": {
+    "category": {
+      "combined": {
+        "macro_f1": {
+          "mean": 0.35622470441267273,
+          "std": 0.022440732436443143
+        },
+        "uar": {
+          "mean": 0.3690434318654998,
+          "std": 0.0390161541693493
+        }
+      },
+      "majority": {
+        "macro_f1": {
+          "mean": 0.062463851937536154,
+          "std": 0.0
+        },
+        "uar": {
+          "mean": 0.14285714285714285,
+          "std": 0.0
+        }
+      },
+      "masked": {
+        "macro_f1": {
+          "mean": 0.28475068206973153,
+          "std": 0.018307412868764708
+        },
+        "uar": {
+          "mean": 0.3023834306669528,
+          "std": 0.02937092284988355
+        }
+      },
+      "opening": {
+        "macro_f1": {
+          "mean": 0.12277689473957501,
+          "std": 0.0066479050730383965
+        },
+        "uar": {
+          "mean": 0.21561997552644244,
+          "std": 0.0344154529626469
+        }
+      },
+      "situation": {
+        "macro_f1": {
+          "mean": 0.3396989700372744,
+          "std": 0.032113729739792436
+        },
+        "uar": {
+          "mean": 0.35562172308536943,
+          "std": 0.023362005934884637
+        }
+      }
+    },
+    "intensity": {
+      "ridge": {
+        "pearson": {
+          "mean": 0.17418939574943176,
+          "std": 0.025516000114546283
+        },
+        "ccc": {
+          "mean": 0.025108534171088194,
+          "std": 0.018978468038409812
+        },
+        "mae": {
+          "mean": 0.6308754121851464,
+          "std": 0.037164135635476124
+        }
+      },
+      "train_mean": {
+        "pearson": null,
+        "ccc": {
+          "mean": 2.805220831046882e-31,
+          "std": 4.952541635381559e-31
+        },
+        "mae": {
+          "mean": 0.6341355940044412,
+          "std": 0.037981538766693204
+        }
+      },
+      "train_median": {
+        "pearson": null,
+        "ccc": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mae": {
+          "mean": 0.6155440414507771,
+          "std": 0.03160197032534073
+        }
+      }
+    }
+  },
+  "primary_seed42": {
+    "classification_report": {
+      "anger": {
+        "test_count": 17,
+        "recall": 0.7058823529411765
+      },
+      "anxiety": {
+        "test_count": 54,
+        "recall": 0.48148148148148145
+      },
+      "depression": {
+        "test_count": 50,
+        "recall": 0.52
+      },
+      "disgust": {
+        "test_count": 6,
+        "recall": 0.3333333333333333
+      },
+      "fear": {
+        "test_count": 14,
+        "recall": 0.35714285714285715
+      },
+      "sadness": {
+        "test_count": 46,
+        "recall": 0.32608695652173914
+      },
+      "shame": {
+        "test_count": 6,
+        "recall": 0.3333333333333333
+      }
+    },
+    "macro_f1_bootstrap_95": [
+      0.318900801576995,
+      0.4546339904208974
+    ],
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        5,
+        26,
+        3,
+        1,
+        13,
+        2,
+        4
+      ],
+      [
+        3,
+        10,
+        26,
+        2,
+        3,
+        5,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0,
+        0,
+        5,
+        2,
+        1
+      ],
+      [
+        6,
+        5,
+        7,
+        6,
+        3,
+        15,
+        4
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ]
+    ],
+    "labels": [
+      "anger",
+      "anxiety",
+      "depression",
+      "disgust",
+      "fear",
+      "sadness",
+      "shame"
+    ],
+    "split_sizes": {
+      "train": 896,
+      "validation": 192,
+      "test": 193
+    },
+    "within_emotion_intensity": {
+      "anger": {
+        "n": 17,
+        "pearson": 0.1421253062966029
+      },
+      "anxiety": {
+        "n": 54,
+        "pearson": -0.005482790030704315
+      },
+      "depression": {
+        "n": 50,
+        "pearson": 0.12853981182211294
+      },
+      "disgust": {
+        "n": 6,
+        "pearson": null
+      },
+      "fear": {
+        "n": 14,
+        "pearson": -0.057037758535922994
+      },
+      "sadness": {
+        "n": 46,
+        "pearson": 0.36508009754283466
+      },
+      "shame": {
+        "n": 6,
+        "pearson": null
+      }
+    },
+    "demeaned_within_emotion_pearson": 0.1766192320103191,
+    "intensity_test_n": 193,
+    "intensity_ccc_bootstrap_95": [
+      0.010201843581261293,
+      0.06068724153566961
+    ],
+    "emotion_intensity_anova": {
+      "F": 3.052828439235596,
+      "p": 0.005716670396063568
+    }
+  },
+  "runtime_seconds": 6.088005916913971,
+  "environment": {
+    "python": "3.13.2",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "device": "CPU"
+  },
+  "protocol": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "split": "70/15/15 stratified by emotion after exact duplicate input removal",
+    "input": "situation plus seeker turns before first supporter response",
+    "category_selection": "validation macro F1 over C 0.1 1 10; class balanced word 1-2gram TFIDF",
+    "regression_selection": "validation MAE over alpha 0.1 1 10 100; clipped 1-5",
+    "test_policy": "one evaluation per predeclared model and split; future selection may use validation only"
+  }
+}

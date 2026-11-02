@@ -1,0 +1,7 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.76it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.90it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.70it/s]
+esconv 320/1281 examples 5s
+esconv 640/1281 examples 10s
+esconv 960/1281 examples 15s
+esconv 1280/1281 examples 22s
+esconv 1281/1281 examples 22s
+Saved /data/hyojin/NLP-PROJECT12/results/stage1/esconv

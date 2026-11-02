@@ -1,0 +1,2 @@
+esconv layer 17 sae_max: 8755 active features
+{"intensity": 0, "category": 138, "both": 0, "none": 8617} -> results/limit0/stage1/esconv/features_layer17

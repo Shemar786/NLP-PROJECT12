@@ -1,0 +1,138 @@
+{
+  "status": "completed lexical baseline",
+  "seed": 42,
+  "labels": [
+    "Anger",
+    "Annoyance",
+    "Desire",
+    "Disappointment",
+    "Gratitude",
+    "Joy",
+    "Nervousness",
+    "Neutral",
+    "Relief"
+  ],
+  "category": {
+    "char_tfidf": {
+      "macro_f1": 0.45820942401037246,
+      "micro_f1": 0.657171581769437,
+      "macro_recall": 0.5076200349102516,
+      "exact_match": 0.48055669259107653
+    },
+    "train_prevalence_constant": {
+      "macro_f1": 0.07545582890270644,
+      "micro_f1": 0.4961485285403911,
+      "macro_recall": 0.1111111111111111,
+      "exact_match": 0.5141219811706917
+    },
+    "C": 10.0,
+    "validation_macro_f1": 0.4601403254360281,
+    "per_label": {
+      "Anger": {
+        "test_positive_turns": 130,
+        "f1": 0.34972677595628415,
+        "recall": 0.49230769230769234,
+        "threshold": 0.35
+      },
+      "Annoyance": {
+        "test_positive_turns": 601,
+        "f1": 0.5518518518518518,
+        "recall": 0.7437603993344426,
+        "threshold": 0.35
+      },
+      "Desire": {
+        "test_positive_turns": 69,
+        "f1": 0.3592814371257485,
+        "recall": 0.43478260869565216,
+        "threshold": 0.35
+      },
+      "Disappointment": {
+        "test_positive_turns": 99,
+        "f1": 0.3835616438356164,
+        "recall": 0.2828282828282828,
+        "threshold": 0.5
+      },
+      "Gratitude": {
+        "test_positive_turns": 265,
+        "f1": 0.9090909090909091,
+        "recall": 0.9056603773584906,
+        "threshold": 0.35
+      },
+      "Joy": {
+        "test_positive_turns": 143,
+        "f1": 0.3895131086142322,
+        "recall": 0.36363636363636365,
+        "threshold": 0.5
+      },
+      "Nervousness": {
+        "test_positive_turns": 36,
+        "f1": 0.14893617021276595,
+        "recall": 0.19444444444444445,
+        "threshold": 0.2
+      },
+      "Neutral": {
+        "test_positive_turns": 1256,
+        "f1": 0.7966288017588861,
+        "recall": 0.8654458598726115,
+        "threshold": 0.35
+      },
+      "Relief": {
+        "test_positive_turns": 21,
+        "f1": 0.23529411764705882,
+        "recall": 0.2857142857142857,
+        "threshold": 0.2
+      }
+    }
+  },
+  "arousal": {
+    "ridge": {
+      "pearson": 0.4738015108798357,
+      "ccc": 0.3952751519827841,
+      "mae": 0.407183081021428
+    },
+    "train_mean": {
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.5229990897895541
+    },
+    "train_median": {
+      "pearson": null,
+      "ccc": 0.0,
+      "mae": 0.41219811706917725
+    },
+    "alpha": 1.0
+  },
+  "elapsed_seconds": 11.905752416001633,
+  "vocabulary_size": 30000,
+  "limitations": [
+    "utterance-only text: no explicit trajectory modeling",
+    "arousal is not interchangeable with ESConv initial intensity",
+    "common anonymized utterances can overlap across conversation-disjoint splits",
+    "single official temporal test split; not directly comparable to published neural baselines"
+  ],
+  "unseen_text_sensitivity": {
+    "test_turns": 2418,
+    "category": {
+      "macro_f1": 0.4570177534605517,
+      "micro_f1": 0.6559431087030139,
+      "macro_recall": 0.5059931886078716,
+      "exact_match": 0.47973531844499584
+    },
+    "arousal": {
+      "pearson": 0.4685475116398642,
+      "ccc": 0.39017024642375325,
+      "mae": 0.40766043323835527
+    }
+  },
+  "conversation_bootstrap_95": {
+    "macro_f1": [
+      0.42874641243765377,
+      0.48551870846795386
+    ],
+    "arousal_ccc": [
+      0.3602144291013099,
+      0.4259295692209724
+    ],
+    "samples": 1000
+  }
+}

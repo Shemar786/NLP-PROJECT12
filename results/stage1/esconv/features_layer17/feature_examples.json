@@ -1,0 +1,4886 @@
+{
+  "74": [
+    {
+      "id": "1195",
+      "activation": 74.91471862792969,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "i have an exam coming up and i have not studied and its too late to cover the course work\nhello"
+    },
+    {
+      "id": "207",
+      "activation": 66.51063537597656,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I had five finals to complete and there wasn't much time to study for them. So, I was afraid I'd fail all of them.\n"
+    },
+    {
+      "id": "384",
+      "activation": 58.279022216796875,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "due to covid , all offline classes are closed in university. In online classes nobody teaching properly and we paid all fees for entire year.Our exams reaching very near.When we complained nobody taking care this .How we prepare and how to understand new syllabus\n"
+    },
+    {
+      "id": "694",
+      "activation": 54.159400939941406,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have an interview with little time to prepare and I'm feeling very stressed about this as I tend to get very nervous at interviews.\nHi there"
+    },
+    {
+      "id": "547",
+      "activation": 52.03763198852539,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have 6 finals that are coming up soon, and i need to do well in order to have a good GPA for medical school\nHello!"
+    },
+    {
+      "id": "588",
+      "activation": 48.711090087890625,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I studied really hard and failed my math test, i even got a tutor. worst day ever.\nhave you ever failed a test?"
+    },
+    {
+      "id": "802",
+      "activation": 48.418174743652344,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Nervous about a test in the future because I do not know if I am learning well enough because of lack of in-person teaching.\nhello\n anybody home?"
+    },
+    {
+      "id": "537",
+      "activation": 43.04975128173828,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "Have an essay due Monday and haven\u2019t even finished the lessons. I feel like I shouldn\u2019t be doing this degree\n"
+    }
+  ],
+  "193": [
+    {
+      "id": "1257",
+      "activation": 39.44551467895508,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "when i met myb coworkers in job and they have not done has we had agreed , i get bored and irritated the whole day with negative mood due to the dissapointment they did not met the requirements we had set to attain by set date aside\n"
+    },
+    {
+      "id": "1229",
+      "activation": 29.248075485229492,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 2.0,
+      "text": "I have a friend that has admitted that she was using heroin.  She got help and is now on suboxone.  However, I am not sure if she is really off the heroin.  I will talk to her and it is like she gets sleepy and nods off.  I have talked to her and she gets mad and denies and says I am not supporting her getting help and that this is why addicts go back to drugs because they are always accused.\nAre "
+    },
+    {
+      "id": "1128",
+      "activation": 24.680089950561523,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Quit job due to stress. Trying to find a good job that is remote and not soul numbing has been hard. I just want to be a stay at home person. I have anxiety about job search.\nHello, I am feeling pressured and anxious about jobs"
+    },
+    {
+      "id": "529",
+      "activation": 22.870464324951172,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 2.0,
+      "text": "school keeps dragging on and it's getting very tough to continue\nHi :)"
+    },
+    {
+      "id": "343",
+      "activation": 22.146289825439453,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "Have been stuck at home due to illness and am growing tired of it.\n"
+    },
+    {
+      "id": "1139",
+      "activation": 19.74878692626953,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I have a job that does not fulfill my goals for myself. I used to love my job but coronavirus has made it hard to enjoy. It is frequent that I have nothing to do and instead sit at my desk and think about all the other things I could do.\n"
+    },
+    {
+      "id": "891",
+      "activation": 19.142730712890625,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "The COVID-19 pandemic has caused me to be depressed.  I am sad because there is nowhere we can go.  We have to stay home and that is getting depressing.  My husband and I want to travel but we can't.  We are retired and feel as though our lives are being destroyed.\n"
+    },
+    {
+      "id": "139",
+      "activation": 17.40473747253418,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 3.0,
+      "text": "Quarantine keeps going on and on.\nI swear, I can't take these lockdowns anymore."
+    }
+  ],
+  "1004": [
+    {
+      "id": "695",
+      "activation": 41.33314514160156,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I think he might want me back. He wants me to work with him on the board.\n"
+    },
+    {
+      "id": "356",
+      "activation": 33.27593994140625,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "These mofos are trying to charge me an \"administrative processing fee\" for helping gather some supplies!! Taxin' my packages man!\n"
+    },
+    {
+      "id": "298",
+      "activation": 32.882957458496094,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My best friend used to call me all the time (many times per day) and we would talk for hours.  It's been three days and I haven't got a text, a call, nothing.  She just moved into a new home and I understand she is busy, but I feel ignored.\nHi, I'm feeling sad"
+    },
+    {
+      "id": "1072",
+      "activation": 32.335933685302734,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "My friend's husband is spreading false rumors about me because my daughter moved up in soccer and his didn't. He is saying I'm having an affair with the coach, who is married!  I am NOT and my daughter happens to be a much better soccer player.  I do like his wife but this is unforgiveable.\nwhat should I do?"
+    },
+    {
+      "id": "852",
+      "activation": 31.844989776611328,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I have a daughter who has decided to go live with her dad. I'm having a hard time with this. She is 16. And that's her decision. I'm fine with that part but I'm not fine with her not seeing me or spending time with me. 3 months age I grounded her and she's been upset with me ever since. She needed it though. She was getting out of hand. This is my baby girl. Her dad thinks everything is ok. like i"
+    },
+    {
+      "id": "1110",
+      "activation": 31.79570770263672,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I learned that my friend's husband was shot and killed over a drug deal. He was high at the time. My daughter carpools with his daughter every day and he was often the driver. Was he high when he was driving her around? I don't know how to act around my friend. Did she know?\n"
+    },
+    {
+      "id": "1152",
+      "activation": 31.393203735351562,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 4.0,
+      "text": "I was in the store and there were two other women. They were whispering to each other and looking at me. I could hear a couple words and they were making fun of my hair and the way I dress. People just don't accept me. It's hard to feel so different.\n"
+    },
+    {
+      "id": "540",
+      "activation": 30.905380249023438,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I dont know what to do with out her.\nI dont know how to live without my girlfriend.  She broke up with me suddenly."
+    }
+  ],
+  "1023": [
+    {
+      "id": "870",
+      "activation": 71.40680694580078,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "Parents are pressuring me to become a doctor\n"
+    },
+    {
+      "id": "912",
+      "activation": 67.484619140625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "i worry that they will never stop pressuring me to go back to work. even though i have a disability that keeps me from doing that. the thought of talking about it makes me feel major anxiety\n"
+    },
+    {
+      "id": "1216",
+      "activation": 59.3590087890625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Pressures from my parent to be the top of the class\nI feel heavy pressures from my parents, they also want me to be the top of the class but I find it tough because they are other top students Please what do I do?\n Hello?"
+    },
+    {
+      "id": "215",
+      "activation": 58.568443298339844,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Studying for finals can be very stressful, especially when the exam is cumulative of the year's content. Its super pressuring when you grade can teeter on the border of As, Bs, or Cs since the exam is so heavily weighted on the Final Exam. Its depressing that you can do well in all other aspects of the class yet do poorly on the exam and have all that effort be for nothing.\n"
+    },
+    {
+      "id": "7",
+      "activation": 25.33892059326172,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "General depression made worse by the severity of the pandemic.\nHey there\n How are you?"
+    },
+    {
+      "id": "240",
+      "activation": 23.754133224487305,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Feeling depressed due to COVI, looking for change.\nHi"
+    },
+    {
+      "id": "556",
+      "activation": 22.36382484436035,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I broke up with my boyfriend and that really depressed me because we have been together for like a long time. I feel very sad and alone. I actually feel like I can't go on with it.\nHello"
+    },
+    {
+      "id": "767",
+      "activation": 22.17831039428711,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "there's no hope, i am struggling with the pandemic and loneliness\nI am depressed. There is no hope"
+    }
+  ],
+  "1121": [
+    {
+      "id": "79",
+      "activation": 26.136568069458008,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I got a B+ in a class that I deserved an A- in and when I contacted the professor, he called me a liar. This really put me in a bad mood because I tried really hard in his class and he would not hear my case out.\n"
+    },
+    {
+      "id": "69",
+      "activation": 24.52641487121582,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "Fear of layoff from work\n"
+    },
+    {
+      "id": "78",
+      "activation": 24.52641487121582,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "Fear of layoff from my job\n"
+    },
+    {
+      "id": "126",
+      "activation": 24.52641487121582,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "Fear of losing my job\n"
+    },
+    {
+      "id": "50",
+      "activation": 24.52641487121582,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "Fear about losing a job\n"
+    },
+    {
+      "id": "993",
+      "activation": 24.46015739440918,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "My mother told me that she hurt her knee and can not work.\nHello, would you be able to help me with a fear of mine?"
+    },
+    {
+      "id": "384",
+      "activation": 23.788450241088867,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "due to covid , all offline classes are closed in university. In online classes nobody teaching properly and we paid all fees for entire year.Our exams reaching very near.When we complained nobody taking care this .How we prepare and how to understand new syllabus\n"
+    },
+    {
+      "id": "304",
+      "activation": 23.50848388671875,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I applied with a lot of companies and never hear back.  I need money for the holidays.\n"
+    }
+  ],
+  "1235": [
+    {
+      "id": "694",
+      "activation": 69.39453887939453,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have an interview with little time to prepare and I'm feeling very stressed about this as I tend to get very nervous at interviews.\nHi there"
+    },
+    {
+      "id": "1192",
+      "activation": 67.77568054199219,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "company is closing soon. I am super stressed out about what I am going to do.\nhello"
+    },
+    {
+      "id": "1046",
+      "activation": 63.28033447265625,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "My was recently fired from my job and I am very stressed\nI am sad"
+    },
+    {
+      "id": "1258",
+      "activation": 61.86500549316406,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have finals coming up soon and I also have a lot of other stuff going on in my life and I am very stressed.\nHi"
+    },
+    {
+      "id": "1188",
+      "activation": 59.52446746826172,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "My company is making people redundant and I am stressed.\n"
+    },
+    {
+      "id": "819",
+      "activation": 59.32808303833008,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "My current position will be eliminated within 6 months. I am very anxious and concerned that I will likely not find another position at mu current salary level.\nHi. I'm a little stressed out at the moment over losing my job in the coming months."
+    },
+    {
+      "id": "1112",
+      "activation": 59.25904083251953,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I keep failing my classes and cannot seem to catch up\nHi\n \nI cannot keep up with my classes and it is making me anxious"
+    },
+    {
+      "id": "121",
+      "activation": 58.62081527709961,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Finals week has pushed me to my limits and is causing me to be very stressed and moody.  Many people in my family are noticing my personality being like a stir-crazy animal.\n***Sigh*** I am under a lot of stress these days."
+    }
+  ],
+  "1258": [
+    {
+      "id": "359",
+      "activation": 26.792217254638672,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I broke up with my partner because she was constantly neglecting me. She showed little interest in doing things together and I had enough of trying to please her. She ends up with a new guy just two weeks later.\n"
+    },
+    {
+      "id": "869",
+      "activation": 26.300315856933594,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My partner said he loved me and led me on.  Then he went to cheat on me after one year of pretending he truly loved me.  I am so sad and lonely and he is always with friends.  It just isn't fair.\nHow could my partner say he loves me, go out with me for one year and then cheat."
+    },
+    {
+      "id": "501",
+      "activation": 26.173952102661133,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "in this covid time , my job in trouble .I tested covid positive and unble to attended my office hours fro 2 months .My manager thought i joined another company but i was not yet all healthy to do  any job .And i became pregnant in this covid time .I scaring how can i handle baby and job .I need much money but my manager not agree to give job\n"
+    },
+    {
+      "id": "223",
+      "activation": 25.462148666381836,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I am qualified for a promotion but my boss won't promote me\nI'm qualified for a promotion but my boss is refusing to promote me based on biased feedback he has received from someone else"
+    },
+    {
+      "id": "763",
+      "activation": 25.38629913330078,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend broke up with me in a facebook story. He won't tell me why. He won't return my calls or answer my messages. I think it is because I posted something (innocent) that made him jealous. But he is being so cruel. He posts many sad songs to make it seem like he is so hurt by me, but he won't even speak with me. I can't eat or sleep. I'm losing my mind.\nIs anyone there??"
+    },
+    {
+      "id": "826",
+      "activation": 25.028669357299805,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "my boss does not care about my and there is no guidance complete ignorance due to the fact that I am a female in a male domain\nmy boss/ director basically ignores me because I am female in a male domain, I work any time of day or night and I get nothing but grief from him anyone there"
+    },
+    {
+      "id": "79",
+      "activation": 24.356840133666992,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I got a B+ in a class that I deserved an A- in and when I contacted the professor, he called me a liar. This really put me in a bad mood because I tried really hard in his class and he would not hear my case out.\n"
+    },
+    {
+      "id": "1102",
+      "activation": 24.1636905670166,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "my boyfriend keeps leaving and staying gone, leaving m here with our 1 year old daughter, who is taking it pretty bad, he will sometimes stay gone for 3 days and then comes home and act like everything is okay, says he is sorry and that he wont do it again, stays home for a few days and then does the same thing again, like it doesn't even bother hi that our kid is loosing seep, not eating like she"
+    }
+  ],
+  "1411": [
+    {
+      "id": "470",
+      "activation": 43.6750602722168,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "Internet Porn & live webchat dating sites\nI'm looking for support in regards to a recent break up My boyfriend/fiance seems to be a serial and or chronic masturbator When I looked at his files in his computer it was shocking! Are you there? I am seeking some support in this crazy world?\n The thing is that his files contained really gross porn and live webcam sites. What should I do? When I confron"
+    },
+    {
+      "id": "882",
+      "activation": 39.057857513427734,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I recently argued with my family about my dating partner.\n"
+    },
+    {
+      "id": "90",
+      "activation": 31.46827507019043,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I wanted to start having sex with other women from the Internet and my wife would not allow it.\n"
+    },
+    {
+      "id": "302",
+      "activation": 30.52839469909668,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I caught my spouse cheating and broke up with her. The problem now is that I do not know where or how to start a new relationship.\n"
+    },
+    {
+      "id": "94",
+      "activation": 28.264001846313477,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was dating this guy for about a month or so, and everything had been going well. It was my first relationship in a long time. All of a sudden, he ghosted me. No explanation. I was left thinking that I'm not built to be in a relationship.\nI still see him from time to time online, but I don't know why he just dropped me."
+    },
+    {
+      "id": "1058",
+      "activation": 27.06914710998535,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "After breakup with partners I have a fear to meet with my friends\nGood afternoon, Would you be able to assist me?"
+    },
+    {
+      "id": "1051",
+      "activation": 26.416505813598633,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "facing a breakup with the partner..\nHi..how are you today\n Iam looking for some help towards facing breakup with the partner can you help me providing some emotional support Is there anything that I can do to be get out of the sadness in my life"
+    },
+    {
+      "id": "220",
+      "activation": 25.60907745361328,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "Moved to a new location and haven't met any new friends and now with Covid it is impossible.\nHi"
+    }
+  ],
+  "2001": [
+    {
+      "id": "1072",
+      "activation": 41.455875396728516,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "My friend's husband is spreading false rumors about me because my daughter moved up in soccer and his didn't. He is saying I'm having an affair with the coach, who is married!  I am NOT and my daughter happens to be a much better soccer player.  I do like his wife but this is unforgiveable.\nwhat should I do?"
+    },
+    {
+      "id": "1229",
+      "activation": 37.92891311645508,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 2.0,
+      "text": "I have a friend that has admitted that she was using heroin.  She got help and is now on suboxone.  However, I am not sure if she is really off the heroin.  I will talk to her and it is like she gets sleepy and nods off.  I have talked to her and she gets mad and denies and says I am not supporting her getting help and that this is why addicts go back to drugs because they are always accused.\nAre "
+    },
+    {
+      "id": "318",
+      "activation": 36.22438049316406,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My new supervisor hates me.  She already hated me before she was my boss. In addition to being a terrible manager, she has made a personal goal to inhibit my ability to do my job.  She has taken from me all parts of my job that I value.  This upsets me personally and I am sad & angry that the rest of my team, who I care about, is no longer supported.  We have no recourse to solve this problem.\n"
+    },
+    {
+      "id": "969",
+      "activation": 32.60634994506836,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My mom and I got into an argument. She says I don't respect or appreciate her enough. I feel like she's over-exaggerating things.\n"
+    },
+    {
+      "id": "785",
+      "activation": 31.001323699951172,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I have a friend who for no reason picks a fight with me and others in a bid to quarrel and feel entitled. she is always on the verge of quarrelling and starts acting like everyone should lay at her feet. very disgusting\nhello"
+    },
+    {
+      "id": "268",
+      "activation": 27.382673263549805,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My close friend committed a mistake. I truly informed her and argued to rectify the mistake. But she opposed and tried to avoid me and she scolded me more. Moreover she told all our friends that  I am doing jealously and it was irritating her. This event make me very depressed.\nhi help to solve my problem"
+    },
+    {
+      "id": "226",
+      "activation": 26.354267120361328,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "My biological sister has major issues is trying to turn my family against because of an argument we had 4 years ago\n"
+    },
+    {
+      "id": "353",
+      "activation": 25.588764190673828,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I am currently going through a divorce from an abusive, lying, narcissist. He has taken my kids from me by making false claims. I haven't seen them in months. My daughter is 4 and my son is 2. I miss them so much.\n"
+    }
+  ],
+  "2049": [
+    {
+      "id": "791",
+      "activation": 62.42695617675781,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I recently split up with my boyfriend and I am regretting it.\n"
+    },
+    {
+      "id": "569",
+      "activation": 52.661067962646484,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I came off of my anti depressants and regret the decision.\nHello"
+    },
+    {
+      "id": "933",
+      "activation": 32.863372802734375,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "He cheated on me and left me alone. He neglected me and stop putting the effort into our relatioship. I wish I left sooner\nI feel sad"
+    },
+    {
+      "id": "165",
+      "activation": 31.686037063598633,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "i had to withdraw from a semester of college. covid has led to isolation and i was unmotivated. i am regretful.\n"
+    },
+    {
+      "id": "669",
+      "activation": 25.77854347229004,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I have broken up with my partner of two years, she is amazing but I ended it as I thought my feelings had changed. I broke her heart but now I think I want her back but in afraid she might have moved on.\nHello there."
+    },
+    {
+      "id": "1167",
+      "activation": 25.725942611694336,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 3.0,
+      "text": "School's going badly. I really wish I had chosen a different major.\nHi, how are you today?"
+    },
+    {
+      "id": "821",
+      "activation": 23.764326095581055,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I really like this man. He was attractive and spoiled me. I thought it was going to work out. Then I found out from another friend he found another woman to have sex with. It hurt me a lot!\nI am so embarassed and saddened.\n I can not believe he cheated on me.\n I thought we were going to work out. I was really attracted into him and I cared for him a lot.\n I wanted to date him longer.\n Thank Goodne"
+    },
+    {
+      "id": "614",
+      "activation": 22.594873428344727,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I broke up with my romantic partner because the relationship was going really badly. I know it was the right thing for me to do, but now I am incredibly lonely and have no one to go to.\n"
+    }
+  ],
+  "2466": [
+    {
+      "id": "268",
+      "activation": 43.0437126159668,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My close friend committed a mistake. I truly informed her and argued to rectify the mistake. But she opposed and tried to avoid me and she scolded me more. Moreover she told all our friends that  I am doing jealously and it was irritating her. This event make me very depressed.\nhi help to solve my problem"
+    },
+    {
+      "id": "1104",
+      "activation": 41.43112564086914,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "Me and my girlfriend had a big fight and she admitted to sleeping with her ex.\n"
+    },
+    {
+      "id": "610",
+      "activation": 40.98397445678711,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I'm mad at my boyfriend for not taking responsibility.\n"
+    },
+    {
+      "id": "338",
+      "activation": 37.96472930908203,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "My son is a recovering meth addict and has relapsed again. After two weeks of using he admitted himself back into rehab as he as done many times in the past without a lot of success. I am afraid it will be the same this time, that he will get out of rehab and then start using again.\n"
+    },
+    {
+      "id": "791",
+      "activation": 31.582225799560547,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I recently split up with my boyfriend and I am regretting it.\n"
+    },
+    {
+      "id": "859",
+      "activation": 28.332792282104492,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I dewl shameful for some of my actions in the past\n"
+    },
+    {
+      "id": "763",
+      "activation": 26.110454559326172,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend broke up with me in a facebook story. He won't tell me why. He won't return my calls or answer my messages. I think it is because I posted something (innocent) that made him jealous. But he is being so cruel. He posts many sad songs to make it seem like he is so hurt by me, but he won't even speak with me. I can't eat or sleep. I'm losing my mind.\nIs anyone there??"
+    },
+    {
+      "id": "997",
+      "activation": 25.516845703125,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I've had a drinking problem for a few years now, and I know that I need to seek help now. I just am having a hard time finding the motivation to, and I'm having a hard time with being worried about being judged for my drinking and other addiction problems. I'm worried about how the counselors will see me, how others at a rehab will view me, and any one else that I have to share my story with. I'm "
+    }
+  ],
+  "2792": [
+    {
+      "id": "1006",
+      "activation": 63.1453971862793,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I'm angry at my mother, she never seems to understand me and always criticize everything I do whether good or bad.\n"
+    },
+    {
+      "id": "1140",
+      "activation": 59.77770233154297,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I am so mad that my boyfriend broke up with me because I cheated on him once. He has cheated on me many times and I never broke up with him.\nI am so mad that I can't see straight."
+    },
+    {
+      "id": "81",
+      "activation": 59.53911209106445,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 3.0,
+      "text": "I work hard at my job.  We just acquired another company and now my job is twice the workload.  My boss gave two of my coworkers raises but has given me no compensation for all the extra work.  I am down, angry, jealous and have a bad work attitude.\n"
+    },
+    {
+      "id": "267",
+      "activation": 57.2502326965332,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I am depressed and always angry. I lose my temper and say racist things to people, and am miserable to be around. I got mad at my father inlaw for talking badly about President Trump on Thanksgiving, and I called everyone \"a bunch of nigger lovers\" and stormed out of the house. Been angry ever since.\nI am always angry at myself and others. I lose my temper constantly and say very racist things. I "
+    },
+    {
+      "id": "179",
+      "activation": 56.33924102783203,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend broke up with me, but we live together and have roommates. Now he is turning the roommates against me.\nI am sooo pissed at my ex."
+    },
+    {
+      "id": "769",
+      "activation": 56.171817779541016,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "freind is a drunk and nobody told her besides me now she is mad at me\nis anyone here"
+    },
+    {
+      "id": "341",
+      "activation": 55.5365104675293,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My Board of Directors is going around me to my staff.\nMy board is going around me to my staff and I am frustrated. And angry!"
+    },
+    {
+      "id": "177",
+      "activation": 53.90007781982422,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "My friend told this guy that I like him! It was a secret.\nI'm sooo pissed at my friend!"
+    }
+  ],
+  "3281": [
+    {
+      "id": "997",
+      "activation": 10.5125093460083,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I've had a drinking problem for a few years now, and I know that I need to seek help now. I just am having a hard time finding the motivation to, and I'm having a hard time with being worried about being judged for my drinking and other addiction problems. I'm worried about how the counselors will see me, how others at a rehab will view me, and any one else that I have to share my story with. I'm "
+    },
+    {
+      "id": "310",
+      "activation": 10.318474769592285,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "Daily, normal activites of life are hard for me to be motivated to do or to complete them at all due to my depression. I feel ashamed that I am not like other people who can complete things like hygiene care without a struggle.\n"
+    },
+    {
+      "id": "130",
+      "activation": 9.835234642028809,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "COVID-19 made me lose my beautiful job which I admire a lot and I am searching for another one which is not fort coming. Please what can I do now?\n"
+    },
+    {
+      "id": "1193",
+      "activation": 9.549513816833496,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I HAVE NOT worked in 4 years and i feel very ashamed\n"
+    },
+    {
+      "id": "917",
+      "activation": 9.402323722839355,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I am upset with my best friend over the results of the election. We generally agree not to discuss politics, but the controversy over Biden's win over Trump has us split. I am angry that she keeps bringing it up.\nHello"
+    },
+    {
+      "id": "821",
+      "activation": 8.319281578063965,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I really like this man. He was attractive and spoiled me. I thought it was going to work out. Then I found out from another friend he found another woman to have sex with. It hurt me a lot!\nI am so embarassed and saddened.\n I can not believe he cheated on me.\n I thought we were going to work out. I was really attracted into him and I cared for him a lot.\n I wanted to date him longer.\n Thank Goodne"
+    },
+    {
+      "id": "811",
+      "activation": 8.191642761230469,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "My set of friends with include 6 close women are falling apart because of not communicating often and not being physically close to one another. It is really weird how being apart from one another can really change strong relationships. I am still close with everyone but I can not say the same about everyone else. We have all known each other for 25 years and it makes me sad and anxious that when "
+    },
+    {
+      "id": "386",
+      "activation": 7.63525915145874,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "as a new mom , i wanted to spend much time with baby , i took break from work but my mind became too lazy to get back work so i lost job .still my brain not yet all agree for try new job  because of baby .I need much money to take care of entire family of 6 .I shame on my self why i thinking like this\nhi . god morning"
+    }
+  ],
+  "3438": [
+    {
+      "id": "86",
+      "activation": 25.932353973388672,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I have been procrastinating on my senior thesis, and the pending deadline is making me extremely nervous and on-edge.\n"
+    },
+    {
+      "id": "1032",
+      "activation": 22.98116683959961,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "I keep procrastinating cleaning, doing crafts, etc, stuff that I want to do and to get done, but that I seem to be unmotivated to do.   It's frustrating.\nhi anyone there?"
+    },
+    {
+      "id": "1131",
+      "activation": 21.694448471069336,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I feel like I won't ever get a proper job and move out of my parents' home.\nHello Hello?"
+    },
+    {
+      "id": "447",
+      "activation": 21.292211532592773,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 4.0,
+      "text": "I realize my career won't pay much and I feel bad for choosing it\nhello"
+    },
+    {
+      "id": "90",
+      "activation": 20.534208297729492,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I wanted to start having sex with other women from the Internet and my wife would not allow it.\n"
+    },
+    {
+      "id": "294",
+      "activation": 20.06011390686035,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I feel like I am not doing my job very well and that my co workers can tell that I suck at my job and are possibly conspiring against me.\nHello thank you for agreeing to talk to me how are you"
+    },
+    {
+      "id": "308",
+      "activation": 19.429859161376953,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I feel that I will fail a class this semester and I just took my last exam last week.\n"
+    },
+    {
+      "id": "914",
+      "activation": 19.303577423095703,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I've had some degree of depression for a long time. Longer than this damn pandemic. I've always been a homebody but not leaving the house at all for almost three months was a lot. A lot has happened over the past year and I'm not sure how to handle it all. I feel alone even when there are people around.\n"
+    }
+  ],
+  "3454": [
+    {
+      "id": "293",
+      "activation": 33.290462493896484,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I have had six people die this month, and I have been quarantined for 5 weeks with COVID-19.\n"
+    },
+    {
+      "id": "1116",
+      "activation": 32.899322509765625,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I have had a lady who has been a friend for one year now. We have been in good terms until recently when she no longer has time for me and she does not explain the reason for the same. I have scheduled several meetings but she turns down my request every time. I dont know what to do at such a time when i need her support the most.\n"
+    },
+    {
+      "id": "1285",
+      "activation": 31.28250503540039,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I was working when one of my bosses continued to bully and speak down to me\n"
+    },
+    {
+      "id": "471",
+      "activation": 30.59775161743164,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "Friends keep calling my face ugly\nHello. Is anyone there"
+    },
+    {
+      "id": "433",
+      "activation": 29.890491485595703,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My friends are always leaving me out of activities.\n"
+    },
+    {
+      "id": "372",
+      "activation": 29.66585922241211,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "My boss recently left the company and I am not getting the information from her boss that I need. It is worrisome.\nAs my coworker and I start to fill her role, I am worried I am not getting all of the information that I need."
+    },
+    {
+      "id": "524",
+      "activation": 29.486461639404297,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a complicated relationship with a girl I really loved. She told me she needed space and did not want to talk much then 3 days later she told me that we were done. This came out of nowhere and was shocking. It left me very sad and depressed.\n"
+    },
+    {
+      "id": "574",
+      "activation": 29.453250885009766,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Friday while out finishing up my last minute shopping for the Thanksgiving holiday I got a call from my best friend\u2019s sister stating she was taken to the hospital. I left the store and rushed to the hospital. When I got there my friend\u2019s family members and my fiance were already there. My best friend sister greeted me and she told me my best friend has AIDS and has not been taking her medicine. I'"
+    }
+  ],
+  "3852": [
+    {
+      "id": "774",
+      "activation": 35.57256317138672,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "Ive been trying to get with some of friends to hang out maybe just for a couple hours just to catch up. But no-one seems like they want to be bothered due to covid. But the other day I called this particularly person and she said that they were all out having lunch, So why wasn't I included?\nHello\n Is there anyone online"
+    },
+    {
+      "id": "177",
+      "activation": 33.547142028808594,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "My friend told this guy that I like him! It was a secret.\nI'm sooo pissed at my friend!"
+    },
+    {
+      "id": "746",
+      "activation": 32.55680847167969,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "A few things happened in my office that on and off stressed me out, including an odd pay period and a hostile coworker.\nHi good afternoon, I am seeking support for my anxiety related to my job \n Is this something you can help me with?"
+    },
+    {
+      "id": "692",
+      "activation": 32.322608947753906,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I am worried about a friend. Since lockdown they have not been in contact and whenever I try to get in touch with them they rarely respond.\nHello"
+    },
+    {
+      "id": "1271",
+      "activation": 32.01947784423828,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 3.0,
+      "text": "A co-worker continues to usurp my authority and interfere with my duties / responsibilities.\n"
+    },
+    {
+      "id": "785",
+      "activation": 31.554492950439453,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I have a friend who for no reason picks a fight with me and others in a bid to quarrel and feel entitled. she is always on the verge of quarrelling and starts acting like everyone should lay at her feet. very disgusting\nhello"
+    },
+    {
+      "id": "701",
+      "activation": 31.546939849853516,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I have a friend that is not listening to me and she is not accepting how I feel and is being very dismissive.\nHello."
+    },
+    {
+      "id": "1043",
+      "activation": 31.541488647460938,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I have a friend who knew me since I was little, she is closer to my mother's age so she is kinda like my aunt growing up. She always treat me like I was little. I understand that she knew me since I was little. But I'm a grown woman now and I want our relationship to go far and grow more. I tried to explain it to her but she is not getting it. It's made me feel sad that we can't move our relations"
+    }
+  ],
+  "4394": [
+    {
+      "id": "1006",
+      "activation": 48.1247444152832,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I'm angry at my mother, she never seems to understand me and always criticize everything I do whether good or bad.\n"
+    },
+    {
+      "id": "940",
+      "activation": 43.894439697265625,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "my friend stud me up for a weekend trip cost was then all on me and she has been badmouthing me ever since. Saying I am the bad person because of a voicemail left her\nhi how are you"
+    },
+    {
+      "id": "1267",
+      "activation": 42.72156524658203,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My father will not talk to me anymore because he is obsessed with Trump. So I call him out, and he now does not speak to or acknowledge me. We have been close until this happened, it struck me as bizarre.\n"
+    },
+    {
+      "id": "268",
+      "activation": 40.554969787597656,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My close friend committed a mistake. I truly informed her and argued to rectify the mistake. But she opposed and tried to avoid me and she scolded me more. Moreover she told all our friends that  I am doing jealously and it was irritating her. This event make me very depressed.\nhi help to solve my problem"
+    },
+    {
+      "id": "1003",
+      "activation": 36.976234436035156,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "people would make fun of me based on the color of my skin or anything that has to do with my color.\nGood afternoon."
+    },
+    {
+      "id": "1183",
+      "activation": 36.87984848022461,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Ever since the insurgent of Covid-19 ,I was hit hard when I was relieved from my full-time job for a non justifiable reason. I blame it to Covid because business was slow and it affected production. I was so frustrated and I didn't know what next to do as I had past due bills and family to take care of. I started applying for government benefits none was fast coming forth and requires a lot of pro"
+    },
+    {
+      "id": "20",
+      "activation": 35.4699821472168,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I had a huge fight with my girlfriend and she left me.  She accused me of neglecting her even though I needed to spend time with my family and spent as much time with her as I could.\nHi I am feeling blue, things aren't going well at all"
+    },
+    {
+      "id": "1152",
+      "activation": 31.86130142211914,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 4.0,
+      "text": "I was in the store and there were two other women. They were whispering to each other and looking at me. I could hear a couple words and they were making fun of my hair and the way I dress. People just don't accept me. It's hard to feel so different.\n"
+    }
+  ],
+  "4669": [
+    {
+      "id": "1210",
+      "activation": 47.861961364746094,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Working four departments at once\n"
+    },
+    {
+      "id": "1077",
+      "activation": 37.81993103027344,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My mind is consumed by depression\nHello"
+    },
+    {
+      "id": "1099",
+      "activation": 37.04293441772461,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "i have depression because recently i lost my job\n"
+    },
+    {
+      "id": "998",
+      "activation": 36.88804626464844,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "Currently I live with my sibling because I couldn't afford rent, so it is saddening to me. I don't have my own time for day to day activities with my kids.\n"
+    },
+    {
+      "id": "122",
+      "activation": 35.85893630981445,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "Car accident led to traumatic brain injury and PTSD having nightmares 2x a week.\nHello there. In the past 3 years, I have gotten into 2 car accidents. Neither of them were my fault. I sustained a concussion/traumatic brain injury and am experiencing depression and PTSD.\n I have nightmares of crashing at least 2x a week. I am seeing a therapist, but due to the pandemic we are not meeting in person "
+    },
+    {
+      "id": "832",
+      "activation": 35.099708557128906,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I suffer from chronic depression and stress due to a number of factors. Currently, life is very overwhelming with medical issues plaguing myself, my husband and our two children. I can't catch a break and I'm feeling overwhelmed.\n"
+    },
+    {
+      "id": "685",
+      "activation": 33.668357849121094,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have had trouble all my life with depression, but this pandemic seems to be making it worse\n"
+    },
+    {
+      "id": "65",
+      "activation": 32.99475860595703,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "Depression about pandemic\n"
+    }
+  ],
+  "4674": [
+    {
+      "id": "258",
+      "activation": 31.88612174987793,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I was pulled off of a project I had been on for 6 months.  Last week I was transferred to a new team and all of the hard work I had put in for 6 months was given to another engineer to finish. The reason I was given was that my skills would be better used on this other team because they were behind on their project.\n"
+    },
+    {
+      "id": "647",
+      "activation": 28.375741958618164,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I don't think my current job is right for me. I have been doing it for 7 years and it's all I know. I don't know what to do for the best.\n"
+    },
+    {
+      "id": "906",
+      "activation": 21.069679260253906,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I am really good at self-isolating.  I am in a new area and do not really have any friends nor really have the want from most people.  Though I do feel lonely at times.\n"
+    },
+    {
+      "id": "787",
+      "activation": 20.564023971557617,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I can't seem to find a job that I find satisfying and feel like working for a big company just isn't for me but it's all I know.\nHi there"
+    },
+    {
+      "id": "838",
+      "activation": 18.596372604370117,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My girlfriend just told me our relationship isn't working by text. She has recently started a new job and I think she may have met someone else.\n"
+    },
+    {
+      "id": "1022",
+      "activation": 18.40506935119629,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "It started during my childhood, when I was 9 years old, living my father. He had a bad temper and was impatient with me, especially with school. He would raise his voice at me and get physical when I didn't do well in classes. After the age of 10, I ended up living with my mother but I would spend most of my time with my friends because I enjoyed their company more than anything. I started to hate"
+    },
+    {
+      "id": "637",
+      "activation": 17.218360900878906,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am currently studying my Masters and I am feeling intense pressure from it. It is online and each module is in such a short period of time that I am feeling out of my depth. I am also in a new job which is increasing my anxiety.\nHi Hello, can you help me?"
+    },
+    {
+      "id": "914",
+      "activation": 16.85957908630371,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I've had some degree of depression for a long time. Longer than this damn pandemic. I've always been a homebody but not leaving the house at all for almost three months was a lot. A lot has happened over the past year and I'm not sure how to handle it all. I feel alone even when there are people around.\n"
+    }
+  ],
+  "4880": [
+    {
+      "id": "1240",
+      "activation": 39.74178695678711,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a relationship with someone that took 5 years. We were planning on building a home together and he liked the idea and promised we would pull through together. I loved him so much that I would literary do nothing to heart his feeling. We built friendship for years and we had something beautiful and close to perfection. As time went on, I did not know what went wrong but he started showing "
+    },
+    {
+      "id": "1202",
+      "activation": 36.92497634887695,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My ex-boyfriend broke up with me because I was too jealous and I didn't trust him\n"
+    },
+    {
+      "id": "359",
+      "activation": 36.67642593383789,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I broke up with my partner because she was constantly neglecting me. She showed little interest in doing things together and I had enough of trying to please her. She ends up with a new guy just two weeks later.\n"
+    },
+    {
+      "id": "245",
+      "activation": 36.39497375488281,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My husband of 10 years cheated on me. After a relationship based on honesty and trust, I came home early and caught him with another man. He was more embarrassed than apologetic and quickly turned it on being all my fault. He's now moved out, and I'm feeling sad and alone.\n"
+    },
+    {
+      "id": "94",
+      "activation": 35.230674743652344,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was dating this guy for about a month or so, and everything had been going well. It was my first relationship in a long time. All of a sudden, he ghosted me. No explanation. I was left thinking that I'm not built to be in a relationship.\nI still see him from time to time online, but I don't know why he just dropped me."
+    },
+    {
+      "id": "173",
+      "activation": 33.411136627197266,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "My children's father and I have broken up after 15 years together with 4 children due to cheating and an extra baby. I am highly disgusted and want nothing to do with him at all.\n"
+    },
+    {
+      "id": "40",
+      "activation": 31.855613708496094,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I had been dating my college boyfriend for almost a year and we had begun to fight increasingly over the last few months.  He ended up breaking up with me on our anniversary.\nHello."
+    },
+    {
+      "id": "20",
+      "activation": 31.81612777709961,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I had a huge fight with my girlfriend and she left me.  She accused me of neglecting her even though I needed to spend time with my family and spent as much time with her as I could.\nHi I am feeling blue, things aren't going well at all"
+    }
+  ],
+  "5183": [
+    {
+      "id": "842",
+      "activation": 24.211936950683594,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "related to the current pandemic\nHello I am here to discuss my anxiety over the current pandemic."
+    },
+    {
+      "id": "929",
+      "activation": 23.906982421875,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "effects of the pandemic\nHello I was wondering if I can discuss the effects of the pandemic have on my mental health."
+    },
+    {
+      "id": "856",
+      "activation": 22.891265869140625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "impending academic deadlines\n"
+    },
+    {
+      "id": "1238",
+      "activation": 21.95479965209961,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "stree leads to depression\n"
+    },
+    {
+      "id": "348",
+      "activation": 21.738346099853516,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "years of drug abuse, cheating,     fighting , and outside children, family meddling and all the lies and homelessness have cost me much anguish and now that we are gtting a divorce, i am sad for all the time wated. and even though i have years of sobriety since the day i walked out on the katrina tail, i feel like smoking again and pray i don' start to drink to relieve this feeling i have, do you "
+    },
+    {
+      "id": "339",
+      "activation": 21.638816833496094,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Just the overall effect from the virus on the season and seclusion.\n"
+    },
+    {
+      "id": "420",
+      "activation": 21.43048858642578,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Just the virus and loneliness. Isolation\nThe virus is making it hard on me and causing me loneliness even more this season"
+    },
+    {
+      "id": "1003",
+      "activation": 21.32925033569336,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "people would make fun of me based on the color of my skin or anything that has to do with my color.\nGood afternoon."
+    }
+  ],
+  "5307": [
+    {
+      "id": "763",
+      "activation": 73.78608703613281,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend broke up with me in a facebook story. He won't tell me why. He won't return my calls or answer my messages. I think it is because I posted something (innocent) that made him jealous. But he is being so cruel. He posts many sad songs to make it seem like he is so hurt by me, but he won't even speak with me. I can't eat or sleep. I'm losing my mind.\nIs anyone there??"
+    },
+    {
+      "id": "1286",
+      "activation": 70.07217407226562,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "Me and my girlfriend got into a fight over holiday break that I thought could be fixed but instead ended up in us breaking up\nI face the situation of me being sad because I thought we could let this fight go over time but instead it has lead to us breaking up"
+    },
+    {
+      "id": "1078",
+      "activation": 68.0501708984375,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My (ex)fianc\u00e9 and I recently broke up, but we're still spending a great deal of time together, and we both say we're not sure if our relationship is 100% \"done\" and agreed to tell each other if we start dating other people. He said he doesn't want to see anyone else, but I came over one night to find him with a woman. It was their third date.\n"
+    },
+    {
+      "id": "853",
+      "activation": 66.4837875366211,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My boyfriend cheated on me so I broke up with him.\nHi there, I was hoping to get some support. I'm having a hard time with things."
+    },
+    {
+      "id": "120",
+      "activation": 66.36763763427734,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My girlfriend broke up with me recently. Really not feeling it right now, especially since I could've dedicated more time to her after exams but she got fed up. I guess I'm just alone for Christmas.\nHi..."
+    },
+    {
+      "id": "40",
+      "activation": 64.92086791992188,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I had been dating my college boyfriend for almost a year and we had begun to fight increasingly over the last few months.  He ended up breaking up with me on our anniversary.\nHello."
+    },
+    {
+      "id": "408",
+      "activation": 63.539215087890625,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I found out my boyfriend went to see his ex and I don't know if I should break up with him or not.\n"
+    },
+    {
+      "id": "524",
+      "activation": 62.206825256347656,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a complicated relationship with a girl I really loved. She told me she needed space and did not want to talk much then 3 days later she told me that we were done. This came out of nowhere and was shocking. It left me very sad and depressed.\n"
+    }
+  ],
+  "5366": [
+    {
+      "id": "443",
+      "activation": 44.181034088134766,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I was recently kicked out of my fathers house.\n"
+    },
+    {
+      "id": "171",
+      "activation": 42.715030670166016,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 3.0,
+      "text": "My friends got me banned from PlayStation because I got a girlfriend.\n"
+    },
+    {
+      "id": "1177",
+      "activation": 39.77264404296875,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My neighbors are all mad at me, because I was the cause of a mutual friend being evicted from our complex.  Her dog attacked my dog and another dog within a week.  I reported the incident to apartment management and Animal Control.  She was told to get rid of her dog or move.  She elected to move, but continued to say that she \"got kicked out because of me\".  I guess friends liked her more, becaus"
+    },
+    {
+      "id": "1174",
+      "activation": 38.08871078491211,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "turned in ex gf to cps for giving her kids drugs.\n"
+    },
+    {
+      "id": "840",
+      "activation": 35.94865798950195,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I was fired.\n"
+    },
+    {
+      "id": "231",
+      "activation": 34.98179626464844,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I fear that I might get fired in my job. My boss hates me. My co-workers harrass me at times.\n"
+    },
+    {
+      "id": "198",
+      "activation": 33.8098030090332,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 4.0,
+      "text": "I have been dismissed from medical school. I am currently awaiting the appeals process to begin but this is a life long dream and I failed not only myself but my family.\nhello"
+    },
+    {
+      "id": "860",
+      "activation": 33.266422271728516,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I am fighting with my parents because I am 17 and have just began my first relationship and my parents have grounded me after finding out that I am dating before the age of 18\nhi\n is there someone there\n Can you help me\n hello\n did you leave the chat\n Please talk to me I need help!"
+    }
+  ],
+  "5391": [
+    {
+      "id": "733",
+      "activation": 63.05645751953125,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I miss seeing my friends\n"
+    },
+    {
+      "id": "84",
+      "activation": 63.05219268798828,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I miss my girlfriend, I feel I have no one in my life.\n"
+    },
+    {
+      "id": "337",
+      "activation": 63.05219268798828,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I miss my friends during this COVID-19 pandemic.\n"
+    },
+    {
+      "id": "31",
+      "activation": 63.041709899902344,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I miss my girlfriend so much and she left me for my best friend.\n"
+    },
+    {
+      "id": "322",
+      "activation": 63.04071807861328,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I miss my friends.\n"
+    },
+    {
+      "id": "728",
+      "activation": 63.025352478027344,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I miss seeing my friends in person and I havent heard from them in a while\nhello"
+    },
+    {
+      "id": "916",
+      "activation": 61.064430236816406,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "My partner recently died due to cancer.  Shortly after that my 34 year old daughter was diagnosed with cancer of the brain stem.  Both of my sons and their families live overseas in Japan and South Korea.  I get sad just with a feeling of being overwhelmed and missing my family.\n"
+    },
+    {
+      "id": "353",
+      "activation": 60.747802734375,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I am currently going through a divorce from an abusive, lying, narcissist. He has taken my kids from me by making false claims. I haven't seen them in months. My daughter is 4 and my son is 2. I miss them so much.\n"
+    }
+  ],
+  "5457": [
+    {
+      "id": "1185",
+      "activation": 22.07338523864746,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I'm fearful of where I'll be living in the future.\nI've tried this before and there wasn't anyone on the support side...\n I also tried to be the supporter but I think the screen froze at some point. I couldn't complete that side. So, I'm trying this again. Not sure if I got credit for the others.  Hoping I won't be punished with a rejection for talking to myself."
+    },
+    {
+      "id": "163",
+      "activation": 21.946199417114258,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I just got my job and I heard they have to let people go because business is slow.\nhello. I'm very nervous about my job"
+    },
+    {
+      "id": "712",
+      "activation": 21.45637321472168,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "The ongoing pandemic.  My husband I like to travel and planned that for our retirement years.  I feel we have lost a whole year already and only have taken one trip.  We usually do 5-8 trips each year.\n"
+    },
+    {
+      "id": "113",
+      "activation": 18.809104919433594,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am afraid that I will be out of work after the Christmas vacation. I work for a small company and they were counting on the new stimulus funding.\nHello. \n I am so worried about losing my job."
+    },
+    {
+      "id": "615",
+      "activation": 18.090469360351562,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I broke up with a guy. I still talk to him. He might want me back-not sure. There is another guy who is interested in me now, However he's going through a divorce and keeps putting off seeing me.\n"
+    },
+    {
+      "id": "800",
+      "activation": 17.6705379486084,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I just found out that my job has to make cuts and layoffs, and I am worried about my job and my colleague's jobs.\nHello."
+    },
+    {
+      "id": "693",
+      "activation": 16.84151840209961,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "My job just laid off 10% of the workforce and I'm afraid I'm next.\n"
+    },
+    {
+      "id": "1241",
+      "activation": 16.107053756713867,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I think I will be losing my job soon. I just read an email taking about the need for us to cut cost and also how we have not got any support from the government.\n"
+    }
+  ],
+  "5462": [
+    {
+      "id": "7",
+      "activation": 14.424826622009277,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "General depression made worse by the severity of the pandemic.\nHey there\n How are you?"
+    },
+    {
+      "id": "240",
+      "activation": 12.337206840515137,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Feeling depressed due to COVI, looking for change.\nHi"
+    },
+    {
+      "id": "73",
+      "activation": 12.041747093200684,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I have been diagnosed with PTSD from war in Iraq.  I am depressed and need help to get through the days.\n"
+    },
+    {
+      "id": "1106",
+      "activation": 11.883193016052246,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I was heart broken for 6 months and hoping to heal my broken heart. I feel sad, depressed and sleepless nights.\nI feel emotionally sad. It is unforgiving and hoping to find healing"
+    },
+    {
+      "id": "1146",
+      "activation": 11.841107368469238,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My wife cheated on me with my friend and now we are in process of divorce\nHello, I need some advice as I have a depression as I found out my wife cheated on me with my friend"
+    },
+    {
+      "id": "560",
+      "activation": 11.839242935180664,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I'm feeling depressed and overwhelmed\nHi. I'm feeling depressed and overwhelmed."
+    },
+    {
+      "id": "685",
+      "activation": 11.406234741210938,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have had trouble all my life with depression, but this pandemic seems to be making it worse\n"
+    },
+    {
+      "id": "472",
+      "activation": 11.378402709960938,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My depression is getting worse and worse due to this pandemic. I feel like things will turn for the worse in my life.\nHi, how are you doing today?"
+    }
+  ],
+  "5545": [
+    {
+      "id": "215",
+      "activation": 55.94116973876953,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Studying for finals can be very stressful, especially when the exam is cumulative of the year's content. Its super pressuring when you grade can teeter on the border of As, Bs, or Cs since the exam is so heavily weighted on the Final Exam. Its depressing that you can do well in all other aspects of the class yet do poorly on the exam and have all that effort be for nothing.\n"
+    },
+    {
+      "id": "796",
+      "activation": 35.47355651855469,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I got a bad grade on a paper\n"
+    },
+    {
+      "id": "453",
+      "activation": 34.76045227050781,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I am worried about my grades after I reviewed a low pass in my Geology class this semester. I plan to apply to law school after I graduate and worry about how this will impact that.\nHello. Thank you for listening to my disunion.  situation"
+    },
+    {
+      "id": "366",
+      "activation": 32.27019119262695,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have this overwhelming fear and pressure that my mother will not be accepting of my grades in school. This pressure has caused me to feel anxiety everyday and perfect all homework assignments which I do not have time for.\n"
+    },
+    {
+      "id": "551",
+      "activation": 31.863582611083984,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "It is finals week and i have a lot to do. I have been having bad dreams about my grades and future.\nhello"
+    },
+    {
+      "id": "893",
+      "activation": 31.678543090820312,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I am currently depressed with my grades at school and that I am not getting certain subject matter. It's causing me a great deal of emotional stress\nHello"
+    },
+    {
+      "id": "658",
+      "activation": 31.526073455810547,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Because of my classes going completely online, it's been incredibly hard for me to keep up in my classes. Because of this, my grades are falling dramatically and I'm afraid that I won't be able to continue in college if next semester is also like this. I've tried reaching out to my professors, but most of them have been unhelpful with my situation.\n"
+    },
+    {
+      "id": "1208",
+      "activation": 30.976825714111328,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Distance learning is difficult. I'm having trouble with school and my grades seem to be dropping.\n"
+    }
+  ],
+  "5591": [
+    {
+      "id": "73",
+      "activation": 62.862571716308594,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I have been diagnosed with PTSD from war in Iraq.  I am depressed and need help to get through the days.\n"
+    },
+    {
+      "id": "102",
+      "activation": 59.55241775512695,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I have been suffering from depression for many years due to emotional trauma\nhello"
+    },
+    {
+      "id": "514",
+      "activation": 58.77760314941406,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am battling with letting my past childhood trauma effect my relationship and the raising of my child.\nHello. I am battling with my childhood trauma that i feel is affecting my everyday life with my child and spouse. I don't know how to tell my spouse about my childhood in fear he doesn't want to be with someone with a upbringing such as mine."
+    },
+    {
+      "id": "122",
+      "activation": 43.499515533447266,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "Car accident led to traumatic brain injury and PTSD having nightmares 2x a week.\nHello there. In the past 3 years, I have gotten into 2 car accidents. Neither of them were my fault. I sustained a concussion/traumatic brain injury and am experiencing depression and PTSD.\n I have nightmares of crashing at least 2x a week. I am seeing a therapist, but due to the pandemic we are not meeting in person "
+    },
+    {
+      "id": "1159",
+      "activation": 35.93035125732422,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I'm a therapist and I'm getting burned out on the job.\nHi, how are you?"
+    },
+    {
+      "id": "87",
+      "activation": 33.43315887451172,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I am scared to open myself up to others such as men because I do not want my heart to be broken but it is also due to my insecurities about my looks and weight.  there is one guy who likes me that live in france but I am not sure if I should pursue him or not.\n"
+    },
+    {
+      "id": "989",
+      "activation": 31.193466186523438,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Feelings of sadness, disappointment, or hopelessness can be a healthy reaction to life\u2019s challenges. Normally, these feelings come in waves, are tied to thoughts or reminders of challenging situations, only last for a short period of time, and don\u2019t interfere with  school, work, or relationships.\n"
+    },
+    {
+      "id": "1270",
+      "activation": 28.258907318115234,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Had addiction that lead to time in prison. Recently released but things are not falling in place. General anxiety disorder.\nHi. Is someone there?"
+    }
+  ],
+  "5623": [
+    {
+      "id": "821",
+      "activation": 52.9794921875,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I really like this man. He was attractive and spoiled me. I thought it was going to work out. Then I found out from another friend he found another woman to have sex with. It hurt me a lot!\nI am so embarassed and saddened.\n I can not believe he cheated on me.\n I thought we were going to work out. I was really attracted into him and I cared for him a lot.\n I wanted to date him longer.\n Thank Goodne"
+    },
+    {
+      "id": "513",
+      "activation": 51.373756408691406,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I am having trouble getting over the loss of a friendship that was important to me. I was very close to someone who acted as though he was my best friend but secretly didn't care for me at all. Eventually he told me so, and every time I think about it it feels like a punch in the stomach, even years later.\nHello."
+    },
+    {
+      "id": "61",
+      "activation": 47.02460861206055,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My girlfriend and I broke up due to all the fights we were having. It was mutual but it was still sad. I felt as if my life had ended and everything was in black and white. I was sad for a year afterwards.\n"
+    },
+    {
+      "id": "583",
+      "activation": 43.76101303100586,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 2.0,
+      "text": "my friend has a new friend\nhi, how are you?  My friend, My best friend, has a new friend and hardly has time for me anymore, we have been friend for over ten years. this hurts"
+    },
+    {
+      "id": "498",
+      "activation": 42.88467025756836,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I had a situation which is actually forced me to break up with my partner. It gives me pain. However I strongly believed that my partner would feel about this. But he just took it easy. This hurts me a lot.\n"
+    },
+    {
+      "id": "869",
+      "activation": 42.26103591918945,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My partner said he loved me and led me on.  Then he went to cheat on me after one year of pretending he truly loved me.  I am so sad and lonely and he is always with friends.  It just isn't fair.\nHow could my partner say he loves me, go out with me for one year and then cheat."
+    },
+    {
+      "id": "752",
+      "activation": 38.12569808959961,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I thought I was going to marry my girlfriend but then she ended up cheating on me.  It broke my heart.  I don't know if I'll ever be able to trust a girl again.\nI need help I broke up with my girlfriend and i'm very sad and don't know what to do\n can you provide any assistance?"
+    },
+    {
+      "id": "524",
+      "activation": 37.351619720458984,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a complicated relationship with a girl I really loved. She told me she needed space and did not want to talk much then 3 days later she told me that we were done. This came out of nowhere and was shocking. It left me very sad and depressed.\n"
+    }
+  ],
+  "6162": [
+    {
+      "id": "152",
+      "activation": 17.72771644592285,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 2.0,
+      "text": "COVID-19 has completely ruined my family's travel plans. Instead of travelling to see them, we have to stay home.\n"
+    },
+    {
+      "id": "891",
+      "activation": 13.30871868133545,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "The COVID-19 pandemic has caused me to be depressed.  I am sad because there is nowhere we can go.  We have to stay home and that is getting depressing.  My husband and I want to travel but we can't.  We are retired and feel as though our lives are being destroyed.\n"
+    },
+    {
+      "id": "13",
+      "activation": 12.78014087677002,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Not having enough friends nearby.  My three nearby friends went away for holidays, so I have no one to spend time with over this weekend.\n"
+    },
+    {
+      "id": "712",
+      "activation": 11.627620697021484,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "The ongoing pandemic.  My husband I like to travel and planned that for our retirement years.  I feel we have lost a whole year already and only have taken one trip.  We usually do 5-8 trips each year.\n"
+    },
+    {
+      "id": "413",
+      "activation": 10.650827407836914,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I have/had a friend who now lives on the opposite coast from me. After 15 years out of touch, we recently reconnected, and we chat by text, and met up a couple times. But now he's demanding an apology that I don't owe him.\n"
+    },
+    {
+      "id": "536",
+      "activation": 10.018712997436523,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My husband decided to quit his job for 2 weeks, and we weren't able to get unemployment. Now he's laid off for the season right before Christmas. The teenagers are out of control, and I feel like the one person I want to give Christmas too, my toddler, is the one suffering because of all this.\nHello"
+    },
+    {
+      "id": "345",
+      "activation": 9.89583683013916,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I inherited some money, because both of my parents died last year. I moved to a new state, bought a house I love... but I just feel empty, and alone.\n"
+    },
+    {
+      "id": "206",
+      "activation": 9.305234909057617,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Well we are at different places in our lives. My partner wants to leave to go to another state to be with her cousin. I want to stay around the family we have here already.\n"
+    }
+  ],
+  "6326": [
+    {
+      "id": "1043",
+      "activation": 51.39325714111328,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I have a friend who knew me since I was little, she is closer to my mother's age so she is kinda like my aunt growing up. She always treat me like I was little. I understand that she knew me since I was little. But I'm a grown woman now and I want our relationship to go far and grow more. I tried to explain it to her but she is not getting it. It's made me feel sad that we can't move our relations"
+    },
+    {
+      "id": "33",
+      "activation": 50.34249496459961,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have a friend who is mad at me because I told her to pull up her mask while she was talking to me. She became very offended and actually started yelling at me as to how I am healthy and will live through Corona if I caught it. I reminded her about my family and other people but she is stubborn. She is just now starting to believe Corona is real.\nHi!"
+    },
+    {
+      "id": "79",
+      "activation": 49.13881301879883,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I got a B+ in a class that I deserved an A- in and when I contacted the professor, he called me a liar. This really put me in a bad mood because I tried really hard in his class and he would not hear my case out.\n"
+    },
+    {
+      "id": "470",
+      "activation": 49.091468811035156,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "Internet Porn & live webchat dating sites\nI'm looking for support in regards to a recent break up My boyfriend/fiance seems to be a serial and or chronic masturbator When I looked at his files in his computer it was shocking! Are you there? I am seeking some support in this crazy world?\n The thing is that his files contained really gross porn and live webcam sites. What should I do? When I confron"
+    },
+    {
+      "id": "538",
+      "activation": 48.234439849853516,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My coworker is constantly telling me what to do like she is my boss. I told her about it and she still does it. I cannot make a move without criticism or a comment on how to do it her way. I how to do my job and it angers me when she expects me to do it her way.\n"
+    },
+    {
+      "id": "1267",
+      "activation": 47.4827880859375,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My father will not talk to me anymore because he is obsessed with Trump. So I call him out, and he now does not speak to or acknowledge me. We have been close until this happened, it struck me as bizarre.\n"
+    },
+    {
+      "id": "442",
+      "activation": 46.45674514770508,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I am deciding if I should break up with my boyfriend or not because we are fighting a lot\n"
+    },
+    {
+      "id": "254",
+      "activation": 46.413063049316406,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "my 4 years girlfriend broke up with me because she taught i was cheating on her. I have been trying to explain my self but she is not listening to any reason\n"
+    }
+  ],
+  "7220": [
+    {
+      "id": "464",
+      "activation": 57.91804885864258,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "My girlfriend broke up with me and now I have no motivation and I am depressed most of the time.\nHello?"
+    },
+    {
+      "id": "1117",
+      "activation": 51.07904815673828,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My wife cheated on me and wanted a divorce.  I have been super depressed.  My house is a mess.  I have a small business that I have let go.  I need to get up and get things done but have no motivation.  I need help getting motivated again.\nI should add (although it doesn't matter).  I'm female married to a female."
+    },
+    {
+      "id": "1139",
+      "activation": 49.93442153930664,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I have a job that does not fulfill my goals for myself. I used to love my job but coronavirus has made it hard to enjoy. It is frequent that I have nothing to do and instead sit at my desk and think about all the other things I could do.\n"
+    },
+    {
+      "id": "1225",
+      "activation": 48.198089599609375,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I just cannot find motivation to work and live. I am depressed and want to do nothing but stay in a hole and sleep. My work performance is suffering and I have no energy.\nHello, I hope you can help."
+    },
+    {
+      "id": "844",
+      "activation": 47.22195816040039,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I used to love my field of study, But soon after entering the university I started skipping the classes and failing. I lost my interest and there was nothing to motivate me.\n"
+    },
+    {
+      "id": "286",
+      "activation": 46.89568328857422,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Currently in college and 21, at this cross roads in my life and I just feel lost and unmotivated. I barely know who I am and the things I used to enjoy are a lot harder to get myself to do. I barely have any friends, and yea things just seem a lot less fun.\n"
+    },
+    {
+      "id": "972",
+      "activation": 46.82633972167969,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 3.0,
+      "text": "I have no motivation to finish my work assignments\n"
+    },
+    {
+      "id": "224",
+      "activation": 45.73974609375,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "Had to work till 11pm and up early the next morning. No emotional support and completely drained of all energy. Have no desire to continue with the job, but need to get paid.\n"
+    }
+  ],
+  "7394": [
+    {
+      "id": "453",
+      "activation": 22.53190803527832,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I am worried about my grades after I reviewed a low pass in my Geology class this semester. I plan to apply to law school after I graduate and worry about how this will impact that.\nHello. Thank you for listening to my disunion.  situation"
+    },
+    {
+      "id": "454",
+      "activation": 21.69099235534668,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My friend is not treating me the way that a friend is supposed to be treating me\nHello I am having pro\\blems with a friend"
+    },
+    {
+      "id": "692",
+      "activation": 21.34331703186035,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I am worried about a friend. Since lockdown they have not been in contact and whenever I try to get in touch with them they rarely respond.\nHello"
+    },
+    {
+      "id": "567",
+      "activation": 20.947284698486328,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "I am fearful about changing a job during COVID but I am not happy at current job\n"
+    },
+    {
+      "id": "802",
+      "activation": 19.4500675201416,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Nervous about a test in the future because I do not know if I am learning well enough because of lack of in-person teaching.\nhello\n anybody home?"
+    },
+    {
+      "id": "513",
+      "activation": 18.87974739074707,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I am having trouble getting over the loss of a friendship that was important to me. I was very close to someone who acted as though he was my best friend but secretly didn't care for me at all. Eventually he told me so, and every time I think about it it feels like a punch in the stomach, even years later.\nHello."
+    },
+    {
+      "id": "80",
+      "activation": 18.59932518005371,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "I am having worries about an old test I failed in university. It didn't affect my academic future and I passed the class with an A, but it still haunts me.\nGood evening"
+    },
+    {
+      "id": "997",
+      "activation": 18.509899139404297,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I've had a drinking problem for a few years now, and I know that I need to seek help now. I just am having a hard time finding the motivation to, and I'm having a hard time with being worried about being judged for my drinking and other addiction problems. I'm worried about how the counselors will see me, how others at a rehab will view me, and any one else that I have to share my story with. I'm "
+    }
+  ],
+  "7442": [
+    {
+      "id": "474",
+      "activation": 45.723777770996094,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I will be losing my job in January.  I am very worried about finding a new one.\nHello.  Maybe you can help me calm down.  I just found out that I'm losing my job in January. (1)"
+    },
+    {
+      "id": "475",
+      "activation": 45.723758697509766,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I will be losing my job in january.  I am very fearful about finding a new one.\n"
+    },
+    {
+      "id": "493",
+      "activation": 45.717864990234375,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "I will be losing my job in January.  I am very worried about looking for another one at this time.\n"
+    },
+    {
+      "id": "723",
+      "activation": 37.40353012084961,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "a friend is going in for quadruple bypass surgery\nhi"
+    },
+    {
+      "id": "104",
+      "activation": 36.50548553466797,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I just was told that I ma out of a job as of January 15th.  I am going to get paid for those two weeks in January that I won't be with the company.\nWell, I have some bad news. I am going to lose my damn job!\n Can you please help??"
+    },
+    {
+      "id": "534",
+      "activation": 35.482818603515625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Going to lose my job in January, not sure what to do about that.\nJust found out my position will be eliminated in January.  Freaking out! 1"
+    },
+    {
+      "id": "314",
+      "activation": 35.190338134765625,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "My  health is crazy and I may have to face a major surgery. I have a severe auto immune disorder and even though I've had it for 8 years you never get used to it.\n"
+    },
+    {
+      "id": "761",
+      "activation": 35.10043716430664,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "friend has possible COVID and going to hospital today for tests\nHello there"
+    }
+  ],
+  "7540": [
+    {
+      "id": "306",
+      "activation": 42.75885009765625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am very nervous about my fianl paper.\n"
+    },
+    {
+      "id": "1118",
+      "activation": 41.588775634765625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "During the past 2.5 years I have been sober, my mentor along the way turned into my very best friend and now the love of my life...but I am married, and so is she...and I have absolutely no one i can talk to now about this.\n"
+    },
+    {
+      "id": "686",
+      "activation": 41.49267578125,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "lack of job has been a problem\n"
+    },
+    {
+      "id": "559",
+      "activation": 40.9974250793457,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I'm worried that my career is not developing and I have no growth\nhello"
+    },
+    {
+      "id": "321",
+      "activation": 40.77583312988281,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am worried my child is not keeping up with his class.\n"
+    },
+    {
+      "id": "1035",
+      "activation": 40.77452087402344,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I have been having issues with my children since the pandemic started. I feel overwhelmed with work, home, children, distance learning and no help and have been responding with anger.\n"
+    },
+    {
+      "id": "871",
+      "activation": 40.6730842590332,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "A build up of things over time, and some recent things\n"
+    },
+    {
+      "id": "1183",
+      "activation": 40.638275146484375,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Ever since the insurgent of Covid-19 ,I was hit hard when I was relieved from my full-time job for a non justifiable reason. I blame it to Covid because business was slow and it affected production. I was so frustrated and I didn't know what next to do as I had past due bills and family to take care of. I started applying for government benefits none was fast coming forth and requires a lot of pro"
+    }
+  ],
+  "8218": [
+    {
+      "id": "1064",
+      "activation": 24.698198318481445,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I met Ivy a couple of years ago at the park. It only took one glimpse to feel my heart sparked. We kicked off things slowly, its been two years now. She confessed her love to me and I did the same. I was planning to propose to her when i found out she is pregnant with another mans child. I am broken, my future is no more and I feel my life is meaningless\n"
+    },
+    {
+      "id": "1240",
+      "activation": 24.49039649963379,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a relationship with someone that took 5 years. We were planning on building a home together and he liked the idea and promised we would pull through together. I loved him so much that I would literary do nothing to heart his feeling. We built friendship for years and we had something beautiful and close to perfection. As time went on, I did not know what went wrong but he started showing "
+    },
+    {
+      "id": "315",
+      "activation": 23.617292404174805,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 5.0,
+      "text": "Going through a divorce.  Wife is cheating on me.\n"
+    },
+    {
+      "id": "61",
+      "activation": 22.475099563598633,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My girlfriend and I broke up due to all the fights we were having. It was mutual but it was still sad. I felt as if my life had ended and everything was in black and white. I was sad for a year afterwards.\n"
+    },
+    {
+      "id": "617",
+      "activation": 22.248029708862305,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a relationship with the most beautiful woman that I have ever seen or been with. We have been dating for about 3 years and I was planning on spending the rest of my life with her. But I eventually lost her and everything all in a matter of months.\n"
+    },
+    {
+      "id": "917",
+      "activation": 21.913639068603516,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I am upset with my best friend over the results of the election. We generally agree not to discuss politics, but the controversy over Biden's win over Trump has us split. I am angry that she keeps bringing it up.\nHello"
+    },
+    {
+      "id": "328",
+      "activation": 21.736312866210938,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend and I broke up and I cant stop crying. I am depressed about being alone.\nI am having a really hard time in my life right now and need support."
+    },
+    {
+      "id": "1286",
+      "activation": 21.36385154724121,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "Me and my girlfriend got into a fight over holiday break that I thought could be fixed but instead ended up in us breaking up\nI face the situation of me being sad because I thought we could let this fight go over time but instead it has lead to us breaking up"
+    }
+  ],
+  "8965": [
+    {
+      "id": "554",
+      "activation": 14.55577564239502,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I will lose my job in January\nHello - I found out I'm losing my job in January.  I'm so very worried"
+    },
+    {
+      "id": "168",
+      "activation": 14.011131286621094,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "it has been difficult to get another job after i was furloughed\n"
+    },
+    {
+      "id": "1196",
+      "activation": 13.742828369140625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I've lost my job due to layoffs and have a mountain of debt to pay off. Not sure where I will get the funds. I'm worried I will lose my car and even my house.\nhello?"
+    },
+    {
+      "id": "1023",
+      "activation": 13.724218368530273,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "sleep problems with over depression have adverse effects cognitive and behavioral functions.\n"
+    },
+    {
+      "id": "169",
+      "activation": 12.900494575500488,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "The fact that my job does not take my health seriously\n"
+    },
+    {
+      "id": "859",
+      "activation": 12.61225414276123,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I dewl shameful for some of my actions in the past\n"
+    },
+    {
+      "id": "385",
+      "activation": 12.509678840637207,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "Friends do not want to hang out due to pandemic\n"
+    },
+    {
+      "id": "90",
+      "activation": 12.334029197692871,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I wanted to start having sex with other women from the Internet and my wife would not allow it.\n"
+    }
+  ],
+  "9650": [
+    {
+      "id": "574",
+      "activation": 36.71383285522461,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Friday while out finishing up my last minute shopping for the Thanksgiving holiday I got a call from my best friend\u2019s sister stating she was taken to the hospital. I left the store and rushed to the hospital. When I got there my friend\u2019s family members and my fiance were already there. My best friend sister greeted me and she told me my best friend has AIDS and has not been taking her medicine. I'"
+    },
+    {
+      "id": "301",
+      "activation": 34.48628234863281,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I messed up, my girl friend  got pregnant two months to my wedding with my fianc\u00e9e wedding\n"
+    },
+    {
+      "id": "978",
+      "activation": 27.57391357421875,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Stress induced by a multitude of issues happening seemingly at once. This essentially started with a problem with my ex-gf and her pregnancy. She immediately cut me off once she gave birth, so I haven't met or seen my child. It's been 7 months.\n"
+    },
+    {
+      "id": "144",
+      "activation": 25.407148361206055,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I broke up with my ex partner and found out they cheated on me\nHi"
+    },
+    {
+      "id": "261",
+      "activation": 23.1693115234375,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I got married to a woman that I loved so much ,this was five years ago after the death of my first wife. Unfortunately this woman lied to me that she was divorced but in real sense she was not divorced .After two yeas ,the husband appeared and messed my marriage to her. This put me into depression.\n"
+    },
+    {
+      "id": "860",
+      "activation": 22.43027114868164,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I am fighting with my parents because I am 17 and have just began my first relationship and my parents have grounded me after finding out that I am dating before the age of 18\nhi\n is there someone there\n Can you help me\n hello\n did you leave the chat\n Please talk to me I need help!"
+    },
+    {
+      "id": "1064",
+      "activation": 19.145977020263672,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I met Ivy a couple of years ago at the park. It only took one glimpse to feel my heart sparked. We kicked off things slowly, its been two years now. She confessed her love to me and I did the same. I was planning to propose to her when i found out she is pregnant with another mans child. I am broken, my future is no more and I feel my life is meaningless\n"
+    },
+    {
+      "id": "1171",
+      "activation": 17.86998176574707,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I tested positive for Covid.\nHello, I am feeling very sad because I tested positive for Covid this week. I am in quarantine away from my family."
+    }
+  ],
+  "10001": [
+    {
+      "id": "811",
+      "activation": 39.49774932861328,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "My set of friends with include 6 close women are falling apart because of not communicating often and not being physically close to one another. It is really weird how being apart from one another can really change strong relationships. I am still close with everyone but I can not say the same about everyone else. We have all known each other for 25 years and it makes me sad and anxious that when "
+    },
+    {
+      "id": "1089",
+      "activation": 35.460994720458984,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "my close friend became an avid antivaxxer and felt it was his job to pressure me over it...he wouldn't drop it and so i had to cut off communication, at least for now.\nhi"
+    },
+    {
+      "id": "845",
+      "activation": 33.59811019897461,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 2.0,
+      "text": "My friend thinks I put her second ever since I had children and she no longer wants to continue our 13 year friendship\nI do not what what to do  Do you think I should just stop being friends wither?"
+    },
+    {
+      "id": "244",
+      "activation": 31.957244873046875,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "Since I have to practice social distancing and isolate with the pandemic, I have been feeling more depressed. I miss hanging out with my friends and family.\n"
+    },
+    {
+      "id": "513",
+      "activation": 31.402130126953125,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I am having trouble getting over the loss of a friendship that was important to me. I was very close to someone who acted as though he was my best friend but secretly didn't care for me at all. Eventually he told me so, and every time I think about it it feels like a punch in the stomach, even years later.\nHello."
+    },
+    {
+      "id": "692",
+      "activation": 31.400508880615234,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I am worried about a friend. Since lockdown they have not been in contact and whenever I try to get in touch with them they rarely respond.\nHello"
+    },
+    {
+      "id": "405",
+      "activation": 30.974788665771484,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "Me and my best friend are drifting apart. She never seems to want to hang out anymore.\nHello"
+    },
+    {
+      "id": "1278",
+      "activation": 29.61821746826172,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I feel invisible wherever I go. No one seems to notice me or wants to talk to me. I try to make conversation but nothing seems to work. I just get overlooked like I am not even there.\n"
+    }
+  ],
+  "10573": [
+    {
+      "id": "980",
+      "activation": 38.10984420776367,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I am divorced and my kids live most of time with my ex wife in another state. I do not know what to do when I am in the depressed mood I feel so down in the dumps thinking of my kids. My ex wife tells them lies about me saying I left them. I came to Tennessee when I found out my mom had cancer and I got out of the military.\n"
+    },
+    {
+      "id": "681",
+      "activation": 35.666847229003906,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "my girlfriend was break up with me i found out that she was cheating on me\nhi"
+    },
+    {
+      "id": "268",
+      "activation": 35.415260314941406,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My close friend committed a mistake. I truly informed her and argued to rectify the mistake. But she opposed and tried to avoid me and she scolded me more. Moreover she told all our friends that  I am doing jealously and it was irritating her. This event make me very depressed.\nhi help to solve my problem"
+    },
+    {
+      "id": "307",
+      "activation": 34.958763122558594,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My partner broke up with me and I'm really upset about this we've been together for 4 years and all of a sudden they decided that they didn't want to continue the relationship\n"
+    },
+    {
+      "id": "793",
+      "activation": 34.0918083190918,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I have been out of work and my father passed now we have to move to a smaller house and I am my mothers care giver\nhello\n hello?"
+    },
+    {
+      "id": "940",
+      "activation": 33.813262939453125,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "my friend stud me up for a weekend trip cost was then all on me and she has been badmouthing me ever since. Saying I am the bad person because of a voicemail left her\nhi how are you"
+    },
+    {
+      "id": "1169",
+      "activation": 33.07707595825195,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 5.0,
+      "text": "one of my friends cheated on her boyfriend.\nHi can you help me with my problem?"
+    },
+    {
+      "id": "820",
+      "activation": 32.93394088745117,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "i have discontinued my studies due to financial problems. i feel like i am depressed lately.\n"
+    }
+  ],
+  "10734": [
+    {
+      "id": "1193",
+      "activation": 41.00932693481445,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I HAVE NOT worked in 4 years and i feel very ashamed\n"
+    },
+    {
+      "id": "997",
+      "activation": 32.828006744384766,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I've had a drinking problem for a few years now, and I know that I need to seek help now. I just am having a hard time finding the motivation to, and I'm having a hard time with being worried about being judged for my drinking and other addiction problems. I'm worried about how the counselors will see me, how others at a rehab will view me, and any one else that I have to share my story with. I'm "
+    },
+    {
+      "id": "310",
+      "activation": 31.245346069335938,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "Daily, normal activites of life are hard for me to be motivated to do or to complete them at all due to my depression. I feel ashamed that I am not like other people who can complete things like hygiene care without a struggle.\n"
+    },
+    {
+      "id": "749",
+      "activation": 26.54263687133789,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I can't find a job since I've been staying home with children for so many years. I'm starting to feel a shame because I am having trouble paying bills.\n"
+    },
+    {
+      "id": "386",
+      "activation": 25.360692977905273,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "as a new mom , i wanted to spend much time with baby , i took break from work but my mind became too lazy to get back work so i lost job .still my brain not yet all agree for try new job  because of baby .I need much money to take care of entire family of 6 .I shame on my self why i thinking like this\nhi . god morning"
+    },
+    {
+      "id": "821",
+      "activation": 24.415115356445312,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I really like this man. He was attractive and spoiled me. I thought it was going to work out. Then I found out from another friend he found another woman to have sex with. It hurt me a lot!\nI am so embarassed and saddened.\n I can not believe he cheated on me.\n I thought we were going to work out. I was really attracted into him and I cared for him a lot.\n I wanted to date him longer.\n Thank Goodne"
+    },
+    {
+      "id": "859",
+      "activation": 18.328847885131836,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I dewl shameful for some of my actions in the past\n"
+    },
+    {
+      "id": "130",
+      "activation": 17.5065975189209,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "COVID-19 made me lose my beautiful job which I admire a lot and I am searching for another one which is not fort coming. Please what can I do now?\n"
+    }
+  ],
+  "10918": [
+    {
+      "id": "416",
+      "activation": 45.26227951049805,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "Worried about my parent's reaction to my exam grades\nHello"
+    },
+    {
+      "id": "391",
+      "activation": 44.984771728515625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "getting new year present for my parent\nhi"
+    },
+    {
+      "id": "511",
+      "activation": 43.738441467285156,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "My parents are making me going into a career path that I don't like.\n"
+    },
+    {
+      "id": "406",
+      "activation": 43.72659683227539,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I was scheduled to take my vacation after next week on Christmas week but due to some people quitting my boss suggested that I will have to work , I will not work because I already have plans but I am afraid that if I don\u2019t work she will cut my hours when I come back\n"
+    },
+    {
+      "id": "843",
+      "activation": 43.72409439086914,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My parents are always telling me I should be disciplining my children differently.  Things are different than when they raised us.\nI can't take it anymore the stress from my parents.  They don't acknowledge I am doing my best."
+    },
+    {
+      "id": "981",
+      "activation": 43.706722259521484,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My parents grounded me for something I didn't do. My sibling broke the TV, I did not!!\nHello"
+    },
+    {
+      "id": "955",
+      "activation": 43.706722259521484,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "My parents have this expectation of me to give back to them even though I'm not financially stable yet\n"
+    },
+    {
+      "id": "363",
+      "activation": 42.967262268066406,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My boss reduced my pay so that he gets a bonus\nHi"
+    }
+  ],
+  "10975": [
+    {
+      "id": "918",
+      "activation": 33.10393524169922,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I have anger issues which has made me lose a lot of friends. I really need someone to help me get out of this before I hurt myself.\nHello Nice meeting you"
+    },
+    {
+      "id": "187",
+      "activation": 31.2462100982666,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "My son had heart surgery this year and is in the midst of being diagnosed with CP. I work with a lot of people and am terrified I could catch COVID and it will kill him.\nGood afternoon/evening"
+    },
+    {
+      "id": "983",
+      "activation": 30.92894172668457,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I keep putting of my work because I'm afraid i'll fail at it. I just need to process the data, but I don't know why I keep putting it off. I feel angry at myself\n"
+    },
+    {
+      "id": "912",
+      "activation": 30.425683975219727,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "i worry that they will never stop pressuring me to go back to work. even though i have a disability that keeps me from doing that. the thought of talking about it makes me feel major anxiety\n"
+    },
+    {
+      "id": "514",
+      "activation": 29.963760375976562,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am battling with letting my past childhood trauma effect my relationship and the raising of my child.\nHello. I am battling with my childhood trauma that i feel is affecting my everyday life with my child and spouse. I don't know how to tell my spouse about my childhood in fear he doesn't want to be with someone with a upbringing such as mine."
+    },
+    {
+      "id": "1068",
+      "activation": 28.591167449951172,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I am on short term disability and I am afraid I will lose my job if I don't go back soon.\nHello good afternoon."
+    },
+    {
+      "id": "563",
+      "activation": 28.562238693237305,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "SInce my divorce, I am constantly worried about being able to pay my bills and general sad most of the time.  The Covid issue is making it worst.\nhello"
+    },
+    {
+      "id": "406",
+      "activation": 28.13388442993164,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I was scheduled to take my vacation after next week on Christmas week but due to some people quitting my boss suggested that I will have to work , I will not work because I already have plans but I am afraid that if I don\u2019t work she will cut my hours when I come back\n"
+    }
+  ],
+  "11202": [
+    {
+      "id": "918",
+      "activation": 27.690473556518555,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I have anger issues which has made me lose a lot of friends. I really need someone to help me get out of this before I hurt myself.\nHello Nice meeting you"
+    },
+    {
+      "id": "1281",
+      "activation": 24.947389602661133,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "i broke up with my partner and am feeling like i should even commit suiside, i was played a fool\nhello\n anyone there"
+    },
+    {
+      "id": "770",
+      "activation": 22.941791534423828,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I am in a deep depression, have no friends or family to talk to. I also started drinking\nHi, I am looking for someone to talk to"
+    },
+    {
+      "id": "1026",
+      "activation": 22.36656379699707,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "Looking in the mirror I know I\u2019m fine enough to go out in public. But I still feel horrible about what I see. And I know it\u2019s never going to be good enough.\nDark situation I can do better  What do you think? Perhaps it\u2019s all in my head.  Or maybe I\u2019m expected to feel a certain way.  I can try to ignore it.  Sometimes that is hard.  I will look to positive experiences  That way once the darkness ta"
+    },
+    {
+      "id": "344",
+      "activation": 19.97496223449707,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Right now dealing with all the shutdowns I have felt pretty depressed. I'm a stay at home mom with 4 kids and its hard to me to manage day to day. My husbands work hours have been reduced and with the kids being home full time I never get a break. I'm always overwhelmed.\n"
+    },
+    {
+      "id": "997",
+      "activation": 19.438627243041992,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I've had a drinking problem for a few years now, and I know that I need to seek help now. I just am having a hard time finding the motivation to, and I'm having a hard time with being worried about being judged for my drinking and other addiction problems. I'm worried about how the counselors will see me, how others at a rehab will view me, and any one else that I have to share my story with. I'm "
+    },
+    {
+      "id": "338",
+      "activation": 19.340852737426758,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "My son is a recovering meth addict and has relapsed again. After two weeks of using he admitted himself back into rehab as he as done many times in the past without a lot of success. I am afraid it will be the same this time, that he will get out of rehab and then start using again.\n"
+    },
+    {
+      "id": "735",
+      "activation": 18.544145584106445,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Since getting a new job I feel like I'm constantly trying to prove myself. I measure myself against other people and just don't feel I'm good enough I'm having a real issue with my confidence at the moment\nHi there"
+    }
+  ],
+  "11217": [
+    {
+      "id": "498",
+      "activation": 47.779273986816406,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I had a situation which is actually forced me to break up with my partner. It gives me pain. However I strongly believed that my partner would feel about this. But he just took it easy. This hurts me a lot.\n"
+    },
+    {
+      "id": "435",
+      "activation": 45.96166229248047,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "My business is suffering because of the pandemic. I'm very worried I won't be able to pay my bills soon.\n"
+    },
+    {
+      "id": "631",
+      "activation": 39.854026794433594,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I have been getting low grades lately and am scared I will be thrown out of my University.\nHi there, could you please give me some advice?"
+    },
+    {
+      "id": "472",
+      "activation": 39.67490768432617,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My depression is getting worse and worse due to this pandemic. I feel like things will turn for the worse in my life.\nHi, how are you doing today?"
+    },
+    {
+      "id": "247",
+      "activation": 39.157684326171875,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 3.0,
+      "text": "I recently lost my job and I am worried that i will not able to pay my bills. This situation is making me anger.\nhello"
+    },
+    {
+      "id": "752",
+      "activation": 38.778167724609375,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I thought I was going to marry my girlfriend but then she ended up cheating on me.  It broke my heart.  I don't know if I'll ever be able to trust a girl again.\nI need help I broke up with my girlfriend and i'm very sad and don't know what to do\n can you provide any assistance?"
+    },
+    {
+      "id": "1109",
+      "activation": 38.56513977050781,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I am in a critical situation in need of money, urgently for my business. I was sure my friend will help me. To my surprise, he has refused, in spite of my help to him previously when he was in a similar situation.\n"
+    },
+    {
+      "id": "1080",
+      "activation": 38.486167907714844,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I worried if I will be able to complete my degree.\n"
+    }
+  ],
+  "11232": [
+    {
+      "id": "123",
+      "activation": 32.01097106933594,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I have to repeat one of my classes over winter break, but I have plans with family. I will lose my scholarship if i dont pass\n"
+    },
+    {
+      "id": "1258",
+      "activation": 31.83941650390625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have finals coming up soon and I also have a lot of other stuff going on in my life and I am very stressed.\nHi"
+    },
+    {
+      "id": "406",
+      "activation": 30.778324127197266,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I was scheduled to take my vacation after next week on Christmas week but due to some people quitting my boss suggested that I will have to work , I will not work because I already have plans but I am afraid that if I don\u2019t work she will cut my hours when I come back\n"
+    },
+    {
+      "id": "20",
+      "activation": 29.40648651123047,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I had a huge fight with my girlfriend and she left me.  She accused me of neglecting her even though I needed to spend time with my family and spent as much time with her as I could.\nHi I am feeling blue, things aren't going well at all"
+    },
+    {
+      "id": "574",
+      "activation": 27.817150115966797,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Friday while out finishing up my last minute shopping for the Thanksgiving holiday I got a call from my best friend\u2019s sister stating she was taken to the hospital. I left the store and rushed to the hospital. When I got there my friend\u2019s family members and my fiance were already there. My best friend sister greeted me and she told me my best friend has AIDS and has not been taking her medicine. I'"
+    },
+    {
+      "id": "224",
+      "activation": 27.68572998046875,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "Had to work till 11pm and up early the next morning. No emotional support and completely drained of all energy. Have no desire to continue with the job, but need to get paid.\n"
+    },
+    {
+      "id": "658",
+      "activation": 26.938528060913086,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Because of my classes going completely online, it's been incredibly hard for me to keep up in my classes. Because of this, my grades are falling dramatically and I'm afraid that I won't be able to continue in college if next semester is also like this. I've tried reaching out to my professors, but most of them have been unhelpful with my situation.\n"
+    },
+    {
+      "id": "501",
+      "activation": 26.784168243408203,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "in this covid time , my job in trouble .I tested covid positive and unble to attended my office hours fro 2 months .My manager thought i joined another company but i was not yet all healthy to do  any job .And i became pregnant in this covid time .I scaring how can i handle baby and job .I need much money but my manager not agree to give job\n"
+    }
+  ],
+  "11439": [
+    {
+      "id": "537",
+      "activation": 31.51529312133789,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "Have an essay due Monday and haven\u2019t even finished the lessons. I feel like I shouldn\u2019t be doing this degree\n"
+    },
+    {
+      "id": "802",
+      "activation": 25.539077758789062,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Nervous about a test in the future because I do not know if I am learning well enough because of lack of in-person teaching.\nhello\n anybody home?"
+    },
+    {
+      "id": "240",
+      "activation": 23.704748153686523,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Feeling depressed due to COVI, looking for change.\nHi"
+    },
+    {
+      "id": "985",
+      "activation": 21.675764083862305,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "Unable to fall asleep and the sleep through the night have been like this for a very long time\nHI I have such trouble sleeping"
+    },
+    {
+      "id": "295",
+      "activation": 21.595556259155273,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Bills are piling up and I can't seem to get a job. I have been applying everywhere.\nHi"
+    },
+    {
+      "id": "220",
+      "activation": 20.95008659362793,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "Moved to a new location and haven't met any new friends and now with Covid it is impossible.\nHi"
+    },
+    {
+      "id": "416",
+      "activation": 19.58296775817871,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "Worried about my parent's reaction to my exam grades\nHello"
+    },
+    {
+      "id": "1039",
+      "activation": 19.576982498168945,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Worried about my daughter abd her academic struggles. She has a genetic condition and some learning differences. Struggling to cope to work and do day to day things and give her as much support as she needs.\n"
+    }
+  ],
+  "11609": [
+    {
+      "id": "989",
+      "activation": 68.09481048583984,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Feelings of sadness, disappointment, or hopelessness can be a healthy reaction to life\u2019s challenges. Normally, these feelings come in waves, are tied to thoughts or reminders of challenging situations, only last for a short period of time, and don\u2019t interfere with  school, work, or relationships.\n"
+    },
+    {
+      "id": "450",
+      "activation": 67.1050796508789,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "There aren't any specific events currently happening to cause anxiety, it's more of an inability to turn off my brain.  If there are issues in my life, I definitely overthink them and that causes a downward spiral into depression.\n"
+    },
+    {
+      "id": "650",
+      "activation": 65.44457244873047,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "For the last few weeks everything is an effort. I just can't get motivated. Why clean the house it will just get messed up again and no one else cares. I feel bad for my dog I don't even take him for walks anymore. Things that usually cheer me up or make me happy just seem pointless. No matter how hard I try I get nowhere. I just want to sleep until these feelings go away if they ever do\n"
+    },
+    {
+      "id": "687",
+      "activation": 64.60205841064453,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I find it hard to get motivated, I suffer from low mood and don't know how to get out of this.\nHello"
+    },
+    {
+      "id": "244",
+      "activation": 63.45379638671875,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "Since I have to practice social distancing and isolate with the pandemic, I have been feeling more depressed. I miss hanging out with my friends and family.\n"
+    },
+    {
+      "id": "344",
+      "activation": 62.31793975830078,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Right now dealing with all the shutdowns I have felt pretty depressed. I'm a stay at home mom with 4 kids and its hard to me to manage day to day. My husbands work hours have been reduced and with the kids being home full time I never get a break. I'm always overwhelmed.\n"
+    },
+    {
+      "id": "832",
+      "activation": 62.26826477050781,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I suffer from chronic depression and stress due to a number of factors. Currently, life is very overwhelming with medical issues plaguing myself, my husband and our two children. I can't catch a break and I'm feeling overwhelmed.\n"
+    },
+    {
+      "id": "1211",
+      "activation": 62.060890197753906,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "In the last year I have been dealing with chronic health issues as well as have Covid-19 shut everything down.  I feel like my life has come to a complete stop and there is nothing to look forward to anymore.\nHello, I've been really depressed lately and feel like there isn't anything I can do to break this feeling."
+    }
+  ],
+  "12470": [
+    {
+      "id": "124",
+      "activation": 42.177635192871094,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My supervisor lied about having adequate coverage.\n"
+    },
+    {
+      "id": "799",
+      "activation": 32.30827713012695,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "One of my best friends I lived with moved out and screwed us over with the lease and her rent the DAY BEFORE rent was due and then blocked us on everything so that we couldn't ask her to  pay.\nHi"
+    },
+    {
+      "id": "238",
+      "activation": 31.711585998535156,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I have a very good friend whom I have noticed does not tell me the truth , she cherry picks what she wants to tell me. I have also noticed that she doesn't call me unless I call. What got me so upset what was she did the last time I called her. She got me off the phone in a matter of seconds saying that she will call back , but never did. I felt so dejected and promised never to call her back agai"
+    },
+    {
+      "id": "398",
+      "activation": 30.336811065673828,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I have a horrible professor that has not adapted to technology well for COVID. There is one week left and he just assigned a major lab to do at home out of nowhere.He's also horrible at communicating.\n"
+    },
+    {
+      "id": "356",
+      "activation": 30.192302703857422,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "These mofos are trying to charge me an \"administrative processing fee\" for helping gather some supplies!! Taxin' my packages man!\n"
+    },
+    {
+      "id": "384",
+      "activation": 28.794349670410156,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "due to covid , all offline classes are closed in university. In online classes nobody teaching properly and we paid all fees for entire year.Our exams reaching very near.When we complained nobody taking care this .How we prepare and how to understand new syllabus\n"
+    },
+    {
+      "id": "70",
+      "activation": 28.70391845703125,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "I am unable to work at my job anymore due to a poor supervisor who made my work much more difficult.\nHello, how are you doing today?"
+    },
+    {
+      "id": "1111",
+      "activation": 26.45001220703125,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I went to my family location, when corona started, from my job location, on the basis of instruction from authorities. When I returned after some months, I was not taken back. Now I am in a critical situation to seek another job, pandemic slow down.\n"
+    }
+  ],
+  "12665": [
+    {
+      "id": "115",
+      "activation": 26.362668991088867,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I DON'T KNOW WHAT I WANT TO DO. I WANT TO ACHEIVE SOMETHING IN MY LIFE. BUT I DON'T KNOW WHAT IT IS AND ALSO I THINK ABOUT IT AGAIN AND AGAIN. BUT I DON'T KNOW WHAT I WANT TO DO. SO THIS MAKES ME DEPRESSED PERSON AND EVEN I CAN'T TALK WITH MY FRIENDS WELL\n"
+    },
+    {
+      "id": "444",
+      "activation": 22.1514892578125,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I am afraid of failure, and it paralyses me to where I cannot study enough to score well on the tests.\n"
+    },
+    {
+      "id": "286",
+      "activation": 21.51814842224121,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Currently in college and 21, at this cross roads in my life and I just feel lost and unmotivated. I barely know who I am and the things I used to enjoy are a lot harder to get myself to do. I barely have any friends, and yea things just seem a lot less fun.\n"
+    },
+    {
+      "id": "857",
+      "activation": 21.369476318359375,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I have been feeling lost and directionless and I feel like I'm a waste of time and space. I don't know what to do with my life and I hate myself.\nI don't know what do with my life."
+    },
+    {
+      "id": "847",
+      "activation": 21.08480453491211,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 4.0,
+      "text": "I feel like I am not living up to my potential and I am a disappointment to my family.\nHello."
+    },
+    {
+      "id": "241",
+      "activation": 20.98861312866211,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I feel like I'm worthless, I can not accomplish anything in life.\n"
+    },
+    {
+      "id": "1139",
+      "activation": 19.87495231628418,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I have a job that does not fulfill my goals for myself. I used to love my job but coronavirus has made it hard to enjoy. It is frequent that I have nothing to do and instead sit at my desk and think about all the other things I could do.\n"
+    },
+    {
+      "id": "711",
+      "activation": 19.02911376953125,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 4.0,
+      "text": "I feel like I am never going to be good enough to make it on my own. I'm struggling with finding a job right now, paying for anything for myself, and taking care of my teenage son who's driving me nuts as he's doing school from home. I really feel like I'm in a pit that I'll never get out of.\n"
+    }
+  ],
+  "12740": [
+    {
+      "id": "969",
+      "activation": 37.05070114135742,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My mom and I got into an argument. She says I don't respect or appreciate her enough. I feel like she's over-exaggerating things.\n"
+    },
+    {
+      "id": "1127",
+      "activation": 36.430843353271484,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "My roommate says she wants me to move out.\n"
+    },
+    {
+      "id": "838",
+      "activation": 35.405643463134766,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "My girlfriend just told me our relationship isn't working by text. She has recently started a new job and I think she may have met someone else.\n"
+    },
+    {
+      "id": "1283",
+      "activation": 35.03940200805664,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I feel like my friends don't care about me at all. When we get together all they want to do is talk about their lives. When I raise something that is bothering me they just make some trite response and then move back to what they want to talk about.\n"
+    },
+    {
+      "id": "1086",
+      "activation": 34.762733459472656,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 2.0,
+      "text": "My friends are going out to the bar without me tonight.\nHello."
+    },
+    {
+      "id": "125",
+      "activation": 34.35087203979492,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 3.0,
+      "text": "My girl decided to break up with me by text, instead of in person.  It was a breakup that other friends also heard about and asked me about not much later in the breakup process.\nNot a great day."
+    },
+    {
+      "id": "934",
+      "activation": 34.100074768066406,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I just found out that my husband has small cell cancer. We are very scared because there is a 25% chance of remission. I have been crying off and on and trying to be strong but it is tough. I understand that it is hard on him but he has been mean or treating me like I am stupid.\nI believe that I can get over this time in my life but I need support."
+    },
+    {
+      "id": "763",
+      "activation": 33.687705993652344,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend broke up with me in a facebook story. He won't tell me why. He won't return my calls or answer my messages. I think it is because I posted something (innocent) that made him jealous. But he is being so cruel. He posts many sad songs to make it seem like he is so hurt by me, but he won't even speak with me. I can't eat or sleep. I'm losing my mind.\nIs anyone there??"
+    }
+  ],
+  "12860": [
+    {
+      "id": "215",
+      "activation": 11.896499633789062,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Studying for finals can be very stressful, especially when the exam is cumulative of the year's content. Its super pressuring when you grade can teeter on the border of As, Bs, or Cs since the exam is so heavily weighted on the Final Exam. Its depressing that you can do well in all other aspects of the class yet do poorly on the exam and have all that effort be for nothing.\n"
+    },
+    {
+      "id": "989",
+      "activation": 8.93928337097168,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Feelings of sadness, disappointment, or hopelessness can be a healthy reaction to life\u2019s challenges. Normally, these feelings come in waves, are tied to thoughts or reminders of challenging situations, only last for a short period of time, and don\u2019t interfere with  school, work, or relationships.\n"
+    },
+    {
+      "id": "432",
+      "activation": 8.333027839660645,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "Loneliness. Just tired of being alone and feeling isolated. This is the time of year when family gatherings happen, but I live alone.\nGood afternoon. Hope you are surviving he virus"
+    },
+    {
+      "id": "978",
+      "activation": 7.491401672363281,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Stress induced by a multitude of issues happening seemingly at once. This essentially started with a problem with my ex-gf and her pregnancy. She immediately cut me off once she gave birth, so I haven't met or seen my child. It's been 7 months.\n"
+    },
+    {
+      "id": "909",
+      "activation": 7.125028610229492,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Having a lot going on in life and school and feeling very stressed.\nHello"
+    },
+    {
+      "id": "1058",
+      "activation": 6.933521270751953,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "After breakup with partners I have a fear to meet with my friends\nGood afternoon, Would you be able to assist me?"
+    },
+    {
+      "id": "298",
+      "activation": 6.850337982177734,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My best friend used to call me all the time (many times per day) and we would talk for hours.  It's been three days and I haven't got a text, a call, nothing.  She just moved into a new home and I understand she is busy, but I feel ignored.\nHi, I'm feeling sad"
+    },
+    {
+      "id": "576",
+      "activation": 6.770336151123047,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "Family disharmony, young niece having to witness a lot of verbal fighting.\n"
+    }
+  ],
+  "13175": [
+    {
+      "id": "517",
+      "activation": 51.11955261230469,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I became jobless. My boss and I had a disagreement and she terminated me.\n"
+    },
+    {
+      "id": "59",
+      "activation": 38.03327560424805,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I had been terminated from a job that was in my field. I had to move back in with my parents.\n"
+    },
+    {
+      "id": "571",
+      "activation": 33.02846145629883,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "My job terminated a lot of people recently and I am afraid that they will do that again and I may lose my job if that happens\n"
+    },
+    {
+      "id": "636",
+      "activation": 32.670433044433594,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "This COVID pandemic has really gotten to me!  I'm not ready to die, but I can't stand living like this anymore!\nI love the State Fair, and almost six months after it got cancelled, I'm heartbroken over it! I know that's trivial, but EVERYTHING I love about summer has been cancelled!"
+    },
+    {
+      "id": "621",
+      "activation": 30.636381149291992,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I am sad about finding out my boyfriend broke up with me because he saw where I came from .\n"
+    },
+    {
+      "id": "1176",
+      "activation": 29.842565536499023,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I am very depressed and despondent because my boyfriend broke up with me and it was right before the wedding. I am close to his family but they won't speak to me know. I am lost without him.\nI am very sad and depressed because of a recent breakup. How can I ever forget it and move on."
+    },
+    {
+      "id": "179",
+      "activation": 29.476987838745117,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend broke up with me, but we live together and have roommates. Now he is turning the roommates against me.\nI am sooo pissed at my ex."
+    },
+    {
+      "id": "1180",
+      "activation": 29.475061416625977,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My boyfriend broke up with me after being together for 5 years. He also cheated on me with my best friend.\n"
+    }
+  ],
+  "13280": [
+    {
+      "id": "304",
+      "activation": 42.041473388671875,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I applied with a lot of companies and never hear back.  I need money for the holidays.\n"
+    },
+    {
+      "id": "694",
+      "activation": 38.51732635498047,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have an interview with little time to prepare and I'm feeling very stressed about this as I tend to get very nervous at interviews.\nHi there"
+    },
+    {
+      "id": "99",
+      "activation": 36.76035690307617,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "Don't feel qualified for job I am applying for.\nHey there, how's it going?"
+    },
+    {
+      "id": "542",
+      "activation": 36.42903518676758,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "The pandemic is causing my company to close. I am now going to be searching for a job in a saturated market!\nI'm so anxious. I'm losing my job at the end of the month and I don't know how my resume is going to hold up with so many other people looking for work too!"
+    },
+    {
+      "id": "295",
+      "activation": 32.96596908569336,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Bills are piling up and I can't seem to get a job. I have been applying everywhere.\nHi"
+    },
+    {
+      "id": "970",
+      "activation": 32.8331184387207,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Applying for work, I have been retired for 2 years and would like to return to the work force.\n"
+    },
+    {
+      "id": "109",
+      "activation": 32.158363342285156,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I am in the middle of job hunting but it has been very difficult to find one during the pandemic. This really upsets me.\nI need support to feel ok during the pandemic"
+    },
+    {
+      "id": "1183",
+      "activation": 29.657812118530273,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "Ever since the insurgent of Covid-19 ,I was hit hard when I was relieved from my full-time job for a non justifiable reason. I blame it to Covid because business was slow and it affected production. I was so frustrated and I didn't know what next to do as I had past due bills and family to take care of. I started applying for government benefits none was fast coming forth and requires a lot of pro"
+    }
+  ],
+  "13286": [
+    {
+      "id": "267",
+      "activation": 73.14498901367188,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I am depressed and always angry. I lose my temper and say racist things to people, and am miserable to be around. I got mad at my father inlaw for talking badly about President Trump on Thanksgiving, and I called everyone \"a bunch of nigger lovers\" and stormed out of the house. Been angry ever since.\nI am always angry at myself and others. I lose my temper constantly and say very racist things. I "
+    },
+    {
+      "id": "691",
+      "activation": 44.23251724243164,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I feel working with all these anti mask wearing people Im going to catch more than COVID. I think im going to catch Ebola.\nHello"
+    },
+    {
+      "id": "611",
+      "activation": 42.41984176635742,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "My friend didn't like it that he dumped me. She told him he was an idiot to do that.\n"
+    },
+    {
+      "id": "353",
+      "activation": 35.65760803222656,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I am currently going through a divorce from an abusive, lying, narcissist. He has taken my kids from me by making false claims. I haven't seen them in months. My daughter is 4 and my son is 2. I miss them so much.\n"
+    },
+    {
+      "id": "79",
+      "activation": 35.244632720947266,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I got a B+ in a class that I deserved an A- in and when I contacted the professor, he called me a liar. This really put me in a bad mood because I tried really hard in his class and he would not hear my case out.\n"
+    },
+    {
+      "id": "499",
+      "activation": 34.828792572021484,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "My ongoing depression is getting worse due to this pandemic.\nHi, how's your day going?"
+    },
+    {
+      "id": "965",
+      "activation": 33.846839904785156,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I suffered bullying at school. for the simple fact of being not very fat but if stuffed, they called me a cow, they made the expression of a cow, they threw my bag in the trash, I had no friends. It was hard and strong to be able to study there, after that they changed my school, everything was fine until those from the previous school found out where I was studying and the bullying started again."
+    },
+    {
+      "id": "472",
+      "activation": 31.05417251586914,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My depression is getting worse and worse due to this pandemic. I feel like things will turn for the worse in my life.\nHi, how are you doing today?"
+    }
+  ],
+  "13369": [
+    {
+      "id": "637",
+      "activation": 25.502849578857422,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am currently studying my Masters and I am feeling intense pressure from it. It is online and each module is in such a short period of time that I am feeling out of my depth. I am also in a new job which is increasing my anxiety.\nHi Hello, can you help me?"
+    },
+    {
+      "id": "1148",
+      "activation": 22.766265869140625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "COVID-19 has changed the way we learn and the last year has been really difficult. I don't feel as connected in my classes and I plan to apply to grad school. I don't know how this will affect me as I begin to think about programs to apply to next year.\nHi, I have a bit of anxiety as a college student learning during the pandemic. I'm nervous about applying for grad schools."
+    },
+    {
+      "id": "286",
+      "activation": 20.999473571777344,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Currently in college and 21, at this cross roads in my life and I just feel lost and unmotivated. I barely know who I am and the things I used to enjoy are a lot harder to get myself to do. I barely have any friends, and yea things just seem a lot less fun.\n"
+    },
+    {
+      "id": "38",
+      "activation": 18.769790649414062,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "The pandemic has placed me in a financial crisis and it has negatively impacted my academic standing.\n"
+    },
+    {
+      "id": "747",
+      "activation": 18.6773681640625,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 3.0,
+      "text": "I failed my Finals and now I am on academic probation. I am afraid I will be expelled.\nHello."
+    },
+    {
+      "id": "165",
+      "activation": 16.958026885986328,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "i had to withdraw from a semester of college. covid has led to isolation and i was unmotivated. i am regretful.\n"
+    },
+    {
+      "id": "658",
+      "activation": 16.167800903320312,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Because of my classes going completely online, it's been incredibly hard for me to keep up in my classes. Because of this, my grades are falling dramatically and I'm afraid that I won't be able to continue in college if next semester is also like this. I've tried reaching out to my professors, but most of them have been unhelpful with my situation.\n"
+    },
+    {
+      "id": "550",
+      "activation": 15.921936988830566,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I am trying to complete my Master's degree while having to help my children learn virtually because of the pandemic. Managing my time has not been easy.\nHello?"
+    }
+  ],
+  "14136": [
+    {
+      "id": "1118",
+      "activation": 37.125125885009766,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "During the past 2.5 years I have been sober, my mentor along the way turned into my very best friend and now the love of my life...but I am married, and so is she...and I have absolutely no one i can talk to now about this.\n"
+    },
+    {
+      "id": "1066",
+      "activation": 32.38066101074219,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "The person who I thought was my best friend and who is God mother to my child, stabbed me in the back. She knew that I was in an emotionally abuse relationship yet she disclosed information to my partner that could have cost me my life or put my life at risk.\n"
+    },
+    {
+      "id": "372",
+      "activation": 30.41602897644043,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "My boss recently left the company and I am not getting the information from her boss that I need. It is worrisome.\nAs my coworker and I start to fill her role, I am worried I am not getting all of the information that I need."
+    },
+    {
+      "id": "946",
+      "activation": 27.976572036743164,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I live with my ex and he's having a break down and my current boyfriend lives far away and is struggling with addiction and money problems. I feel constantly worn down.\nHello?"
+    },
+    {
+      "id": "770",
+      "activation": 27.883092880249023,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I am in a deep depression, have no friends or family to talk to. I also started drinking\nHi, I am looking for someone to talk to"
+    },
+    {
+      "id": "524",
+      "activation": 26.979713439941406,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a complicated relationship with a girl I really loved. She told me she needed space and did not want to talk much then 3 days later she told me that we were done. This came out of nowhere and was shocking. It left me very sad and depressed.\n"
+    },
+    {
+      "id": "76",
+      "activation": 26.54722785949707,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 4.0,
+      "text": "He became very close with my girlfriend, because of him she changed a lot. now a days our relationship is not that much good.\nhi"
+    },
+    {
+      "id": "617",
+      "activation": 26.17196273803711,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a relationship with the most beautiful woman that I have ever seen or been with. We have been dating for about 3 years and I was planning on spending the rest of my life with her. But I eventually lost her and everything all in a matter of months.\n"
+    }
+  ],
+  "14334": [
+    {
+      "id": "173",
+      "activation": 47.9459342956543,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "My children's father and I have broken up after 15 years together with 4 children due to cheating and an extra baby. I am highly disgusted and want nothing to do with him at all.\n"
+    },
+    {
+      "id": "266",
+      "activation": 46.90578079223633,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My partner and I decided to part ways due to cheating and I have completely lost trust in any MEN out there now. I feel super helpless and need some advice and support.\n"
+    },
+    {
+      "id": "315",
+      "activation": 45.95635223388672,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 5.0,
+      "text": "Going through a divorce.  Wife is cheating on me.\n"
+    },
+    {
+      "id": "316",
+      "activation": 45.79768753051758,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "Currently going through a divorce because wife is cheating.  We just got married earlier this year.  I'm hurt and broken that she just switched me off.\n"
+    },
+    {
+      "id": "311",
+      "activation": 45.22314453125,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I have caught my BF cheating on me with his best friend that he told me not to worry about\n"
+    },
+    {
+      "id": "1117",
+      "activation": 44.94221878051758,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "My wife cheated on me and wanted a divorce.  I have been super depressed.  My house is a mess.  I have a small business that I have let go.  I need to get up and get things done but have no motivation.  I need help getting motivated again.\nI should add (although it doesn't matter).  I'm female married to a female."
+    },
+    {
+      "id": "1146",
+      "activation": 44.92961502075195,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My wife cheated on me with my friend and now we are in process of divorce\nHello, I need some advice as I have a depression as I found out my wife cheated on me with my friend"
+    },
+    {
+      "id": "461",
+      "activation": 44.88771438598633,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "i just broke up with my girlfriend last week. I found her cheating\nHello"
+    }
+  ],
+  "14388": [
+    {
+      "id": "540",
+      "activation": 35.78684616088867,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I dont know what to do with out her.\nI dont know how to live without my girlfriend.  She broke up with me suddenly."
+    },
+    {
+      "id": "479",
+      "activation": 33.988121032714844,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I was used as a rebound for someone that I thought I wanted to spend the rest of my life with.\n"
+    },
+    {
+      "id": "503",
+      "activation": 30.68239402770996,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "when i was in school we both joined school on same day .we were sit beside each other and became good friends from on words .we completed schooling and started living together, we settled in good jobs too .we were so happy and loved each other.But he met an colleague in office and started cheating me , because she has lot of money .That broke my heart.We separated .I went to depression in this cov"
+    },
+    {
+      "id": "617",
+      "activation": 30.634550094604492,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a relationship with the most beautiful woman that I have ever seen or been with. We have been dating for about 3 years and I was planning on spending the rest of my life with her. But I eventually lost her and everything all in a matter of months.\n"
+    },
+    {
+      "id": "1240",
+      "activation": 30.39052963256836,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I was in a relationship with someone that took 5 years. We were planning on building a home together and he liked the idea and promised we would pull through together. I loved him so much that I would literary do nothing to heart his feeling. We built friendship for years and we had something beautiful and close to perfection. As time went on, I did not know what went wrong but he started showing "
+    },
+    {
+      "id": "1064",
+      "activation": 29.839656829833984,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I met Ivy a couple of years ago at the park. It only took one glimpse to feel my heart sparked. We kicked off things slowly, its been two years now. She confessed her love to me and I did the same. I was planning to propose to her when i found out she is pregnant with another mans child. I am broken, my future is no more and I feel my life is meaningless\n"
+    },
+    {
+      "id": "951",
+      "activation": 28.586803436279297,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "When I broke up with my boyfriend of 5.5 years, I felt extreme fear. Fear of the unknown and fear of what was to come. We shared so much of each other's lives, I didn't know how to go on without him.\n"
+    },
+    {
+      "id": "1118",
+      "activation": 27.0169734954834,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "During the past 2.5 years I have been sober, my mentor along the way turned into my very best friend and now the love of my life...but I am married, and so is she...and I have absolutely no one i can talk to now about this.\n"
+    }
+  ],
+  "15242": [
+    {
+      "id": "888",
+      "activation": 39.38876724243164,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "My friend started posting on his wall that he believes that Democrats cheated on the election. I had known him for over 20 years and I don't know if I can trust him every again.\nHello"
+    },
+    {
+      "id": "826",
+      "activation": 36.06260299682617,
+      "labels": [
+        "disgust"
+      ],
+      "intensity": 4.0,
+      "text": "my boss does not care about my and there is no guidance complete ignorance due to the fact that I am a female in a male domain\nmy boss/ director basically ignores me because I am female in a male domain, I work any time of day or night and I get nothing but grief from him anyone there"
+    },
+    {
+      "id": "1211",
+      "activation": 36.01813888549805,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "In the last year I have been dealing with chronic health issues as well as have Covid-19 shut everything down.  I feel like my life has come to a complete stop and there is nothing to look forward to anymore.\nHello, I've been really depressed lately and feel like there isn't anything I can do to break this feeling."
+    },
+    {
+      "id": "947",
+      "activation": 35.873008728027344,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "For the past couple years, I've been dealing with depression. I'm lonely, sad, scared and worried. I feel like there's no reason to live.\nHello\n Anyone there?"
+    },
+    {
+      "id": "678",
+      "activation": 35.65614700317383,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I've dealt with a lot of stress lately, even before the covid 19 was even heard of. It's ongoing now. I have even more now.\nHi how are you?"
+    },
+    {
+      "id": "896",
+      "activation": 34.68367385864258,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My husband and I are having a very difficult tine both working remotely during the corona virus and having two kids with us all day who are learning online. We are being interrupted daily and they tend to come to my office more-so than my husbands. He seems to think I can deal with this better and more efficiently but my work is just as important as his. We both make about the same income.\n"
+    },
+    {
+      "id": "440",
+      "activation": 33.893943786621094,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I have dealt with depression around this time of the year since i was 17.  I am now 37.  My cousin got killed in a car accident on Dec 29th  at the age of 14.  Then 18 years later on Jan 3rd I lost my boyfriend in a car accident.  I struggle around the holidays even worse now than I  did before.\n"
+    },
+    {
+      "id": "1022",
+      "activation": 33.72982406616211,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "It started during my childhood, when I was 9 years old, living my father. He had a bad temper and was impatient with me, especially with school. He would raise his voice at me and get physical when I didn't do well in classes. After the age of 10, I ended up living with my mother but I would spend most of my time with my friends because I enjoyed their company more than anything. I started to hate"
+    }
+  ],
+  "15351": [
+    {
+      "id": "514",
+      "activation": 44.86422348022461,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I am battling with letting my past childhood trauma effect my relationship and the raising of my child.\nHello. I am battling with my childhood trauma that i feel is affecting my everyday life with my child and spouse. I don't know how to tell my spouse about my childhood in fear he doesn't want to be with someone with a upbringing such as mine."
+    },
+    {
+      "id": "997",
+      "activation": 41.407142639160156,
+      "labels": [
+        "shame"
+      ],
+      "intensity": 5.0,
+      "text": "I've had a drinking problem for a few years now, and I know that I need to seek help now. I just am having a hard time finding the motivation to, and I'm having a hard time with being worried about being judged for my drinking and other addiction problems. I'm worried about how the counselors will see me, how others at a rehab will view me, and any one else that I have to share my story with. I'm "
+    },
+    {
+      "id": "379",
+      "activation": 39.63744354248047,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I am self employed, and my job is at a halt due to covid 19. I am very anxious about when i will be able to return to work, and my current financial situation\n"
+    },
+    {
+      "id": "983",
+      "activation": 37.5206184387207,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I keep putting of my work because I'm afraid i'll fail at it. I just need to process the data, but I don't know why I keep putting it off. I feel angry at myself\n"
+    },
+    {
+      "id": "1251",
+      "activation": 36.934410095214844,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "I feel I am getting looked over for a promotion/raise at work and it is causing anxiety and fear that I don\u2019t have longevity at my company and that I\u2019m not being valued.\n"
+    },
+    {
+      "id": "800",
+      "activation": 36.33839416503906,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I just found out that my job has to make cuts and layoffs, and I am worried about my job and my colleague's jobs.\nHello."
+    },
+    {
+      "id": "275",
+      "activation": 36.25035095214844,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "i keep feeling as though i'm not doing well. i have a job but i don't seem to be very good at it and i don't want to lose it. i am fearful that i will\nhi\n how are you today"
+    },
+    {
+      "id": "435",
+      "activation": 36.042213439941406,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "My business is suffering because of the pandemic. I'm very worried I won't be able to pay my bills soon.\n"
+    }
+  ],
+  "15839": [
+    {
+      "id": "860",
+      "activation": 20.94988441467285,
+      "labels": [
+        "anger"
+      ],
+      "intensity": 5.0,
+      "text": "I am fighting with my parents because I am 17 and have just began my first relationship and my parents have grounded me after finding out that I am dating before the age of 18\nhi\n is there someone there\n Can you help me\n hello\n did you leave the chat\n Please talk to me I need help!"
+    },
+    {
+      "id": "752",
+      "activation": 20.913673400878906,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I thought I was going to marry my girlfriend but then she ended up cheating on me.  It broke my heart.  I don't know if I'll ever be able to trust a girl again.\nI need help I broke up with my girlfriend and i'm very sad and don't know what to do\n can you provide any assistance?"
+    },
+    {
+      "id": "638",
+      "activation": 16.859703063964844,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I have found out that my friends have been socialising behind my back without me. This makes me very sad.\nHi there, are you free to talk? I am feeling rather sad."
+    },
+    {
+      "id": "1037",
+      "activation": 15.226588249206543,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I recently had a baby and iam facing postpartum depression\nHi..how are you doing today.."
+    },
+    {
+      "id": "1114",
+      "activation": 15.061163902282715,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "So I just had a baby the other day.  About 2 weeks before I had my baby I saw one of my really good friends deleted me on facebook.  I am not sure why nothing happened between us.\nAll I can think of is maybe she is jealous.  She deleted my mom and husband too.  We have mutual friends whom she did not delete"
+    },
+    {
+      "id": "631",
+      "activation": 14.333854675292969,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I have been getting low grades lately and am scared I will be thrown out of my University.\nHi there, could you please give me some advice?"
+    },
+    {
+      "id": "740",
+      "activation": 13.220820426940918,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "My industry shut down due to Covid-19 and I am currently seeking work but very financially behind and stresed about it.\nHello\n Are you there?"
+    },
+    {
+      "id": "34",
+      "activation": 12.674741744995117,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "Ilost my home when my partner died. He had changed the will and I didn't know.\nI need understanding at this time. Please respond and help me see what I did wrong."
+    }
+  ],
+  "15935": [
+    {
+      "id": "494",
+      "activation": 74.49208068847656,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I have been struggling since I lost my job. I have been on the lookout for a new job, tried doing menial jobs just to get by, but nothing seems to be available.\n"
+    },
+    {
+      "id": "1128",
+      "activation": 72.28223419189453,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Quit job due to stress. Trying to find a good job that is remote and not soul numbing has been hard. I just want to be a stay at home person. I have anxiety about job search.\nHello, I am feeling pressured and anxious about jobs"
+    },
+    {
+      "id": "213",
+      "activation": 72.23208618164062,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I have just realized I will never be able to afford a real house for my family and feel horrible,\nhello"
+    },
+    {
+      "id": "135",
+      "activation": 71.88414001464844,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "I just lost my job of seven years and am anxious about finding a new one during the holidays in a pandemic.\nHello, I'm feeling a lot of anxiety."
+    },
+    {
+      "id": "1150",
+      "activation": 71.56749725341797,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "My friends and family do not really pay attention to me unless they need me to solve a problem. I am lonely because unless they need something they aren\u2019t there for me.  They only seek me out when they are needy\nHello"
+    },
+    {
+      "id": "474",
+      "activation": 71.56515502929688,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 4.0,
+      "text": "I will be losing my job in January.  I am very worried about finding a new one.\nHello.  Maybe you can help me calm down.  I just found out that I'm losing my job in January. (1)"
+    },
+    {
+      "id": "248",
+      "activation": 71.4222183227539,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 4.0,
+      "text": "My partner says that I have to move out. I have been trying to find a place to live, but it is difficult.\n"
+    },
+    {
+      "id": "978",
+      "activation": 71.19914245605469,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Stress induced by a multitude of issues happening seemingly at once. This essentially started with a problem with my ex-gf and her pregnancy. She immediately cut me off once she gave birth, so I haven't met or seen my child. It's been 7 months.\n"
+    }
+  ],
+  "16064": [
+    {
+      "id": "0",
+      "activation": 92.5400390625,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I hate my job but I am scared to quit and seek a new career.\nHello"
+    },
+    {
+      "id": "983",
+      "activation": 90.87569427490234,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I keep putting of my work because I'm afraid i'll fail at it. I just need to process the data, but I don't know why I keep putting it off. I feel angry at myself\n"
+    },
+    {
+      "id": "87",
+      "activation": 89.8885726928711,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 5.0,
+      "text": "I am scared to open myself up to others such as men because I do not want my heart to be broken but it is also due to my insecurities about my looks and weight.  there is one guy who likes me that live in france but I am not sure if I should pursue him or not.\n"
+    },
+    {
+      "id": "428",
+      "activation": 89.86904907226562,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "I am scared that all of my academic accomplishments will amount to nothing\nHello. How are you today?"
+    },
+    {
+      "id": "275",
+      "activation": 89.62032318115234,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 3.0,
+      "text": "i keep feeling as though i'm not doing well. i have a job but i don't seem to be very good at it and i don't want to lose it. i am fearful that i will\nhi\n how are you today"
+    },
+    {
+      "id": "674",
+      "activation": 89.5224609375,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "I'm scared that my best friend and my boyfriend are doing something behind my back.\n"
+    },
+    {
+      "id": "326",
+      "activation": 89.28522491455078,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 5.0,
+      "text": "I  am scared to leave my town, I got new job in California\n"
+    },
+    {
+      "id": "734",
+      "activation": 89.04810333251953,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "my age (66), uselessness,fear of death\n"
+    }
+  ],
+  "16115": [
+    {
+      "id": "353",
+      "activation": 54.99947738647461,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "I am currently going through a divorce from an abusive, lying, narcissist. He has taken my kids from me by making false claims. I haven't seen them in months. My daughter is 4 and my son is 2. I miss them so much.\n"
+    },
+    {
+      "id": "234",
+      "activation": 51.68939971923828,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I have been feeling kinda down lately since my pet died. I miss her so much.\n"
+    },
+    {
+      "id": "901",
+      "activation": 51.05450439453125,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "My mom died almost 2 years ago. Due to anxiety, i have a long term boyfriend but no other friends so i was pretty close with my mom. i miss her desperately\nI know she would want me to be happy, but i don't feel joy anymore"
+    },
+    {
+      "id": "28",
+      "activation": 45.902915954589844,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I can not hang out with my friends due to COVID-19. I miss them a lot but they are high risk.\nHello"
+    },
+    {
+      "id": "728",
+      "activation": 41.13946533203125,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I miss seeing my friends in person and I havent heard from them in a while\nhello"
+    },
+    {
+      "id": "322",
+      "activation": 41.132179260253906,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 3.0,
+      "text": "I miss my friends.\n"
+    },
+    {
+      "id": "733",
+      "activation": 41.127891540527344,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I miss seeing my friends\n"
+    },
+    {
+      "id": "31",
+      "activation": 41.116539001464844,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 4.0,
+      "text": "I miss my girlfriend so much and she left me for my best friend.\n"
+    }
+  ],
+  "16160": [
+    {
+      "id": "50",
+      "activation": 23.204315185546875,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "Fear about losing a job\n"
+    },
+    {
+      "id": "978",
+      "activation": 23.033384323120117,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 4.0,
+      "text": "Stress induced by a multitude of issues happening seemingly at once. This essentially started with a problem with my ex-gf and her pregnancy. She immediately cut me off once she gave birth, so I haven't met or seen my child. It's been 7 months.\n"
+    },
+    {
+      "id": "422",
+      "activation": 22.660053253173828,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "Stress from a toxic friendship, lack of support and isolation.\n"
+    },
+    {
+      "id": "802",
+      "activation": 21.492042541503906,
+      "labels": [
+        "anxiety"
+      ],
+      "intensity": 3.0,
+      "text": "Nervous about a test in the future because I do not know if I am learning well enough because of lack of in-person teaching.\nhello\n anybody home?"
+    },
+    {
+      "id": "567",
+      "activation": 21.22429847717285,
+      "labels": [
+        "fear"
+      ],
+      "intensity": 5.0,
+      "text": "I am fearful about changing a job during COVID but I am not happy at current job\n"
+    },
+    {
+      "id": "936",
+      "activation": 20.670286178588867,
+      "labels": [
+        "depression"
+      ],
+      "intensity": 1.0,
+      "text": "Loss of a job\n"
+    },
+    {
+      "id": "308",
+      "activation": 17.602705001831055,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 3.0,
+      "text": "I feel that I will fail a class this semester and I just took my last exam last week.\n"
+    },
+    {
+      "id": "623",
+      "activation": 16.35462188720703,
+      "labels": [
+        "sadness"
+      ],
+      "intensity": 5.0,
+      "text": "I cannot deal with the death of a parent. This was some years ago but still badly affects me.\nHi there, are you free to talk?"
+    }
+  ]
+}

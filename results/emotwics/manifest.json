@@ -1,0 +1,8 @@
+{
+  "source_url": "https://lt3.ugent.be/resources/emotwics/",
+  "release": "EmoTwiCS_v1.zip",
+  "archive_sha256": "4b458b7d17e8124dc94ff677b4d2517c44bb1d4d5e063b944e6210b68825c081",
+  "full_corpus_sha256": "7dff6f5dd3a62287a05938a18c7675e2ae6998a3b54e5ac4e5ac25ab7b75d79a",
+  "license": "CC BY-NC-SA 4.0",
+  "split": "official date_time train/test; seeded 20% of official train held out for validation"
+}
