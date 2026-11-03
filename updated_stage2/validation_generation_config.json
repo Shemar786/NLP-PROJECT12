@@ -1,0 +1,319 @@
+{
+  "layer": 17,
+  "pooling": "sae_max",
+  "sae": {
+    "repo": "google/gemma-scope-2b-pt-res",
+    "revision": "fd571b47c1c64851e9b1989792367b9babb4af63",
+    "folder": "layer_17/width_16k/average_l0_77",
+    "width": 16384
+  },
+  "model": {
+    "repo": "google/gemma-2-2b",
+    "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+    "dtype": "float16",
+    "device": "cuda"
+  },
+  "k": 8,
+  "unit_name": "sd",
+  "unit": "token-level training SD of SAE activation",
+  "decoder_row_norm": {
+    "min": 0.9999998211860657,
+    "max": 1.0000001192092896,
+    "mean": 1.0
+  },
+  "probe": {
+    "k": 128,
+    "C": 0.1,
+    "validation": {
+      "macro_f1": 0.3738700617898671,
+      "uar": 0.39434354299554114
+    }
+  },
+  "decoding": {
+    "greedy": true,
+    "max_new_tokens": 80,
+    "repetition_penalty": 1.1,
+    "stop": "first newline"
+  },
+  "plan": [
+    [
+      "none",
+      0.0
+    ],
+    [
+      "prompt_gt",
+      0.0
+    ],
+    [
+      "category_oracle",
+      -2.0
+    ],
+    [
+      "category_oracle",
+      -1.0
+    ],
+    [
+      "category_oracle",
+      0.0
+    ],
+    [
+      "category_oracle",
+      1.0
+    ],
+    [
+      "category_oracle",
+      2.0
+    ],
+    [
+      "category_predicted",
+      -2.0
+    ],
+    [
+      "category_predicted",
+      -1.0
+    ],
+    [
+      "category_predicted",
+      0.0
+    ],
+    [
+      "category_predicted",
+      1.0
+    ],
+    [
+      "category_predicted",
+      2.0
+    ],
+    [
+      "intensity",
+      -2.0
+    ],
+    [
+      "intensity",
+      -1.0
+    ],
+    [
+      "intensity",
+      0.0
+    ],
+    [
+      "intensity",
+      1.0
+    ],
+    [
+      "intensity",
+      2.0
+    ],
+    [
+      "combined",
+      -2.0
+    ],
+    [
+      "combined",
+      -1.0
+    ],
+    [
+      "combined",
+      0.0
+    ],
+    [
+      "combined",
+      1.0
+    ],
+    [
+      "combined",
+      2.0
+    ],
+    [
+      "shuffled_label",
+      -2.0
+    ],
+    [
+      "shuffled_label",
+      -1.0
+    ],
+    [
+      "shuffled_label",
+      0.0
+    ],
+    [
+      "shuffled_label",
+      1.0
+    ],
+    [
+      "shuffled_label",
+      2.0
+    ],
+    [
+      "random_0",
+      -2.0
+    ],
+    [
+      "random_1",
+      -2.0
+    ],
+    [
+      "random_2",
+      -2.0
+    ],
+    [
+      "random_3",
+      -2.0
+    ],
+    [
+      "random_4",
+      -2.0
+    ],
+    [
+      "random_0",
+      -1.0
+    ],
+    [
+      "random_1",
+      -1.0
+    ],
+    [
+      "random_2",
+      -1.0
+    ],
+    [
+      "random_3",
+      -1.0
+    ],
+    [
+      "random_4",
+      -1.0
+    ],
+    [
+      "random_0",
+      0.0
+    ],
+    [
+      "random_1",
+      0.0
+    ],
+    [
+      "random_2",
+      0.0
+    ],
+    [
+      "random_3",
+      0.0
+    ],
+    [
+      "random_4",
+      0.0
+    ],
+    [
+      "random_0",
+      1.0
+    ],
+    [
+      "random_1",
+      1.0
+    ],
+    [
+      "random_2",
+      1.0
+    ],
+    [
+      "random_3",
+      1.0
+    ],
+    [
+      "random_4",
+      1.0
+    ],
+    [
+      "random_0",
+      2.0
+    ],
+    [
+      "random_1",
+      2.0
+    ],
+    [
+      "random_2",
+      2.0
+    ],
+    [
+      "random_3",
+      2.0
+    ],
+    [
+      "random_4",
+      2.0
+    ]
+  ],
+  "shots": [
+    "463",
+    "1290",
+    "1183"
+  ],
+  "header": "The following are conversations in which a caring supporter responds to a person who is going through a difficult time.\n\n",
+  "sample_ids": [
+    "14",
+    "22",
+    "88",
+    "192",
+    "199",
+    "403",
+    "417",
+    "525",
+    "543",
+    "665",
+    "722",
+    "744",
+    "961",
+    "1001",
+    "1033",
+    "1125",
+    "1153",
+    "1255",
+    "1261",
+    "1295"
+  ],
+  "seed": 42,
+  "batch_size": 4,
+  "feature_set_sha256": "a02b986c5ee59a08545e5713e1b65327ef4b2c777aabed06f05ffb3f9435a8d3",
+  "token_stats_sha256": "ad07b47a64b99b554720fddee132287f7a2a9ae5507080e750f5f11a619e9a3a",
+  "probe_inputs_sha256": "a17fd7c776fda2207fb3fc1b677340d3becdcb96878c96697cb7f970254b85d4",
+  "prompt_shots_sha256": "f8dded2fe136d5a2d1b3a64cba65e9dc789b4b24e33bd7bc838d1850cd0cad1e",
+  "sample_sha256": "eebcc844ca27a3d810e3fc82133db8a1ca70091929cad9966d332d9197cf88eb",
+  "source_sha256": {
+    "stage1_probes.py": "bbf2f27d7e830728aa6c9d230aa6e3cbd480387d6327dfc7c81d450db398cc24",
+    "stage1_select_layers.py": "cb838c65e950cb47e9b3980d15b028df9333e48dcd4988d1e06e8356de5603fa",
+    "stage2_generate.py": "e06f53515fb3b56e09a41003a885d158d57160f3e939382f16face915a9c8dfd",
+    "stage2_judge.py": "67793d40be42a93a673709b97e443f1bd27ca7decfcff7a8ebbe06bedb4e6e60",
+    "prepare_data.py": "40abcd45cff624fe1082e7ffaad6e76eb16cd082ac2efc4bff6f4dce262ec2db",
+    "stage2_human_eval.py": "9e4cd55e2762183d5afdab13b92c876bbea57c39a0749a12a0fa54fbcd27ee74",
+    "stage2_protocol.py": "99570d7a4eabd43d01afff77d44f3c8ed71cb0af4cd4873b4afb95a223a2a941",
+    "stage1_extract.py": "5bf773bfe29a6aa4f1fb9881fa1b76c9d3307321b5945988bc4d5d0146bd0f44",
+    "technical_check.py": "c6c12dec2f9bb90b9af38a273580dce2baf26c472c53c27af345ebc93cc01331",
+    "restore_release_weights.py": "812a33227638831f847efd01541fd62a423730b62e329adbbb3c43e824ecbe6a",
+    "run_gemma_pilot.py": "d75d7ef8ef6e9dc0422dc0388606b8af004629a65d0adfec0b76a88295e610b9",
+    "test_protocol.py": "070c979404204e4246343ee2427baa0dc9490c35fea775c0161a2cff1718a56c",
+    "stage2_analyze.py": "c93d96c953d1b166321288fb397b4f900ce6ae3502ea55864fb23900c6922286",
+    "prepare_assets.py": "6725add6ea200212b3b12093927fb26d59d969c69591bb0ddf5cfbeee0ad8240",
+    "run_representation_probes.py": "7a4a9b66881333d0c9cea33679a59dfbe260bb4d64edea87afc8e49e142c4979",
+    "run_pipeline.py": "8184fee0ebf91c343fad199bb133a143a43422ed1be51c1e6065ac88e61845ce",
+    "stage1_features.py": "957f393d09bd8b2ec4458a576385d72a7b9802329b30b8d2efbf322524179bda",
+    "gemma_sae.py": "80674b99bcf5195ca385f02e8e2a3b26f3320c4ae8ebcf39f8a0d47e89bd73d7",
+    "run_emotwics.py": "36f93b62b0bc192e1a83fa00696b5cbd63dedcf35d6b88119ea97678d2861b80",
+    "run_baselines.py": "8667824660624850f3e60902db313555ea83e50007a35886f2e8508bb44ee8bb",
+    "emotion_common.py": "63bebc7258a1e14c4b6ac3ff80d47900ac4cb8807300fe6b3525b28bf9a0c92b",
+    "manage_stage2.py": "88993c1fcab89cad2d1d836941360b6912a1bf5b60459fbc028967bc71ebd381"
+  },
+  "category_relaxed": {
+    "anger": false,
+    "anxiety": false,
+    "depression": false,
+    "disgust": true,
+    "fear": false,
+    "sadness": false,
+    "shame": true
+  },
+  "intensity_features_exploratory": true,
+  "random_norm_matching": "diagonal expected-norm proxy; actual hook perturbation norms recorded",
+  "protocol_sha256": "40f3fab23ae0c470e7adb7b55475584f5de5ca1ae3f4794678dad25ca6789fef"
+}

@@ -1,0 +1,45 @@
+{
+  "alpha": {
+    "none": 0.0,
+    "prompt_gt": 0.0,
+    "category_oracle": 2.0,
+    "category_predicted": 2.0,
+    "intensity": 1.0,
+    "combined": -2.0,
+    "shuffled_label": 2.0,
+    "random": 2.0
+  },
+  "selection": {
+    "category_oracle": {
+      "composite": 2.9333333333333336,
+      "guards_passed": true,
+      "neutral_selected": false
+    },
+    "category_predicted": {
+      "composite": 2.95,
+      "guards_passed": true,
+      "neutral_selected": false
+    },
+    "intensity": {
+      "composite": 2.9499999999999997,
+      "guards_passed": true,
+      "neutral_selected": false
+    },
+    "combined": {
+      "composite": 3.0,
+      "guards_passed": true,
+      "neutral_selected": false
+    }
+  },
+  "rule": "max validation composite; coherence >= none - 0.5; words within 0.5-2x none",
+  "baseline": {
+    "coherence": 5.0,
+    "words": 19.95
+  },
+  "n_validation_conversations": 20,
+  "validation_protocol_sha256": "40f3fab23ae0c470e7adb7b55475584f5de5ca1ae3f4794678dad25ca6789fef",
+  "judge_protocol_sha256": "839f981473eb270628dbf8a6aa429e31d24fd3758aa9c7cb76282e831fb165f1",
+  "unit_name": "sd",
+  "intensity_features_exploratory": true,
+  "protocol_sha256": "3f11a0ae552c2f5019b742f4ff96a1bc03c823772b992d0853e0b16fac51c5bd"
+}

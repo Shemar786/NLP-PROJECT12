@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "model": {
+    "repo": "google/gemma-2-2b",
+    "revision": "c5ebcd40d208330abc697524c919956e692655cf",
+    "dtype": "float16",
+    "device": "cpu"
+  },
+  "sae": {
+    "repo": "google/gemma-scope-2b-pt-res",
+    "revision": "fd571b47c1c64851e9b1989792367b9babb4af63",
+    "folder": "layer_17/width_16k/average_l0_77",
+    "width": 16384
+  },
+  "hook_alignment_max_abs_difference": 0.0,
+  "zero_strength_logit_max_abs_difference": 0.0,
+  "nonzero_strength_logit_max_abs_difference": 0.11328125,
+  "input_tokens": 9,
+  "note": "Technical check only; not an empathy evaluation or research result."
+}

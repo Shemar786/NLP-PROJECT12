@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "n_examples": 1281,
+  "original_mean_fvu": 0.2358733453758055,
+  "regenerated_mean_fvu": 0.23587174414657783,
+  "original_mean_l0": 76.34878242248487,
+  "regenerated_mean_l0": 76.35553063088149,
+  "training_tokens": 28319,
+  "note": "Feature sets remain those selected in Stage 1; only missing activation artifacts were regenerated."
+}

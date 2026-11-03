@@ -1,0 +1,10 @@
+{
+  "status": "awaiting_actual_human_ratings",
+  "finished_utc": "2026-11-03T01:53:38.247730+00:00",
+  "dataset": "ESConv",
+  "validation_n": 20,
+  "test_n": 100,
+  "human_ratings": "Blank templates only; no human study has been performed by this pipeline.",
+  "scope": "No new base-model training; Gemma inference and SAE activation interventions.",
+  "caveats_file": "/home/sjstewart/NLP-PROJECT12-hyojin/results/stage2_server_v1/scientific_caveats.json"
+}

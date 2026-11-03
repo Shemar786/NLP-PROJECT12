@@ -1,0 +1,24 @@
+{
+  "inputs_sha256": {
+    "validation/analysis.json": "e04877d96e04b49edf0c0fd92eca4afd02d7df82f4265a7f287af37f2c05b554",
+    "validation/generation_config.json": "89d7309ea91e8db10478ec134c420e1f655852fbd1227c4b5546846cc016cf8f",
+    "test/analysis.json": "aa3096b1ae3b6b551838b9aba8ba32b051e2adfd56fa945a08c2b435a29c6156",
+    "test/per_item.csv": "f421d162e579248068c4acbea5375a81b1e3de05c88320f69443bae115f4baf9"
+  },
+  "figures": [
+    "validation_strength_sweep.png",
+    "validation_strength_sweep.pdf",
+    "test_quality_comparison.png",
+    "test_quality_comparison.pdf",
+    "test_effect_sizes.png",
+    "test_effect_sizes.pdf",
+    "test_pairwise_outcomes.png",
+    "test_pairwise_outcomes.pdf",
+    "test_intensity_interaction.png",
+    "test_intensity_interaction.pdf",
+    "test_response_diagnostics.png",
+    "test_response_diagnostics.pdf"
+  ],
+  "source_sha256": "374c2bd7371bc8164452fc4e8cece2acbd95e30fd43df6df6e80b135ef1ba3fb",
+  "human_figures": "generated only when a human summary with finite ratings exists"
+}

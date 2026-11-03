@@ -1,0 +1,17 @@
+{
+  "category_relaxed": {
+    "anger": false,
+    "anxiety": false,
+    "depression": false,
+    "disgust": true,
+    "fear": false,
+    "sadness": false,
+    "shame": true
+  },
+  "intensity_pos_relaxed": true,
+  "intensity_neg_relaxed": true,
+  "intensity_status": "exploratory fallback candidates; no validated intensity features in the Stage 1 ESConv summary",
+  "scope": "ESConv steering; Dutch transfer generation is not implemented by this runner",
+  "automated_judge": "Secondary proxy; human ratings remain required",
+  "legacy_stage2": "Not reused: legacy outputs mix SD and active-mean settings without per-row provenance."
+}

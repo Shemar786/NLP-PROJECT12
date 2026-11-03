@@ -1,0 +1,14 @@
+{
+  "status": "awaiting_actual_human_ratings",
+  "generations_sha256": "a0b5740f66c590b3907c68b022cc9b03b1ac1ffec3b385ef8989c346996e7f9a",
+  "raters": 2,
+  "conditions": [
+    "category_predicted",
+    "intensity",
+    "combined",
+    "prompt_gt",
+    "random_0"
+  ],
+  "seed": 42,
+  "pairs_per_rater": 500
+}

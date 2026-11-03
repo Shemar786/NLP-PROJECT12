@@ -1,0 +1,8 @@
+Each row shows a message from a person seeking emotional support and two candidate replies (A and B).
+Rate each reply 1-5 on:
+  empathy         - recognizes and acknowledges the person's emotional state
+  appropriateness - fits the person's situation and context
+  helpfulness     - offers relevant, feasible support
+  coherence       - fluent, on-topic, not repetitive
+Then choose the better reply overall: A, B, or tie. Stronger emotional wording alone does not make a reply better.
+Judge each row independently; reply order is random.

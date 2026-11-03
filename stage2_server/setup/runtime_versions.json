@@ -1,0 +1,13 @@
+{
+  "torch": "2.13.0",
+  "triton": "3.7.1",
+  "transformers": "4.57.6",
+  "huggingface-hub": "0.36.0",
+  "numpy": "2.5.1",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.11.1",
+  "safetensors": "0.8.0",
+  "sentencepiece": "0.2.2",
+  "TRITON_PTXAS_BLACKWELL_PATH": "/usr/local/cuda/bin/ptxas"
+}
