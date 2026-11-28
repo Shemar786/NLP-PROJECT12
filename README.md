@@ -6,11 +6,11 @@ The study retains the proposal's two questions: how emotion category and intensi
 
 ## Progress report
 
-`NLP_Project_Progress_Report.tex` is a standalone LaTeX document with task definition, finalized dataset details, measured initial results, methodology, the final experimental plan, and references. It compiles with standard LaTeX packages. Both task datasets have been downloaded and audited. Licensed Gemma activation collection is the next experimental milestone; the report distinguishes completed lexical baselines from planned representation and steering experiments.
+`NLP_Project_Progress_Report.tex` is a standalone LaTeX document with task definition, finalized dataset details, measured initial results, methodology, the final experimental plan, and references. It compiles with standard LaTeX packages. Both task datasets have been downloaded and audited. The initial progress-report work covered lexical baselines. Later Gemma/SAE steering experiments and automated evaluation were completed on the NVIDIA GPU server described below; blind human evaluation remains pending.
 
-## Local experiments
+## Initial MacBook experiments
 
-The completed runs used an Apple M2 Pro MacBook with 16 GB memory and CPU execution. PyTorch reported MPS unavailable in that runtime. ESConv has five split seeds; EmoTwiCS preserves the release's temporal test split and a training-only validation holdout. Emotion-category targets and intensity/arousal targets remain specific to each corpus.
+The initial dataset audits and lexical baseline runs used an Apple M2 Pro MacBook with 16 GB memory and CPU execution. PyTorch reported MPS unavailable in that runtime. This hardware description applies to those initial runs; the later Stage 2 experiments used the NVIDIA GPU server described below. ESConv has five split seeds; EmoTwiCS preserves the release's temporal test split and a training-only validation holdout. Emotion-category targets and intensity/arousal targets remain specific to each corpus.
 
 - `run_baselines.py`: ESConv audit, lexical baselines, ablations, bootstrap diagnostics.
 - `run_emotwics.py`: Dutch turn-level multilabel cluster and arousal baselines.
@@ -42,9 +42,15 @@ HF_HOME="$PWD/cache/huggingface" .venv/bin/hf auth login
 .venv/bin/python run_representation_probes.py
 ```
 
-The official Gemma files occupy about 10.46 GB; loading converts weights to FP16. Start small and inspect diagnostics before scaling. The collector/probe helpers have synthetic checks, but real-weight results will only be reported after actual execution. Generation steering and blind human evaluation remain subsequent stages.
+The official Gemma files occupy about 10.46 GB; loading converts weights to FP16. Start small and inspect diagnostics before scaling. These commands document the initial MacBook workflow. The later Stage 2 pipeline executed with real model weights on the server; its code and measured results are linked below. Blind human evaluation remains pending.
 
-The repository includes the original ESConv data archive and the official EmoTwiCS v1 archive. The acquired SAE weights are published in the `sae-weights-v1` release with a checksum manifest. Gemma 2 base model weights will be added after licensed access is enabled, using release assets and reassembly instructions. Runtime caches and credentials are not project artifacts. See `Dataset_References.md` for ESConv and both required EmoTwiCS citations. Dataset licenses apply to their respective data; no ownership claim is made over those datasets or pretrained models.
+The repository includes the original ESConv data archive and the official EmoTwiCS v1 archive. The acquired SAE weights are published in the `sae-weights-v1` release with a checksum manifest. Gemma 2 base model weights were downloaded under the official license and used for the server experiments; those base weights were not uploaded to GitHub. Runtime caches and credentials are not project artifacts. See `Dataset_References.md` for ESConv and both required EmoTwiCS citations. Dataset licenses apply to their respective data; no ownership claim is made over those datasets or pretrained models.
+
+## Later NVIDIA GPU experiments (Stage 2)
+
+After the initial MacBook work, Stage 2 ran on William & Mary's `isc2357-11` server using an **NVIDIA RTX PRO 5000 Blackwell GPU with approximately 48 GB VRAM**. This stage used Gemma 2 2B base weights in FP16, the layer-17 Gemma Scope SAE, and Qwen2.5-7B-Instruct in BF16 for automated evaluation. The work involved activation collection, SAE feature steering, response generation, and evaluation; it did not train or fine-tune the base language model.
+
+The automated validation and test runs are complete. The [Stage 2 write-up, results, and graphs](https://github.com/Shemar786/NLP-PROJECT12/tree/hyojin/updated_stage2) and [server experiment code](https://github.com/Shemar786/NLP-PROJECT12/tree/hyojin/stage2_server) are on the `hyojin` branch. Human ratings have not yet been collected. After the results were backed up, the server job was stopped and its downloaded model weights and temporary runtime were deleted; the shared project code and results were preserved. Re-running model inference requires restoring the runtime and downloading the licensed weights again.
 
 ## Restore the uploaded weights
 
