@@ -4,9 +4,9 @@ Project by Jin Jon and Shemar Stewart.
 
 The study retains the proposal's two questions: how emotion category and intensity are represented internally, and whether steering those representations improves empathy and response quality.
 
-## Progress report
+## Project progress
 
-`NLP_Project_Progress_Report.tex` is a standalone LaTeX document with task definition, finalized dataset details, measured initial results, methodology, the final experimental plan, and references. It compiles with standard LaTeX packages. Both task datasets have been downloaded and audited. The initial progress-report work covered lexical baselines. Later Gemma/SAE steering experiments and automated evaluation were completed on the NVIDIA GPU server described below; blind human evaluation remains pending.
+Both task datasets have been downloaded and audited. The initial progress-report work covered lexical baselines. Later Gemma/SAE steering experiments and automated evaluation were completed on the NVIDIA GPU server described below; blind human evaluation remains pending.
 
 ## Initial MacBook experiments
 
