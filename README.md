@@ -20,11 +20,10 @@ The initial dataset audits and lexical baseline runs used an Apple M2 Pro MacBoo
 - `methodology.md`: full experimental protocol.
 - `Experiment_Artifacts.zip`: aggregate results, frozen split IDs, predictions, plots, data manifests, and original dataset license/readme files.
 
-To reproduce on Apple Silicon with Python 3.13:
+To reproduce the initial baselines on Apple Silicon with Python 3.13, first obtain `EmoTwiCS_v1.zip` through [Ghent University's official access form](https://lt3.ugent.be/resources/emotwics/) and place your authorized local copy in the project directory. `prepare_data.py` downloads the pinned ESConv JSON from its official source and verifies both datasets:
 
 ```bash
 unzip Experiment_Artifacts.zip
-unzip ESConv_Release.zip
 python3 -m venv .venv
 .venv/bin/pip install -r requirements-lock.txt
 .venv/bin/python prepare_data.py --emotwics-archive "$PWD/EmoTwiCS_v1.zip"
@@ -44,7 +43,7 @@ HF_HOME="$PWD/cache/huggingface" .venv/bin/hf auth login
 
 The official Gemma files occupy about 10.46 GB; loading converts weights to FP16. Start small and inspect diagnostics before scaling. These commands document the initial MacBook workflow. The later Stage 2 pipeline executed with real model weights on the server; its code and measured results are linked below. Blind human evaluation remains pending.
 
-The repository includes the original ESConv data archive and the official EmoTwiCS v1 archive. The acquired SAE weights are published in the `sae-weights-v1` release with a checksum manifest. Gemma 2 base model weights were downloaded under the official license and used for the server experiments; those base weights were not uploaded to GitHub. Runtime caches and credentials are not project artifacts. See `Dataset_References.md` for ESConv and both required EmoTwiCS citations. Dataset licenses apply to their respective data; no ownership claim is made over those datasets or pretrained models.
+The dataset archives are not included in the current `main` branch. Obtain ESConv from its [official repository](https://github.com/thu-coai/Emotional-Support-Conversation) or through `prepare_data.py`, and request EmoTwiCS through its official access form. Dataset references and experimental results remain available. The acquired SAE weights are published in the `sae-weights-v1` release with a checksum manifest. Gemma 2 base model weights were downloaded under the official license and used for the server experiments; those base weights were not uploaded to GitHub. Runtime caches and credentials are not project artifacts. See `Dataset_References.md` for ESConv and both required EmoTwiCS citations. Dataset licenses apply to their respective data; no ownership claim is made over those datasets or pretrained models.
 
 ## Later NVIDIA GPU experiments (Stage 2)
 
