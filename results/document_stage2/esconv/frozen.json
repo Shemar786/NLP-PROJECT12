@@ -1,0 +1,47 @@
+{
+  "alpha": {
+    "category": 1.0,
+    "none": 0.0,
+    "oracle_category": 0.0,
+    "oracle_joint": 0.0,
+    "random": 1.0
+  },
+  "contract": {
+    "alphas": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "conditions": [
+      "none",
+      "category",
+      "random",
+      "oracle_category",
+      "oracle_joint"
+    ],
+    "dataset": "esconv",
+    "header": "Write one caring, relevant supporter reply in English. Do not invent facts.\n",
+    "max_new_tokens": 80,
+    "options": {
+      "dtype": "float16",
+      "model_dir": null,
+      "sae_dir": null,
+      "target_l0": 75
+    },
+    "preparation": "9d1c90a0464409c3277d49f2f532688545b9e3342b3fcc3a8edb28a450add163",
+    "random_sets": 5,
+    "seed": 42,
+    "sets": "321c25622744655f0b80e37afab2265fe2f26716237e35a68f6078ab497aed23",
+    "version": 1
+  },
+  "selection": "validation mean of empathy, appropriateness, helpfulness, overall_quality; ties smaller absolute alpha",
+  "validation_files": {
+    "generations.jsonl": "8620f6d54ac38c7108cd089811e42990d69ae2c33c0cf97966f26efed847fb2c",
+    "judge_config.json": "5eefaf653f9105222b96e5fb992aeae3446ef7b1e939a5c6cc8637e2df161b7a",
+    "judgments.jsonl": "061eb1999228187a05645289dcf26505c44a354ab696f937ad22557c0b905895",
+    "model.json": "a4f96baab46b7b901b897d86b5e25b6d08faf7bfbe49fa672e61371a3bb10d92",
+    "protocol.json": "e17b75502214315d534613ed36e86aa6586f8ce8c826ebbd33ba9d8b9fbfcbc2"
+  }
+}

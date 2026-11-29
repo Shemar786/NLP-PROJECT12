@@ -1,0 +1,7 @@
+{
+  "table": [],
+  "pairwise": [],
+  "origin_counts": {},
+  "capability_summary": null,
+  "notes": "One task per conversation. Paired bootstrap; descriptive CIs. Strategy alignment is a train-only classifier proxy."
+}

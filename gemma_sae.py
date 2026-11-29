@@ -88,6 +88,7 @@ class Steerer:
     """
     def __init__(self,sae,module,sd):
         self.sae=sae;self.sd=torch.as_tensor(sd,dtype=torch.float32,device=sae.p['W_enc'].device);self.idx=None
+        self.position_mask=None;self.track_stats=True
         self.handle=module.register_forward_hook(self.hook)
     def set(self,idx,coef):
         dev=self.sd.device
@@ -96,15 +97,20 @@ class Steerer:
         self.delta_norm=[];self.dz=[]
     def hook(self,_module,_inputs,output):
         if self.idx is None or self.idx.shape[1]==0:return None
-        h=hidden_of(output);site=h[:,-1:] if h.shape[1]>1 else h
+        h=hidden_of(output);site=(h[:,-1:] if h.shape[1]>1 else h) if self.position_mask is None else h
         valid=(self.idx>=0).float();ii=self.idx.clamp(min=0)
         x=site.float()
         pre=torch.einsum('bpd,bmd->bpm',x,self.sae.p['W_enc'].T[ii])+self.sae.p['b_enc'][ii][:,None]
         z=torch.relu(pre)*(pre>self.sae.p['threshold'][ii][:,None])
         target=torch.clamp(z+(self.coef*self.sd[ii])[:,None],min=0)
         dz=(target-z)*valid[:,None]
+        if self.position_mask is not None:
+            mask=torch.as_tensor(self.position_mask,device=h.device,dtype=dz.dtype)
+            if tuple(mask.shape)!=tuple(h.shape[:2]):raise ValueError('Steering position mask must match batch/token dimensions')
+            dz=dz*mask[:,:,None]
         delta=torch.einsum('bpm,bmd->bpd',dz,self.sae.p['W_dec'][ii])
-        self.delta_norm.append(delta.norm(dim=-1).mean(1).cpu());self.dz.append(dz.abs().sum(-1).mean(1).cpu())
+        if self.track_stats:
+            self.delta_norm.append(delta.norm(dim=-1).mean(1).cpu());self.dz.append(dz.abs().sum(-1).mean(1).cpu())
         h=h.clone();h[:,-site.shape[1]:]+=delta.to(h.dtype)
         return with_hidden(output,h)
     def stats(self):

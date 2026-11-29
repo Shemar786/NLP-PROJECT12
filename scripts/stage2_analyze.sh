@@ -6,4 +6,4 @@ source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 SPLIT="${SPLIT:-validation}"
 extra=(); [[ "${OVERWRITE_FROZEN:-0}" == 1 ]] && extra+=(--overwrite-frozen)
 log "analyze $SPLIT"
-python stage2_analyze.py --split "$SPLIT" --max-coherence-drop "${MAX_COHERENCE_DROP:-0.5}" --bootstrap "${BOOTSTRAP:-2000}" "${extra[@]}" 2>&1 | tee "$LOG_DIR/stage2_analyze_${SPLIT}.log"
+python stage2_analyze.py --split "$SPLIT" --max-coherence-drop "${MAX_COHERENCE_DROP:-0.5}" --bootstrap "${BOOTSTRAP:-2000}" --selection-metric "${SELECTION_METRIC:-composite}" "${extra[@]}" 2>&1 | tee "$LOG_DIR/stage2_analyze_${SPLIT}.log"

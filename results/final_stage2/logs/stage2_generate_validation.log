@@ -1,0 +1,40 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:03,  1.50s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:03<00:01,  1.62s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.12s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.56it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.58it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.25it/s]
+validation none alpha=0.0 done (42s)
+validation prompt_gt alpha=0.0 done (89s)
+validation category_predicted alpha=-2.0 done (133s)
+validation category_predicted alpha=-1.0 done (177s)
+validation category_predicted alpha=0.0 done (220s)
+validation category_predicted alpha=1.0 done (264s)
+validation category_predicted alpha=2.0 done (305s)
+validation shuffled_label alpha=-2.0 done (347s)
+validation shuffled_label alpha=-1.0 done (389s)
+validation shuffled_label alpha=0.0 done (432s)
+validation shuffled_label alpha=1.0 done (468s)
+validation shuffled_label alpha=2.0 done (506s)
+validation random_0 alpha=-2.0 done (547s)
+validation random_1 alpha=-2.0 done (588s)
+validation random_2 alpha=-2.0 done (629s)
+validation random_3 alpha=-2.0 done (670s)
+validation random_4 alpha=-2.0 done (712s)
+validation random_0 alpha=-1.0 done (753s)
+validation random_1 alpha=-1.0 done (793s)
+validation random_2 alpha=-1.0 done (835s)
+validation random_3 alpha=-1.0 done (877s)
+validation random_4 alpha=-1.0 done (918s)
+validation random_0 alpha=0.0 done (960s)
+validation random_1 alpha=0.0 done (1002s)
+validation random_2 alpha=0.0 done (1044s)
+validation random_3 alpha=0.0 done (1084s)
+validation random_4 alpha=0.0 done (1125s)
+validation random_0 alpha=1.0 done (1167s)
+validation random_1 alpha=1.0 done (1210s)
+validation random_2 alpha=1.0 done (1252s)
+validation random_3 alpha=1.0 done (1291s)
+validation random_4 alpha=1.0 done (1333s)
+validation random_0 alpha=2.0 done (1372s)
+validation random_1 alpha=2.0 done (1414s)
+validation random_2 alpha=2.0 done (1454s)
+validation random_3 alpha=2.0 done (1493s)
+validation random_4 alpha=2.0 done (1533s)
+Saved results/final_stage2/validation/generations.jsonl

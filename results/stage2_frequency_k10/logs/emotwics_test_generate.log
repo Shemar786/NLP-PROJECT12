@@ -1,0 +1,17 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.90it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.89it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.70it/s]
+emotwics test none 0.0:   0%|          | 0/5 [00:00<?, ?it/s]emotwics test none 0.0:  20%|██        | 1/5 [00:05<00:21,  5.48s/it]emotwics test none 0.0:  40%|████      | 2/5 [00:09<00:14,  4.91s/it]emotwics test none 0.0:  60%|██████    | 3/5 [00:14<00:09,  4.78s/it]emotwics test none 0.0:  80%|████████  | 4/5 [00:18<00:04,  4.49s/it]emotwics test none 0.0: 100%|██████████| 5/5 [00:23<00:00,  4.46s/it]emotwics test none 0.0: 100%|██████████| 5/5 [00:23<00:00,  4.62s/it]
+none 0.0: total saved=200 elapsed=23.1s
+emotwics test random_0 0.0: 0it [00:00, ?it/s]emotwics test random_0 0.0: 0it [00:00, ?it/s]
+random_0 0.0: total saved=400 elapsed=24.1s
+emotwics test category 0.0: 0it [00:00, ?it/s]emotwics test category 0.0: 0it [00:00, ?it/s]
+category 0.0: total saved=600 elapsed=24.1s
+emotwics test category_oracle 0.0: 0it [00:00, ?it/s]emotwics test category_oracle 0.0: 0it [00:00, ?it/s]
+category_oracle 0.0: total saved=800 elapsed=24.1s
+emotwics test intensity 0.0: 0it [00:00, ?it/s]emotwics test intensity 0.0: 0it [00:00, ?it/s]
+intensity 0.0: total saved=1000 elapsed=24.1s
+emotwics test intensity_oracle 1.0:   0%|          | 0/8 [00:00<?, ?it/s]emotwics test intensity_oracle 1.0:  12%|█▎        | 1/8 [00:03<00:27,  3.89s/it]emotwics test intensity_oracle 1.0:  25%|██▌       | 2/8 [00:07<00:23,  3.92s/it]emotwics test intensity_oracle 1.0:  38%|███▊      | 3/8 [00:11<00:18,  3.60s/it]emotwics test intensity_oracle 1.0:  50%|█████     | 4/8 [00:15<00:15,  3.93s/it]emotwics test intensity_oracle 1.0:  62%|██████▎   | 5/8 [00:20<00:13,  4.39s/it]emotwics test intensity_oracle 1.0:  75%|███████▌  | 6/8 [00:25<00:08,  4.40s/it]emotwics test intensity_oracle 1.0:  88%|████████▊ | 7/8 [00:29<00:04,  4.40s/it]emotwics test intensity_oracle 1.0: 100%|██████████| 8/8 [00:33<00:00,  4.37s/it]emotwics test intensity_oracle 1.0: 100%|██████████| 8/8 [00:33<00:00,  4.23s/it]
+intensity_oracle 1.0: total saved=1200 elapsed=58.0s
+emotwics test joint 0.0: 0it [00:00, ?it/s]emotwics test joint 0.0: 0it [00:00, ?it/s]
+joint 0.0: total saved=1400 elapsed=58.0s
+emotwics test joint_oracle 0.0: 0it [00:00, ?it/s]emotwics test joint_oracle 0.0: 0it [00:00, ?it/s]
+joint_oracle 0.0: total saved=1600 elapsed=58.0s

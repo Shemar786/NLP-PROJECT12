@@ -1,0 +1,2 @@
+esconv layer 17 sae_frequency: 8755 active features
+{"intensity": 2, "category": 158, "both": 0, "none": 8595} -> results/stage1/esconv/features_layer17_frequency

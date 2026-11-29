@@ -1,0 +1,9 @@
+Dataset,Pool,Method,α,N,Appropriateness,Empathy,Helpfulness
+ESConv,Frequency,Predicted category,2.0,193,3.25 (+0.05),2.74 (+0.17),2.76 (+0.10)
+ESConv,Frequency,Vanilla,0.0,193,3.20,2.56,2.66
+ESConv,Max,Predicted category,1.0,193,3.22 (+0.02),2.56 (+0.00),2.65 (-0.01)
+ESConv,Max,Vanilla,0.0,193,3.20,2.56,2.66
+EmoTwiCS,Frequency,Predicted category,2.0,200,3.31 (-0.04),2.38 (-0.02),2.69 (-0.04)
+EmoTwiCS,Frequency,Vanilla,0.0,200,3.36,2.40,2.73
+EmoTwiCS,Max,Predicted category,2.0,200,3.27 (-0.09),2.35 (-0.04),2.71 (-0.02)
+EmoTwiCS,Max,Vanilla,0.0,200,3.36,2.40,2.73

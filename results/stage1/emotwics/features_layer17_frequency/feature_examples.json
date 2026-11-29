@@ -1,0 +1,6466 @@
+{
+  "331": [
+    {
+      "id": "1673:0",
+      "activation": 0.75,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "WA IS DA MET TELENET EN HUN KK WIFI LAATSTE 2 DAGEN?!!!"
+    },
+    {
+      "id": "10634:0",
+      "activation": 0.5833333134651184,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET IK HAAT JULLIE INTERNET ZO HARD EN IK PROBEER ALTIJD BELEEFD TE BLIJVEN MAAR NU GEEF IK HET OP"
+    },
+    {
+      "id": "9532:0",
+      "activation": 0.5681818127632141,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> DE BUS 4 RIJDT VANDAAG NIET EENS. DAS DE ENIGE BUS NAAR HUIS! ZEG ONS HOE GERAKEN WIJ THUIS ?!?!"
+    },
+    {
+      "id": "945:0",
+      "activation": 0.546875,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 5.0,
+      "text": "OMG WILLY'S &amp;MARJETTEN, DE VANEIGENS, ALLES KAN BETER, HET EILAND EN IN DE GLORIA STAAN NU ALLEMAAL GRATIS OP YELO PLAY!!!! THIS IS NOT A DRILL, THIS IS NOT A DRILL!!!!!!!! <http_url>"
+    },
+    {
+      "id": "7860:0",
+      "activation": 0.5,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW INTERNET"
+    },
+    {
+      "id": "951:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW WIFI"
+    },
+    {
+      "id": "2404:0",
+      "activation": 0.5,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW WIFI"
+    },
+    {
+      "id": "4940:0",
+      "activation": 0.45614033937454224,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "JULLIE FUCKING INTERNET HEEFT ER DUS BIJNA VOOR GEZORGD DAT IK HEREXAMEN HAD OMDAT WIFI GEWOON UITVALT NET VOOR IK EEN PRESENTATIE MOET GEVEN VOOR EEN VAK <at_user>"
+    }
+  ],
+  "399": [
+    {
+      "id": "1563:4",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "3:4",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "10135:2",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank u! \ud83d\ude4f\ud83c\udffc"
+    },
+    {
+      "id": "5104:0",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "Bedankt <at_user> \ud83d\udc4c\ud83d\udc4d <http_url>"
+    },
+    {
+      "id": "9204:2",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank je wel, Tony!"
+    },
+    {
+      "id": "2543:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Dank u Telenet..."
+    },
+    {
+      "id": "1577:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank je wel \ud83d\ude0a"
+    },
+    {
+      "id": "5754:0",
+      "activation": 0.3076923191547394,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> dank je wel voor de service \ud83d\udc4d\ud83d\udc4d"
+    }
+  ],
+  "583": [
+    {
+      "id": "9547:0",
+      "activation": 0.375,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Brussels Airlines \ud83d\ude17 heeft mijn \ud83d\udc4c\ud83c\udffc vlucht \ud83d\ude18 geannuleerd \ud83e\udd70"
+    },
+    {
+      "id": "9016:0",
+      "activation": 0.3478260934352875,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Klant zijn bij <at_user> be like ... \ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f <http_url>"
+    },
+    {
+      "id": "3:4",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "9232:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Ik heb niks \ud83d\ude12 <http_url>"
+    },
+    {
+      "id": "1563:4",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "5052:0",
+      "activation": 0.29411765933036804,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Yugo voor iPad update, klasse! \ud83d\udcaa\ud83c\udffb\ud83d\udc4c\ud83c\udffb"
+    },
+    {
+      "id": "6337:0",
+      "activation": 0.2777777910232544,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wanneer gaat dat kaka internet eindelijk werken??? \ud83e\udd37\ud83c\udffc\u200d\u2642\ufe0f\ud83d\ude2e <at_user>"
+    },
+    {
+      "id": "1428:2",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Done, bedankt! \ud83e\udd1e"
+    }
+  ],
+  "890": [
+    {
+      "id": "1147:0",
+      "activation": 0.8823529481887817,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Kijk dit is de eerste dag dat ik taken wil maken maar <at_user> wilt u aub iets doen aan dat internet hier, sinds deze lockdown hebben we ver niets van WiFi. Is het daarom dat de +10 Gb gekregen hebben?"
+    },
+    {
+      "id": "3725:0",
+      "activation": 0.8727272748947144,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> yo bus 17 was in panne dus ik stap af en ik zie da die weer aan ga dus ik loop er naartoe die chauffeur zie mij en die rij gwn door ??? Nu mag ik weer super lang wachten op mijn volgende bus merci eh"
+    },
+    {
+      "id": "7562:0",
+      "activation": 0.8714285492897034,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "En opnieuw miserie waarom deuren meer dan 5 minuten dicht op voorhand !!!! 10 tallen reizigers rennen volgens app aansluiting verzekerd. S10 2066 <at_user> graag uitleg waarom conducteur dit doet !!!! We waren om 46 op perron !!! <http_url>"
+    },
+    {
+      "id": "6348:0",
+      "activation": 0.8648648858070374,
+      "labels": [
+        "Disappointment",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Kzeg u eerlijk <at_user> kheb u altijd graag gezien en ik weet dat ge u best doet enz ma nu lapt ge mij toch weer iets he pff"
+    },
+    {
+      "id": "59:0",
+      "activation": 0.8571428656578064,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Kan iemand bij base eens tegen de 3G-machine schoppen aub? Het is kapot."
+    },
+    {
+      "id": "797:0",
+      "activation": 0.8333333134651184,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Rit van 7.14 van bus 20 bij halte 107365 werd weer overgeslagen <at_user>? Das al de 2de x deze week. Doen jullie hier iets aan aub? En kom niet dat volgende over 4min komt\ud83d\ude44"
+    },
+    {
+      "id": "7289:0",
+      "activation": 0.8301886916160583,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Dat je bepaalde updates (?) doet om het netwerk of weet ik veel wat te verbeteren: tot daar aan toe. Maar dit 4 dagen op rij zonder enige communicatie of compensatie naar de klanten toe? Kan er niet in bij mij <at_user>"
+    },
+    {
+      "id": "4366:0",
+      "activation": 0.8297872543334961,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> als er geen wifi teken achter je bus staat, enkel het uur dat deze, zou komen... Rijdt die dan of niet vandaag??? Bus 416 om 12u25 richting Antwerpen???"
+    }
+  ],
+  "894": [
+    {
+      "id": "2404:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW WIFI"
+    },
+    {
+      "id": "951:0",
+      "activation": 1.0,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW WIFI"
+    },
+    {
+      "id": "1673:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "WA IS DA MET TELENET EN HUN KK WIFI LAATSTE 2 DAGEN?!!!"
+    },
+    {
+      "id": "10634:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET IK HAAT JULLIE INTERNET ZO HARD EN IK PROBEER ALTIJD BELEEFD TE BLIJVEN MAAR NU GEEF IK HET OP"
+    },
+    {
+      "id": "10500:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "GAAT TELENET OOOOIT HUN WIFI FIXEN WSH"
+    },
+    {
+      "id": "7860:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW INTERNET"
+    },
+    {
+      "id": "7197:0",
+      "activation": 0.97826087474823,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 5.0,
+      "text": "WHEEEEE MIJN WIFI IS ER WEEERRRR 1STE KEER DAT TELENET MIJ NIET TELEURSTELT ZE HEBBEN HET SNELLER GEFIXT DAN VERWACHT \ud83d\ude01\ud83d\ude01\ud83d\ude01\ud83d\ude01"
+    },
+    {
+      "id": "4940:0",
+      "activation": 0.9122806787490845,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "JULLIE FUCKING INTERNET HEEFT ER DUS BIJNA VOOR GEZORGD DAT IK HEREXAMEN HAD OMDAT WIFI GEWOON UITVALT NET VOOR IK EEN PRESENTATIE MOET GEVEN VOOR EEN VAK <at_user>"
+    }
+  ],
+  "1010": [
+    {
+      "id": "8021:0",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "telenet fix uw wifi ik lach echt niet meer"
+    },
+    {
+      "id": "1266:4",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude",
+        "Nervousness"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Daar vreesde ik al voor :( thx Robbe"
+    },
+    {
+      "id": "2275:4",
+      "activation": 0.2142857164144516,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Can you make corona dissapear ? \ud83e\udd7a\ud83d\ude22"
+    },
+    {
+      "id": "152:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "Bye bye vikings hello <at_user> jullie blijven toch het beste netwerk dat er is miste jullie diensten\ud83d\ude43"
+    },
+    {
+      "id": "9678:0",
+      "activation": 0.1875,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 2.0,
+      "text": "Dat ik dit ooit zou schrijven: Ik mis je Proximus. #base"
+    },
+    {
+      "id": "5584:2",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Helaas wel ;-). Ik wil geen internet bij jullie..."
+    },
+    {
+      "id": "9016:0",
+      "activation": 0.17391304671764374,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Klant zijn bij <at_user> be like ... \ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f <http_url>"
+    },
+    {
+      "id": "3719:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "\u2066<at_user>\u2069 Gruwelijk vervelend! <http_url>"
+    }
+  ],
+  "1235": [
+    {
+      "id": "9073:2",
+      "activation": 0.24390244483947754,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Mijn online examens zijn in juni. Ik hoop dat dat lukt omdat ik waarschijnlijk niet de enige ben met online examens. Hopelijk zal het dan gewoon soepel lopen."
+    },
+    {
+      "id": "6231:0",
+      "activation": 0.2083333283662796,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> zitten ondrrtussen al 40 min op de trein in brussel noord maar staan nog steeds stil. Spijtig word er te weinig info gegeven... mensen worden ongeduldig... ik ook!"
+    },
+    {
+      "id": "4547:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance",
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "Ik krijg zo een stress van telenet laatste tijd"
+    },
+    {
+      "id": "516:2",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Joy",
+        "Nervousness"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Ben super blij dat jullie antwoorden! Ik schrok me al rot!"
+    },
+    {
+      "id": "9073:0",
+      "activation": 0.18421052396297455,
+      "labels": [
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "Ik lees op twitter dat heel veel studenten problemen hebben met de verbinding van internet van <at_user> tijdens examens enz... Moet ik mij zorgen maken? \ud83e\udd74 #telenet"
+    },
+    {
+      "id": "7068:0",
+      "activation": 0.1702127605676651,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Waw. Hoe fantastisch ben ik net geholpen door het callcenter van <at_user>. Zo rustig, vriendelijk en begripvol, in zulk een drukke en moeilijke periode. Hulde \ud83d\udc4f"
+    },
+    {
+      "id": "6533:0",
+      "activation": 0.16981132328510284,
+      "labels": [
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> hallo ik had graag meer informatie over een vlucht vandaag naar Djerba. Is de vlucht JAF2401 al geland of niet? Ik kan mijn ouders niet bereiken en ik begin ongerust te worden..."
+    },
+    {
+      "id": "3682:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Nervousness"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Nog steeds niets vrees ik..."
+    }
+  ],
+  "1549": [
+    {
+      "id": "7138:0",
+      "activation": 0.7777777910232544,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "de service van <at_user> zuigt. /belt nu met de concurrent."
+    },
+    {
+      "id": "2494:0",
+      "activation": 0.7222222089767456,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "het <at_user> , deze link doet het niet. <http_url>"
+    },
+    {
+      "id": "9340:0",
+      "activation": 0.699999988079071,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Storing van <at_user> in Antwerpen?"
+    },
+    {
+      "id": "5736:4",
+      "activation": 0.692307710647583,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> nieuwe kaart aangevraagd met het huidige nr"
+    },
+    {
+      "id": "4344:0",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "hello <at_user> is er een probleem om online te boeken?"
+    },
+    {
+      "id": "6894:2",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dit is het marketingbericht. Dit is een bedrijfsnummer, dus welk gegeven moet u hebben? Het bedrijf of dat van mijn persoonlijk account (cfr. Splitbill) ... <http_url>"
+    },
+    {
+      "id": "3799:0",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "eh ma <at_user> fix is uw wifi wjw traag"
+    },
+    {
+      "id": "7591:0",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "Zowel <at_user> als <at_user> hebben moeite met de tv gids van <at_user> precies - Get your times together!"
+    }
+  ],
+  "1708": [
+    {
+      "id": "191:6",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> \ud83d\udc4d"
+    },
+    {
+      "id": "9223:4",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> \ud83d\udc4d"
+    },
+    {
+      "id": "6615:4",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> \ud83d\udc4d"
+    },
+    {
+      "id": "1189:4",
+      "activation": 0.625,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> solved! \ud83d\udc4d"
+    },
+    {
+      "id": "5322:2",
+      "activation": 0.625,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Thx ;^)"
+    },
+    {
+      "id": "4186:2",
+      "activation": 0.5714285969734192,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> bedankt!"
+    },
+    {
+      "id": "4797:2",
+      "activation": 0.5714285969734192,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Thanks."
+    },
+    {
+      "id": "9506:4",
+      "activation": 0.5714285969734192,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Thanks!"
+    }
+  ],
+  "1811": [
+    {
+      "id": "3339:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wtf telenet fix je wifi"
+    },
+    {
+      "id": "4072:0",
+      "activation": 0.30909091234207153,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Zojuist een buschauffeur al sms\u2019end zien rijden. Zag bijna niet dat ik overstak op zebrapad. Zoiets k\u00e0n toch niet, <at_user>? Inzetten op verkeersveiligheid geldt ook voor jullie en jullie chauffeurs."
+    },
+    {
+      "id": "252:0",
+      "activation": 0.3030303120613098,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> KBC Mobile weg bij de betaalopties in de app? Lijkt me iets dat jullie wat duidelijker kunnen/mogen communiceren..."
+    },
+    {
+      "id": "6148:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> waarom is het moeilijk om een native Apple TV app te maken van YeloTV? We betalen al meer dan genoeg, dit is toch het minste dat kan gedaan worden. #telenet #appletv #native #app"
+    },
+    {
+      "id": "10502:2",
+      "activation": 0.29411765933036804,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Als er nu eens een begeleider zou rondlopen h\u00e9 \ud83d\ude01"
+    },
+    {
+      "id": "7555:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Telenet beter fix je je shit"
+    },
+    {
+      "id": "7902:0",
+      "activation": 0.28378379344940186,
+      "labels": [
+        "Desire",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> allemaal heel tof dat jullie klanten nu \"uitzonderlijk\" meer data geven. Maar hoe komt het dat in onze buurlanden, NL, UK, FR, DE er nooit een data limiet is? Misschien de perfecte gelegenheid om deze voorbeelden eindelijk te volgen! #samenErdoor #telenet #datalimit"
+    },
+    {
+      "id": "2139:0",
+      "activation": 0.28378379344940186,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Domme en foute beslissing van treinen af te schaffen. Er zouden juist meer treinen moeten rijden en de eerste klasse afschaffen ten tijden Corona virus. Dat laat de passagiers toe afstand te nemen. Zie <at_user> <at_user> <at_user> Allen tegen Coronavirus <http_url>"
+    }
+  ],
+  "1954": [
+    {
+      "id": "16:1",
+      "activation": 0.4545454680919647,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> stuur even een priv\u00e9bericht"
+    },
+    {
+      "id": "5887:0",
+      "activation": 0.4444444477558136,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Internet weer kapot <at_user>"
+    },
+    {
+      "id": "10692:0",
+      "activation": 0.4166666567325592,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "Leuk :) <at_user> <http_url>"
+    },
+    {
+      "id": "4307:0",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 3.0,
+      "text": "Zuig men kleine teen <at_user>"
+    },
+    {
+      "id": "24:0",
+      "activation": 0.3888888955116272,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Kan u mij helpen <at_user> ? &gt; <http_url>"
+    },
+    {
+      "id": "5261:0",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Bij deze \ud83d\ude09 <at_user> <http_url>"
+    },
+    {
+      "id": "5104:0",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "Bedankt <at_user> \ud83d\udc4c\ud83d\udc4d <http_url>"
+    },
+    {
+      "id": "9864:0",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "Dankjewel <at_user> \ud83e\udd73 <http_url>"
+    }
+  ],
+  "1956": [
+    {
+      "id": "7234:2",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Nog niet, geen enkel nummer dat ik probeer wordt aangenomen."
+    },
+    {
+      "id": "4059:4",
+      "activation": 0.22727273404598236,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> OK. Heb het gezien; -). Ben nog niet zo vertrouwd met Twitter."
+    },
+    {
+      "id": "9857:8",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Heb op dit moment geen verdere vragen meer!"
+    },
+    {
+      "id": "498:2",
+      "activation": 0.1818181872367859,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Heeft niet veel veranderd"
+    },
+    {
+      "id": "9585:2",
+      "activation": 0.1818181872367859,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ik weet dat het niet van jullie is hoor. Ik liet het maar even weten."
+    },
+    {
+      "id": "4442:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Er zijn geen documenten beschikbaar..."
+    },
+    {
+      "id": "3618:7",
+      "activation": 0.15625,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Helaas, ook die is niet komen opdagen. Hebben jullie zelf geen nauwkeurige tools om dit te checken?"
+    },
+    {
+      "id": "10547:2",
+      "activation": 0.1538461595773697,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> het is helaas nog niet in orde"
+    }
+  ],
+  "2008": [
+    {
+      "id": "9153:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Done"
+    },
+    {
+      "id": "3196:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Done"
+    },
+    {
+      "id": "5653:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Centrum"
+    },
+    {
+      "id": "10070:24",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ja"
+    },
+    {
+      "id": "194:6",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Prima"
+    },
+    {
+      "id": "1836:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Antwerpen"
+    },
+    {
+      "id": "4662:3",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> werkt"
+    },
+    {
+      "id": "9223:4",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> \ud83d\udc4d"
+    }
+  ],
+  "2354": [
+    {
+      "id": "9740:2",
+      "activation": 0.5952380895614624,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Beste Allison, alles deze middag al geregeld via de telefoon. Er stonden van allerlei zaken dubbel geteld en de digicorder is reeds ontvangen. Alles in orde nu."
+    },
+    {
+      "id": "5886:2",
+      "activation": 0.5909090638160706,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Oh dat wist ik niet, ik ben soms heel druk als ik aan het werk ben"
+    },
+    {
+      "id": "6099:2",
+      "activation": 0.550000011920929,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Omg hey nina! Heb je al naar EXO geluisterd?"
+    },
+    {
+      "id": "2604:0",
+      "activation": 0.5357142686843872,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> ik hou van jullie ?? Jullie hebben mij letterlijk geblessed met 10GB 4g\ud83d\ude3f\ud83d\ude3b"
+    },
+    {
+      "id": "1196:0",
+      "activation": 0.5263158082962036,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> het zou zooooo fijn zijn als jullie 4g zou werken."
+    },
+    {
+      "id": "6015:0",
+      "activation": 0.5263158082962036,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> bij mij hetzelfde! Ik heb mijn gegevens via DM gestuurd."
+    },
+    {
+      "id": "2308:2",
+      "activation": 0.5227272510528564,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ik heb daarnet super hard gelopen omdat ik dacht dat ze er 10 min te vroeg was maar het was een schoolbus \ud83d\ude02 maar ik zit nu op de bus, thanks \ud83d\ude4c\ud83c\udffb"
+    },
+    {
+      "id": "9568:0",
+      "activation": 0.5196850299835205,
+      "labels": [
+        "Desire",
+        "Disappointment",
+        "Gratitude",
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> help!! mijn zoontje is nu bijna 4 jaar en heeft sinds hij baby was een band met het telenet bestelwagentje... maar ramp o ramp, we vinden hem niet meer en dit is (zeker in de huidige periode) een grote ramp \ud83d\ude2d\ud83d\ude2d\ud83d\ude40\ud83d\ude40 kunnen jullie soms eentje missen?\ud83e\udd1e\ud83c\udffb\ud83e\udd1e\ud83c\udffb #redderinnood <http_url> Alvast bedankt!! Elke morgen krijgen we dezelfde scene \ud83d\ude29\ud83d\ude29\ud83d\ude22\ud83d\ude22 \u201cwaar is de gele camenette?\u201d En al met andere gele best"
+    }
+  ],
+  "2499": [
+    {
+      "id": "2058:0",
+      "activation": 0.3103448152542114,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> zou er een storing zijn met jullie netwerk mijn internet en telefoon doe bij jullie is, is gestopt met werken?"
+    },
+    {
+      "id": "7589:0",
+      "activation": 0.3030303120613098,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> kunnen jullie ervoor zorgen dat de WiFi werkt want online lessen volgen zonder WiFi is nog al moeilijk, mvg een zeer gefrustreerde student"
+    },
+    {
+      "id": "7154:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> is er een storing in Waregem? Ik heb geen internet en televisie."
+    },
+    {
+      "id": "6048:0",
+      "activation": 0.2800000011920929,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hoe komt het dat ik bij mobile vikings 2gb had en er 3 weken tot een maand mee kon en bij jullie heb ik 4gb en ik doe er amper 10dagen mee? Yall scammers fix it please want ik gebruik het maar evenveel als ervoor ik kijk nu zelfs geen filmpjes omdat zo armzalig is"
+    },
+    {
+      "id": "6435:0",
+      "activation": 0.2777777910232544,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> plz fix uw wifi!!!! ik probeer hoorcolleges te bekijken"
+    },
+    {
+      "id": "9478:0",
+      "activation": 0.25806450843811035,
+      "labels": [
+        "Anger",
+        "Annoyance",
+        "Desire"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> fix jullie tyfus internet ofz ik heb altijd goeie wifi en sins die fk corona werkt het amper fix jullie servers ofz"
+    },
+    {
+      "id": "5325:0",
+      "activation": 0.2571428716182709,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> is het netwerk down? We hebben hier allemaal geen service... zeer ambetant want hebben vandaag zeer vee telefoontjes te plegen.."
+    },
+    {
+      "id": "2498:1",
+      "activation": 0.25581395626068115,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dit klopt niet in regio Heistlaan, Knokke-Heist. Mijn flybox valt er telkens uit, nochtans goede 4G+ connectie. Is er iets mis met de mast, ik begin stilaan mijn geduld te verliezen. Best dat FM radio (nog) werkt. Dit is reeds weken aan de gang, weliswaar nog niet in die mate.\ud83d\udc4e"
+    }
+  ],
+  "2593": [
+    {
+      "id": "9391:0",
+      "activation": 0.4545454680919647,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> weer vertraging met de vlucht naar Tenerife. Wanneer gaan jullie eindelijk trachten van vertrek en aankomst uren te respecteren ???"
+    },
+    {
+      "id": "5684:0",
+      "activation": 0.37681159377098083,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user>, ik wacht al 5 dagen op een monteur om internet aan te sluiten. Elke keer wordt er weer beloofd dat het goed komt. Hoe gaan jullie waar maken dat je mensen echt helpt? En dus niet klanten afsnauwen aan de telefoon! #ikwileenoplossing #maakjebelofteswaar"
+    },
+    {
+      "id": "5343:2",
+      "activation": 0.375,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Wanneer zal hij dan in La Hulpe aankomen?"
+    },
+    {
+      "id": "7549:0",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "wanneer gaat telenet zijn foking internet fixen"
+    },
+    {
+      "id": "9519:0",
+      "activation": 0.3499999940395355,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> fix jullie shit eens en zorg eens dat ik deftig internet heb danku"
+    },
+    {
+      "id": "3493:0",
+      "activation": 0.3382352888584137,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Ik diende een klacht in omdat er geld van mijn Visa was afgehaald waarvoor ik geen akkoord gaf. Ik wacht nog steeds op een terugstorting, een rechtzetting, een excuus, een afhandeling. WANNEER gaat jullie een klant de service geven die hij verdiend?"
+    },
+    {
+      "id": "3339:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wtf telenet fix je wifi"
+    },
+    {
+      "id": "1791:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet, doe iets aan uw WiFi!!!!!"
+    }
+  ],
+  "2707": [
+    {
+      "id": "5035:4",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Sorry, probleem opgelost.."
+    },
+    {
+      "id": "3482:0",
+      "activation": 0.23076923191547394,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Onze vaste telefoonlijn doet het niet."
+    },
+    {
+      "id": "9063:4",
+      "activation": 0.22499999403953552,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ondertussen hadden we contact met onze hostess. Door het misverstand kunnen we onze uitstap die we wouden doen niet meer doen omdat deze al volzet is.."
+    },
+    {
+      "id": "9513:2",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ok juist jammer dat het weer niet geldig is voor de vele singles"
+    },
+    {
+      "id": "2352:2",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Uw klantendienst in Belgi\u00eb is helaas minder constructief."
+    },
+    {
+      "id": "10760:2",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Nog steeds \" Door een tijdelijk technisch probleem kunnen we jou momenteel niet laten aanmelden of een account laten aanmaken.\""
+    },
+    {
+      "id": "7180:0",
+      "activation": 0.190476194024086,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Momenteel heb ik Tempo Touch. Hoe kan ik dit veranderen naar Tempo Giga?"
+    },
+    {
+      "id": "3780:6",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Voorlopig zal het dat zijn. Nogmaals bedankt"
+    }
+  ],
+  "2792": [
+    {
+      "id": "3912:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "net geland,wat een arrogante hostesse ?! + dreigement: we zouden haar nog niet kwaad gezien hebben?!! <at_user> #1rotteappel"
+    },
+    {
+      "id": "1383:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Kk telenet, ik krijg fkn agressie van jullie tfoe"
+    },
+    {
+      "id": "1438:0",
+      "activation": 0.24752475321292877,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Als er een #firstworldproblem is waarvan ik ga schuimen van rage is het wel bureaucratie. Goesting om het HQ van <at_user> binnen te vallen met een automatisch geweer. Bij gebrek daaraan mezelf maar eens laten gaan op mijn toetsenbord. <http_url> <at_user> In Estland betaalden wij 8 euro per maand voor draadloos internet. Hier 4x meer en je krijgt er een hoop frustratie bovenop."
+    },
+    {
+      "id": "10691:0",
+      "activation": 0.2199999988079071,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "Vandaag een arrogante buschauffeur van <at_user> aangesproken nadat hij een amper 10-jarig meisje uit de bus had gezet omdat haar Buzzy Pazz niet bleek te werken. Mijn bloed kookt nog steeds..."
+    },
+    {
+      "id": "4295:0",
+      "activation": 0.21739129722118378,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> is het normaal dat de tram bestuurder tegen de mensen begint te roepen en uit te schelden ??? Ik vond het persoonlijk zeer incorrect hoe hij deed tov de andere reizigers. Ik zat op tram 2 richting Hoboken om 18:30. De tramnummer was 7241."
+    },
+    {
+      "id": "6111:0",
+      "activation": 0.21212121844291687,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> antwoordt eerst niet en weigert dan GOED te helpen. Wanneer je dan kwaad wordt aan telefoon, legt men gewoon toe!?!?"
+    },
+    {
+      "id": "3604:0",
+      "activation": 0.20588235557079315,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Telent gaje gidr me race uitrijden ip F1 mss!!! \ud83d\ude24 kverliezen ier kostbare punten telent!!!! <at_user>"
+    },
+    {
+      "id": "5935:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet is mijn geduld zwaar aan het testen"
+    }
+  ],
+  "2966": [
+    {
+      "id": "10500:0",
+      "activation": 0.2142857164144516,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "GAAT TELENET OOOOIT HUN WIFI FIXEN WSH"
+    },
+    {
+      "id": "7860:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW INTERNET"
+    },
+    {
+      "id": "2404:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW WIFI"
+    },
+    {
+      "id": "951:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "TELENET FIX UW WIFI"
+    },
+    {
+      "id": "6329:0",
+      "activation": 0.125,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "TELENET wa ist probleem eig?"
+    },
+    {
+      "id": "5313:2",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> OK, bedankt!"
+    },
+    {
+      "id": "4370:2",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> OK, bedankt \ud83d\udc4c"
+    },
+    {
+      "id": "7813:2",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> OK thx ;^)"
+    }
+  ],
+  "3754": [
+    {
+      "id": "7459:0",
+      "activation": 0.5483871102333069,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 3.0,
+      "text": "Een jaar geleden kondigde Apple dualsim via #esim aan. Tot op vandaag nog geen enkele operator die het de moeite vindt om mee te gaan in de technologie. Triest. <at_user> <at_user> <at_user> <at_user> <at_user>"
+    },
+    {
+      "id": "5799:0",
+      "activation": 0.5454545617103577,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Welke provider zal het eerste zijn die bellen via WiFi (vowifi) met iPhone zal ondersteunen? \ud83d\ude0f <at_user> <at_user> <at_user> of <at_user>"
+    },
+    {
+      "id": "5181:1",
+      "activation": 0.5348837375640869,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hopelijk mag Orange nog een pak groeien en de concurrentie een stap voor blijven met stabiele prijzen want momenteel zijn jullie de prijsbreker met jullie geweldige love arend formule"
+    },
+    {
+      "id": "6004:0",
+      "activation": 0.52173912525177,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> kunnen bestaande klanten de Google Nest Mini ook aankopen aan de prijs van 9 euro?"
+    },
+    {
+      "id": "2002:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Telenet speelt graag hard to get met hun wifi"
+    },
+    {
+      "id": "5984:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet trekt op niets"
+    },
+    {
+      "id": "2480:0",
+      "activation": 0.4883720874786377,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Kan je zowel een Google Nest Mini en een Google Nest Hub kopen aan respectievelijk 9 en 49 euro En toevoegen aan een reeds bestaande Love Trio + Koala abonnement?"
+    },
+    {
+      "id": "10649:0",
+      "activation": 0.4878048896789551,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "hm <at_user> verhoogt mobiele data vandaag van 6 GB naar 12 GB. <at_user> King blijft op 1,5 GB steken. Erg."
+    }
+  ],
+  "4469": [
+    {
+      "id": "5935:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet is mijn geduld zwaar aan het testen"
+    },
+    {
+      "id": "7316:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Telenet maakt mij booooooos"
+    },
+    {
+      "id": "9084:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Ik verkies dat je in mijn gezicht zegt dat ik als klant de boom in kan boven jullie oorverdovend stilzwijgen en negeren"
+    },
+    {
+      "id": "2935:0",
+      "activation": 0.22857142984867096,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> bedankt om een bedrijf een hele dag onbereikbaar te laten zijn .....#zoekvooralgeenoplosssing #klantonvriendelijk #NeverAgain"
+    },
+    {
+      "id": "10697:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "neeeee ik word gekkkk kanker telenet"
+    },
+    {
+      "id": "2793:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Extreem onverantwoordelijke maatregel. Mensen worden aan de eerst aangemoedigd om zo veel mogelijk drukke momenten op ov te mijden. En worden daarna gedwongen om terug in vollere treinen te stappen. <http_url>"
+    },
+    {
+      "id": "956:0",
+      "activation": 0.2142857164144516,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> wallah jullie geven me zware kkr"
+    },
+    {
+      "id": "2479:0",
+      "activation": 0.2142857164144516,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> at this point moeten jullie gewoon failliet gaan. Ik heb geen kracht meer om jullie uit te schelden."
+    }
+  ],
+  "4905": [
+    {
+      "id": "4795:4",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Had liever wat meer data gezien"
+    },
+    {
+      "id": "1196:0",
+      "activation": 0.21052631735801697,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> het zou zooooo fijn zijn als jullie 4g zou werken."
+    },
+    {
+      "id": "3607:2",
+      "activation": 0.2083333283662796,
+      "labels": [
+        "Desire",
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> <at_user> Het zou fantastisch zijn, als dit ook kon! Dankjewel ."
+    },
+    {
+      "id": "10681:2",
+      "activation": 0.1818181872367859,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> wat willen jullie exact doen?"
+    },
+    {
+      "id": "10648:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> ik had graag de optie 150min bellen in europa geactiveerd."
+    },
+    {
+      "id": "227:2",
+      "activation": 0.15000000596046448,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> De onmacht \ud83d\udc94 I get it. Wilde het gewoon even proberen."
+    },
+    {
+      "id": "9272:0",
+      "activation": 0.13636364042758942,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> als jullie eens tijd en zin hebben ook graag een reactie aub <http_url>"
+    },
+    {
+      "id": "7843:0",
+      "activation": 0.13636364042758942,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> ik zou graag willen weten of ik de naam op mijn vliegticket kan wijzigen."
+    }
+  ],
+  "5457": [
+    {
+      "id": "4550:2",
+      "activation": 0.3181818127632141,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Thx, afwachten dus, en hopen dat iPads wel meemogen :-)"
+    },
+    {
+      "id": "271:0",
+      "activation": 0.29411765933036804,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> weten jullie al wanneer jullie Siren uploaden? \ud83d\ude01\ud83d\ude01\ud83d\ude01"
+    },
+    {
+      "id": "9073:2",
+      "activation": 0.2926829159259796,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Mijn online examens zijn in juni. Ik hoop dat dat lukt omdat ik waarschijnlijk niet de enige ben met online examens. Hopelijk zal het dan gewoon soepel lopen."
+    },
+    {
+      "id": "4898:0",
+      "activation": 0.2666666805744171,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> stuurt een nieuwe modem op, maar vergeet hem te activeren \ud83d\ude48. Zou maandag in orde gemaakt worden, maar tot nu toe nog steeds niet \ud83d\ude27\ud83d\ude22\u2639 .... pffff!"
+    },
+    {
+      "id": "3259:2",
+      "activation": 0.2647058963775635,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dat zullen we inderdaad proberen. Gewoon opsturen dus en dat wordt er \u00e9\u00e9n digicorder van ons abonnement geschrapt? Bedankt!"
+    },
+    {
+      "id": "6556:0",
+      "activation": 0.2641509473323822,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> mijn ouders zitten nu in Hurgada via TC, maar vlucht van BA. Terugvlucht op 7sept (SN3326). Gaat deze door zoals gepland? Of wordt deze mogelijk ook afgeschaft?"
+    },
+    {
+      "id": "5325:0",
+      "activation": 0.2571428716182709,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> is het netwerk down? We hebben hier allemaal geen service... zeer ambetant want hebben vandaag zeer vee telefoontjes te plegen.."
+    },
+    {
+      "id": "464:6",
+      "activation": 0.25,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Ik hoop het"
+    }
+  ],
+  "5526": [
+    {
+      "id": "1405:6",
+      "activation": 0.695652186870575,
+      "labels": [
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Voor u en uw collega's ook fijne feestdagen gewenst, Tineke!"
+    },
+    {
+      "id": "2543:0",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Dank u Telenet..."
+    },
+    {
+      "id": "519:0",
+      "activation": 0.6499999761581421,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank u voor jouw tweet Jordi! Ik wens je een fijne dag toe."
+    },
+    {
+      "id": "5433:12",
+      "activation": 0.625,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt. Voor u ook nog een fijne avond."
+    },
+    {
+      "id": "9868:0",
+      "activation": 0.6000000238418579,
+      "labels": [
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo, eerst en vooral beste wensen voor het nieuwe jaar. Zouden jullie op mijn account eens willen kijken voor vikingpunten die reeds een maand in wacht staan? Grtjs"
+    },
+    {
+      "id": "703:0",
+      "activation": 0.5833333134651184,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Zijn jullie shops al opnieuw open <at_user>?"
+    },
+    {
+      "id": "6549:0",
+      "activation": 0.5769230723381042,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Wil je me gratis bellen en sms'en? Word ook Viking! <http_url> via <at_user>"
+    },
+    {
+      "id": "2845:2",
+      "activation": 0.5769230723381042,
+      "labels": [
+        "Gratitude",
+        "Joy",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Super! Dankjewel voor het snelle antwoord! \ud83d\ude0b Fijne avond gewenst! #topservice"
+    }
+  ],
+  "6116": [
+    {
+      "id": "2186:8",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <at_user> Correct."
+    },
+    {
+      "id": "1836:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Antwerpen"
+    },
+    {
+      "id": "9445:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> done"
+    },
+    {
+      "id": "226:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Vast"
+    },
+    {
+      "id": "1637:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Vast"
+    },
+    {
+      "id": "5653:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Centrum"
+    },
+    {
+      "id": "308:6",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Safari"
+    },
+    {
+      "id": "5463:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ja"
+    }
+  ],
+  "6204": [
+    {
+      "id": "6930:8",
+      "activation": 0.2777777910232544,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Prima alvast dank voor hulp en een fijne dag gewenst"
+    },
+    {
+      "id": "2560:2",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> bedankt, PM verzonden."
+    },
+    {
+      "id": "5900:2",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bedankt voor het antwoord Tim! Nog een fijne werkdag aan iedereen \ud83d\ude4b\u200d\u2640\ufe0f"
+    },
+    {
+      "id": "4430:2",
+      "activation": 0.2666666805744171,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> De vraag was vooral gericht op een gemakkelijk nummer kiezen"
+    },
+    {
+      "id": "1420:2",
+      "activation": 0.2666666805744171,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank zoals altijd Stefan \u2661 zonnige dag nog verder"
+    },
+    {
+      "id": "5415:2",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank voor het snelle antwoord. Nog een fijne dag gewenst."
+    },
+    {
+      "id": "7636:2",
+      "activation": 0.25,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Superactie!!"
+    },
+    {
+      "id": "10002:0",
+      "activation": 0.23076923191547394,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "hey <at_user> kijken jullie even naar mijn PM?"
+    }
+  ],
+  "6289": [
+    {
+      "id": "6930:8",
+      "activation": 0.5555555820465088,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Prima alvast dank voor hulp en een fijne dag gewenst"
+    },
+    {
+      "id": "1420:2",
+      "activation": 0.5333333611488342,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank zoals altijd Stefan \u2661 zonnige dag nog verder"
+    },
+    {
+      "id": "2817:6",
+      "activation": 0.529411792755127,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Doe ik ! Dank u wel ! Fijne dag nog \ud83d\ude00"
+    },
+    {
+      "id": "519:0",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank u voor jouw tweet Jordi! Ik wens je een fijne dag toe."
+    },
+    {
+      "id": "3527:2",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, dankjewel! \ud83d\ude04"
+    },
+    {
+      "id": "1563:4",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "7339:2",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Goed wii, bedankt \ud83d\ude0b"
+    },
+    {
+      "id": "3:4",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    }
+  ],
+  "6305": [
+    {
+      "id": "8020:4",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    },
+    {
+      "id": "5539:6",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    },
+    {
+      "id": "6519:2",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    },
+    {
+      "id": "2836:2",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    },
+    {
+      "id": "1364:2",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    },
+    {
+      "id": "6243:10",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    },
+    {
+      "id": "2565:4",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    },
+    {
+      "id": "1855:10",
+      "activation": 0.8999999761581421,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <http_url>"
+    }
+  ],
+  "6745": [
+    {
+      "id": "464:6",
+      "activation": 0.25,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Ik hoop het"
+    },
+    {
+      "id": "6110:2",
+      "activation": 0.14814814925193787,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> We staan nu in de lange lange rij van check-in 2, hopelijk is dat de juiste..."
+    },
+    {
+      "id": "4779:2",
+      "activation": 0.1428571492433548,
+      "labels": [
+        "Desire",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Jammer! Hopelijk komt het snel!"
+    },
+    {
+      "id": "84:2",
+      "activation": 0.125,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dat is hopeloos spijtig genoeg. Ze voorzien hier zelfs niet om te drinken."
+    },
+    {
+      "id": "1266:4",
+      "activation": 0.125,
+      "labels": [
+        "Gratitude",
+        "Nervousness"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Daar vreesde ik al voor :( thx Robbe"
+    },
+    {
+      "id": "2747:4",
+      "activation": 0.11999999731779099,
+      "labels": [
+        "Desire",
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Formulier is ingevuld, hopelijk snel iets eer weten \ud83e\udd1e Bedankt Phil! \ud83d\udc4d"
+    },
+    {
+      "id": "10074:5",
+      "activation": 0.11538461595773697,
+      "labels": [
+        "Desire",
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ja hoor, altijd iemand aanwezig - bedankt alvast. Hopelijk is het hiermee opgelost."
+    },
+    {
+      "id": "1643:2",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Weer enkele maanden wachten voor nieuws hierover vrees ik?"
+    }
+  ],
+  "7127": [
+    {
+      "id": "9453:2",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Thanks! Looks like a lot of Gb to burn in the coming days. ;-)"
+    },
+    {
+      "id": "1735:0",
+      "activation": 0.6000000238418579,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user>, mijn wifi werkt niet."
+    },
+    {
+      "id": "1097:0",
+      "activation": 0.6000000238418579,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Telenet fix uw wifi"
+    },
+    {
+      "id": "5049:1",
+      "activation": 0.5714285969734192,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> kan ik met mijn abonnement de trein via Mechelen naar Antwerpen nemen vanuit Gent?"
+    },
+    {
+      "id": "5508:0",
+      "activation": 0.5625,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> kunnen jullie het adres aanpassen van een abonnement? :)"
+    },
+    {
+      "id": "9555:0",
+      "activation": 0.5600000023841858,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo, wat is de situatie nu tussen Brussel en Leuven ? Is er al terug treinverkeer ?"
+    },
+    {
+      "id": "3682:4",
+      "activation": 0.550000011920929,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Mij goed, maar ik neem aan dat we dan een ander nummer krijgen?"
+    },
+    {
+      "id": "1969:0",
+      "activation": 0.5483871102333069,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Ik vraag me af of <at_user> actief is op twitter? en indien ja, hoe snel ze DM's reageren? #dtv"
+    }
+  ],
+  "7161": [
+    {
+      "id": "7596:6",
+      "activation": 0.2666666805744171,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Jaa!! Dus waarom wou het dan niet werken"
+    },
+    {
+      "id": "227:2",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> De onmacht \ud83d\udc94 I get it. Wilde het gewoon even proberen."
+    },
+    {
+      "id": "1266:4",
+      "activation": 0.1875,
+      "labels": [
+        "Gratitude",
+        "Nervousness"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Daar vreesde ik al voor :( thx Robbe"
+    },
+    {
+      "id": "10681:2",
+      "activation": 0.1818181872367859,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> wat willen jullie exact doen?"
+    },
+    {
+      "id": "7596:12",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Maar de apps woude niet werken"
+    },
+    {
+      "id": "1693:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet fix your shit ik wil gewoon rustig tv kijken"
+    },
+    {
+      "id": "7145:0",
+      "activation": 0.16129031777381897,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Zalige rit, en overvriendelijke trein begeleiding! Wat wenst een mens nog meer! \ud83d\udc4d <http_url>"
+    },
+    {
+      "id": "7861:8",
+      "activation": 0.13114753365516663,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Jammer. Want in tegenstelling tot andere Europese luchthavens is het wachten op de bagage abnormaal lang. En een roker wil dan zo snel mogelijk buiten, en is dan gefrustreerd omdat je vaak een uur moet wachten op zijn bagage."
+    }
+  ],
+  "7246": [
+    {
+      "id": "1582:0",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Kunnen jullie mij DM eens checken, aub?"
+    },
+    {
+      "id": "1693:0",
+      "activation": 0.25,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet fix your shit ik wil gewoon rustig tv kijken"
+    },
+    {
+      "id": "59:0",
+      "activation": 0.2380952388048172,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Kan iemand bij base eens tegen de 3G-machine schoppen aub? Het is kapot."
+    },
+    {
+      "id": "1988:0",
+      "activation": 0.23529411852359772,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> ik heb geen netwerk. please fix it. thank you"
+    },
+    {
+      "id": "10704:0",
+      "activation": 0.22580644488334656,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> lees dit aub. En zeg mij dat jullie hier iets aan gaan doen want dit is echt walgelijk. <http_url>"
+    },
+    {
+      "id": "10690:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> activeer eens snel mijn kaart aubbb heb hem snel nodig!!!!"
+    },
+    {
+      "id": "2638:0",
+      "activation": 0.21739129722118378,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dit is echt niet het moment om uit te liggen h\u00e9. Please fix asap. \ud83e\udd1e"
+    },
+    {
+      "id": "5143:2",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Keep us posted \ud83d\ude09\ud83d\udc4d"
+    }
+  ],
+  "7260": [
+    {
+      "id": "3501:0",
+      "activation": 0.8333333134651184,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Ik wil beginnen aan mijn opdracht als telenet wilt meewerken"
+    },
+    {
+      "id": "4547:0",
+      "activation": 0.800000011920929,
+      "labels": [
+        "Annoyance",
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "Ik krijg zo een stress van telenet laatste tijd"
+    },
+    {
+      "id": "1827:0",
+      "activation": 0.739130437374115,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> goede avond. Ik probeer een gouden Iphone 7 te bestellen. Kan dat online?"
+    },
+    {
+      "id": "1963:0",
+      "activation": 0.7272727489471436,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ik heb een probleem met mijn 4G bij Mobile Vikings. Ik ben sinds vandaag terug klant, maar mijn 4G werkt niet?"
+    },
+    {
+      "id": "2469:0",
+      "activation": 0.7142857313156128,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> kunnen jullie mij opbellen ik zit met een probleem maar mijn scherm is stuk"
+    },
+    {
+      "id": "2531:2",
+      "activation": 0.7142857313156128,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Beste, vanavond ervaren we hetzelfde probleem."
+    },
+    {
+      "id": "317:0",
+      "activation": 0.699999988079071,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "internet plat in mortsel? DSL connectie OK - maar login onmogelijk <at_user>"
+    },
+    {
+      "id": "10002:0",
+      "activation": 0.692307710647583,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "hey <at_user> kijken jullie even naar mijn PM?"
+    }
+  ],
+  "7448": [
+    {
+      "id": "10663:0",
+      "activation": 0.4285714328289032,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo, Ik ben mijn Pukcode kwijtgeraakt, wat kan ik best doen? Alvast bedankt."
+    },
+    {
+      "id": "6394:0",
+      "activation": 0.42105263471603394,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Ik heb mijn tickets met alleen handbagage,nu wil ik 1 extra koffer.Maar ik weet niet hoe ik dit moet doen,kan je mij helpen? <at_user>"
+    },
+    {
+      "id": "695:0",
+      "activation": 0.39393940567970276,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Hoi! Ik heb 10 euro belwaarde gekocht maar het werkt maar niet.. de code is fout zegt het maar dat kan niet.."
+    },
+    {
+      "id": "5907:0",
+      "activation": 0.375,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Hoi. Op vakantie en pin 3x fout ingegeven. Kunnen jullie helpen? <at_user> \ud83d\ude0a"
+    },
+    {
+      "id": "2157:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo, heb een reservatie gemaakt maar verkeerd mailadres gegeven,bevestiging niet gekregen, wat nu? Heb enkel reservatienr."
+    },
+    {
+      "id": "7510:0",
+      "activation": 0.32608696818351746,
+      "labels": [
+        "Annoyance",
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "Beste <at_user> mijn vlucht zou zondag vertrekken. Is geannuleerd. Ik kan geen terugbetaling vragen. Ik probeer jullie al dagen te contacteren. Is een reactie mogelijk? Dank u."
+    },
+    {
+      "id": "7446:0",
+      "activation": 0.3207547068595886,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Wij zitten sedert gisteren zonder WiFi , mijn laptop is verbonden met de kabel zoals altijd en daarop ook geen verbinding !Dit is gisteren reeds gemeld door <at_user> ! Alle procedures reeds gevolgd , niks helpt!"
+    },
+    {
+      "id": "1442:0",
+      "activation": 0.3076923191547394,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> beste, ben mijn pincode vergeten, heb mijn pukcode nodig voor te ontgrendelen, hier mijn simkaartnm 8932300000017618318 mvg"
+    }
+  ],
+  "7540": [
+    {
+      "id": "3751:0",
+      "activation": 0.5384615659713745,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Zijn er problemen met het netwerk?<at_user>"
+    },
+    {
+      "id": "4556:4",
+      "activation": 0.5199999809265137,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Sinds wanneer is dat dan? Deze werd toch altijd bediend door de 76?"
+    },
+    {
+      "id": "5854:0",
+      "activation": 0.46666666865348816,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Tweede dag op rij last van storingen, <at_user>?"
+    },
+    {
+      "id": "2730:0",
+      "activation": 0.4545454680919647,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Wat is de reden voor de vertraging van de #ic4515 <at_user> ?"
+    },
+    {
+      "id": "4824:0",
+      "activation": 0.4482758641242981,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Hoe zit het met de 19 aan veerle dorp richting geel? Komt hij vandaag \u00fcberhaupt nog opdagen? <at_user>"
+    },
+    {
+      "id": "7210:4",
+      "activation": 0.44736841320991516,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dus hoe kan ik me het beste vanuit de 450 naar de 305 overstappen in Turnhout. Ik heb me een belangrijk job interview."
+    },
+    {
+      "id": "1836:0",
+      "activation": 0.4444444477558136,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Komt er een 410 aan de Termalenbaan <at_user>?"
+    },
+    {
+      "id": "3257:0",
+      "activation": 0.43478259444236755,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Al de tweede maand op rij dat ik niet toekom met mijn Unlimited abonnement van <at_user> \ud83e\udd26\u200d\u2642\ufe0f"
+    }
+  ],
+  "7933": [
+    {
+      "id": "3121:2",
+      "activation": 0.17391304671764374,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Ehm. Ja. En gelukkig maar want we zijn intussen een week verder. \ud83e\udd14"
+    },
+    {
+      "id": "5035:4",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Sorry, probleem opgelost.."
+    },
+    {
+      "id": "7619:2",
+      "activation": 0.15789473056793213,
+      "labels": [
+        "Annoyance",
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bedankt voor het antwoord! Jammer wel want #treingemist"
+    },
+    {
+      "id": "9127:8",
+      "activation": 0.1538461595773697,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hurry! \ud83d\ude22 <http_url>"
+    },
+    {
+      "id": "10547:2",
+      "activation": 0.1538461595773697,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> het is helaas nog niet in orde"
+    },
+    {
+      "id": "4779:2",
+      "activation": 0.1428571492433548,
+      "labels": [
+        "Desire",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Jammer! Hopelijk komt het snel!"
+    },
+    {
+      "id": "9203:0",
+      "activation": 0.13333334028720856,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Toevallig internetproblemen in Laarne?"
+    },
+    {
+      "id": "5808:0",
+      "activation": 0.1304347813129425,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> helaas weet ik hoe dat jullie met klachten omgaan... niet <http_url>"
+    }
+  ],
+  "8219": [
+    {
+      "id": "3470:0",
+      "activation": 0.3478260934352875,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> waarom is mijn mobiel internet super traag en blijft hij op 3G staan?"
+    },
+    {
+      "id": "5141:0",
+      "activation": 0.3181818127632141,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> doe eens iets aan jullie internet \ud83d\ude43 WiFi valt om de 10 minuten uit \ud83d\ude44"
+    },
+    {
+      "id": "3336:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Pfffff Telenet echt rotte WiFi"
+    },
+    {
+      "id": "7861:0",
+      "activation": 0.28985506296157837,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Rookkamer <at_user> weer gesloten. Rokers zijn geen blijkbaar geen klanten. Smerige vuile debiele rotzakken. Marginale klootzakken op de luchthaven van Zaventem. In stakingen en technische storingen zijn ze wereldkampioen. Reizigers worden beschouwd als stront."
+    },
+    {
+      "id": "7316:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Telenet maakt mij booooooos"
+    },
+    {
+      "id": "9058:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> onze wifi valt vandaag regelmatig weg.. Overbelasting of storing aan het modem?"
+    },
+    {
+      "id": "1811:0",
+      "activation": 0.2666666805744171,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Nog iemand problemen met internet van Scarlet? Is al 2 dagen verschrikkelijk traag en ik word er gek van -_- <at_user>"
+    },
+    {
+      "id": "1621:0",
+      "activation": 0.2631579041481018,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> is het zo dat door het telewerken de verbinden verslechterd is? Mijn verbinding is echt super brak de laatste weken en het is vrij frustrerend..."
+    }
+  ],
+  "8242": [
+    {
+      "id": "4806:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Telenet jullie wifi is zooo traag!! Pfff"
+    },
+    {
+      "id": "155:0",
+      "activation": 0.47999998927116394,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet hun wifi is letterlijk zo rot, zelfs met een router, dat ik de hele tijd 4G moet gebruiken"
+    },
+    {
+      "id": "3470:0",
+      "activation": 0.47826087474823,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> waarom is mijn mobiel internet super traag en blijft hij op 3G staan?"
+    },
+    {
+      "id": "3867:0",
+      "activation": 0.4736842215061188,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> de laatste tijd is de verbinding echt traag of gewoon geen verbinding zelfs"
+    },
+    {
+      "id": "7983:0",
+      "activation": 0.4399999976158142,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> de laatste tijd gaat mijn 4G trager en trager, alsook mijn WiFi thuis..."
+    },
+    {
+      "id": "8024:2",
+      "activation": 0.42307692766189575,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Die WiFi is nog trager dan een slak, en dat werkt verschrikkelijk op mijn systeem."
+    },
+    {
+      "id": "10769:2",
+      "activation": 0.4193548262119293,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ook al heb ik alle streepjes verschijnt er nog steeds dat ik geen wifi heb en leef ik dus op 4G"
+    },
+    {
+      "id": "8106:0",
+      "activation": 0.4137931168079376,
+      "labels": [
+        "Annoyance",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Hmmm jaren tevreden van <at_user> maar de laatste tijd wel vaak onbereikbaar, en vandaag blijkbaar netwerk plat \ud83d\ude10"
+    }
+  ],
+  "8556": [
+    {
+      "id": "6151:0",
+      "activation": 0.1818181872367859,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo, iemand beschikbaar vandaag?"
+    },
+    {
+      "id": "308:6",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Safari"
+    },
+    {
+      "id": "4662:3",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> werkt"
+    },
+    {
+      "id": "9763:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo, nee die staat niet aan"
+    },
+    {
+      "id": "191:6",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> \ud83d\udc4d"
+    },
+    {
+      "id": "5678:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Thx"
+    },
+    {
+      "id": "1637:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Vast"
+    },
+    {
+      "id": "9445:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> done"
+    }
+  ],
+  "8606": [
+    {
+      "id": "5210:6",
+      "activation": 0.1428571492433548,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hoe??"
+    },
+    {
+      "id": "6260:0",
+      "activation": 0.13636364042758942,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Ik heb meer verbinding in de bergen van Kabul dan in mijn eigen huis?? <at_user> !!!?????"
+    },
+    {
+      "id": "2158:0",
+      "activation": 0.13333334028720856,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> komt 214 nog eens??? of????"
+    },
+    {
+      "id": "70:2",
+      "activation": 0.125,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Wanorde hier"
+    },
+    {
+      "id": "746:1",
+      "activation": 0.11764705926179886,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Opgelost ??? Ik merk er nt veel van ??"
+    },
+    {
+      "id": "1791:0",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet, doe iets aan uw WiFi!!!!!"
+    },
+    {
+      "id": "6435:0",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> plz fix uw wifi!!!! ik probeer hoorcolleges te bekijken"
+    },
+    {
+      "id": "2509:0",
+      "activation": 0.10000000149011612,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Kennen jullie de betekenis van ongelimiteerd????? <at_user> <http_url>"
+    }
+  ],
+  "8720": [
+    {
+      "id": "2803:2",
+      "activation": 0.4761904776096344,
+      "labels": [
+        "Desire",
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Thx, hopelijk volgt het snel zodat de gesprekken nog betere kwaliteit krijgen"
+    },
+    {
+      "id": "4898:2",
+      "activation": 0.44999998807907104,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dm verstuurd! Hopelijk nu eindelijk vanavond een oplossing!"
+    },
+    {
+      "id": "4333:0",
+      "activation": 0.3684210479259491,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 3.0,
+      "text": "Hopelijk heeft <at_user> de nieuwe prijzen van <at_user> gezien ?"
+    },
+    {
+      "id": "1127:0",
+      "activation": 0.3684210479259491,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Hopelijk hebben ze bij <at_user> winterbanden gelegd <http_url>"
+    },
+    {
+      "id": "4779:2",
+      "activation": 0.3571428656578064,
+      "labels": [
+        "Desire",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Jammer! Hopelijk komt het snel!"
+    },
+    {
+      "id": "7400:2",
+      "activation": 0.3529411852359772,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank U Nicky. Hopelijk gaan jullie nog iets verder om de lockdown nog iets aangenamer te maken. #gratis #keuze #films"
+    },
+    {
+      "id": "7868:0",
+      "activation": 0.3478260934352875,
+      "labels": [
+        "Desire",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> toffe #blackfriday actie. \ud83d\ude09hopelijk duurt de actie niet te lang."
+    },
+    {
+      "id": "3173:2",
+      "activation": 0.3199999928474426,
+      "labels": [
+        "Desire",
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, hopelijk kan het snel bijgestuurd worden - bedankt voor het antwoord Phil."
+    }
+  ],
+  "8830": [
+    {
+      "id": "104:2",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok, never mind ... \ud83d\ude05\ud83e\udd26\u200d\u2642\ufe0f Thanks!"
+    },
+    {
+      "id": "4936:2",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ahh ok, dank je!"
+    },
+    {
+      "id": "3336:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Pfffff Telenet echt rotte WiFi"
+    },
+    {
+      "id": "2269:2",
+      "activation": 0.29411765933036804,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Oh WoW ... zo simpel \ud83e\udd26\u200d\u2640\ufe0f \ud83d\ude02\ud83d\ude02 #muchasgracias \ud83d\udc4c"
+    },
+    {
+      "id": "1656:0",
+      "activation": 0.23529411852359772,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <at_user> Ah niet zelf te kiezen? Bah"
+    },
+    {
+      "id": "10715:2",
+      "activation": 0.23529411852359772,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Aaaaah ok. Dat wist ik niet .. ticket kost 2 euro .. waarom rekenen jullie 0,42 meer aan dan?"
+    },
+    {
+      "id": "10013:0",
+      "activation": 0.23076923191547394,
+      "labels": [
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "Beter laat dan nooit, maar dus geen vlucht met <at_user> morgen naar Miami, oef #HurricaneIrma"
+    },
+    {
+      "id": "10029:2",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ohh oke bedankt"
+    }
+  ],
+  "8862": [
+    {
+      "id": "4832:2",
+      "activation": 0.3499999940395355,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dankjewel Tony, mijn studentenhart kan weer opgelucht ademhalen."
+    },
+    {
+      "id": "7571:2",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude",
+        "Joy",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Thanks voor het snelle antwoord en het goede nieuws! \ud83d\ude4c Fijne avond"
+    },
+    {
+      "id": "4615:2",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bedankt voor de reply, goed om weten! Dan zal er met de telefoon iets mis zijn. Op naar de <at_user> dan maar!"
+    },
+    {
+      "id": "1643:2",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Weer enkele maanden wachten voor nieuws hierover vrees ik?"
+    },
+    {
+      "id": "3938:0",
+      "activation": 0.21739129722118378,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> geen wifi en geen digitale tv, wat is er aan de hand? Al enkele uren nu"
+    },
+    {
+      "id": "615:2",
+      "activation": 0.21212121844291687,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Yep, dat dacht ik al maar voor mijn vriendin die niet zoveel van turbulentie houdt is een plaats in het midden dan weer interessanter"
+    },
+    {
+      "id": "9254:2",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bijna 2 weken later mag het wel opgelost zijn ja..."
+    },
+    {
+      "id": "744:2",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Bedankt voor de informatie. Jammer dat het niet online verlengd kan worden, wat een gedoe #druk"
+    }
+  ],
+  "8947": [
+    {
+      "id": "7687:0",
+      "activation": 0.3076923191547394,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> racistische buschauffeur die mensen slaagt vinden jullie dit normaal???!!! bus 295"
+    },
+    {
+      "id": "9309:0",
+      "activation": 0.25,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> fix uw instabiel internet aub. Schandalig gewoon, mensen betalen hier voor. En dit staat volledig los van het virus."
+    },
+    {
+      "id": "186:1",
+      "activation": 0.24137930572032928,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Waarom schaffen jullie treinen af? Zo zitten er opnieuw veel mensen bij elkaar. Lijkt me echt geen goed idee!"
+    },
+    {
+      "id": "1215:6",
+      "activation": 0.23076923191547394,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Best dan de voetnoot aanpassen want zoals het er nu staat is het in mijn ogen niet duidelijk"
+    },
+    {
+      "id": "6481:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> precies niks gratis te krijgen voor prepaid klanten? #corona <at_user> mogen wij geen contact en entertainment hebben in tijden van Corona? Trouwe klanten weer in de steek gelaten. \ud83d\udc4b"
+    },
+    {
+      "id": "9598:0",
+      "activation": 0.21739129722118378,
+      "labels": [
+        "Anger",
+        "Annoyance",
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> wat is da nu, potverdekke 57min om van Leuven tot sint!truiden te raken. Uw trein eerst van leuven tot hasselt laten rijden en nadien naar sin-truiden, is echt mega-onlogisch. Pls verander jullie omleiding want dit is echt heel frustrerend"
+    },
+    {
+      "id": "82:4",
+      "activation": 0.21052631735801697,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ja, maar het aantal keren dat ik mijn modem moet herstarten omdat er geen internet is, ligt veel te hoog (3 \u00e0 5 keer per week!)"
+    },
+    {
+      "id": "736:10",
+      "activation": 0.2083333283662796,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hebben jullie een API? Iedere dag handmatig checken is er wat over. \ud83e\udd23"
+    }
+  ],
+  "9015": [
+    {
+      "id": "2598:2",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Beginhalte van Merksem"
+    },
+    {
+      "id": "5286:0",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> zie bericht DM"
+    },
+    {
+      "id": "5372:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> fix mijn internet man"
+    },
+    {
+      "id": "1028:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> fix uw internet aub"
+    },
+    {
+      "id": "697:4",
+      "activation": 0.21052631735801697,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Download: 36.9 Upload: 14.4"
+    },
+    {
+      "id": "9340:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Storing van <at_user> in Antwerpen?"
+    },
+    {
+      "id": "1097:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Telenet fix uw wifi"
+    },
+    {
+      "id": "6552:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> online verkoop ligt plat?"
+    }
+  ],
+  "9242": [
+    {
+      "id": "1231:6",
+      "activation": 0.6153846383094788,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ok. Dankjewel voor de info."
+    },
+    {
+      "id": "3717:2",
+      "activation": 0.6153846383094788,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok, dankjewel voor de info!"
+    },
+    {
+      "id": "7818:4",
+      "activation": 0.6153846383094788,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, got it. Thanks."
+    },
+    {
+      "id": "4693:2",
+      "activation": 0.6111111044883728,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank voor de info. Ik hou het in de gaten."
+    },
+    {
+      "id": "4919:5",
+      "activation": 0.5833333134651184,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ok\u00e9 , bedankt voor de info"
+    },
+    {
+      "id": "6085:2",
+      "activation": 0.5833333134651184,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok, bedankt voor de feedback!"
+    },
+    {
+      "id": "3527:2",
+      "activation": 0.5833333134651184,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, dankjewel! \ud83d\ude04"
+    },
+    {
+      "id": "3293:4",
+      "activation": 0.5833333134651184,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9 bedankt voor de info!"
+    }
+  ],
+  "9514": [
+    {
+      "id": "5145:0",
+      "activation": 0.3404255211353302,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "Waauw. Elke keer weer verbaasd wat ze toch allemaal kunnen op vlak van technologie dezer dagen. Bedankt <at_user> voor deze info alweer #heeftdatooitalgewerkt? <http_url>"
+    },
+    {
+      "id": "5590:0",
+      "activation": 0.32499998807907104,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> wat een ongelooflijk geklungel is uw telefoon service. Afspraken die niet nagekomen worden, telefoon die gewoon verbroken word,... dit is echt ongezien"
+    },
+    {
+      "id": "4750:0",
+      "activation": 0.2571428716182709,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Wat een snelheden op het 4G mobiele netwerk van <at_user> / <at_user> ! \ud83d\ude33 #impressed <http_url>"
+    },
+    {
+      "id": "7960:0",
+      "activation": 0.25,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Echt? Opnieuw storing? 3 weken klant \ud83d\ude44"
+    },
+    {
+      "id": "4855:4",
+      "activation": 0.25,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> wow - how klantvriendelijk..."
+    },
+    {
+      "id": "6933:2",
+      "activation": 0.25,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Seriously!? Dat is net wat er niet werkt! <http_url>"
+    },
+    {
+      "id": "615:0",
+      "activation": 0.2432432472705841,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Zeg TUI, 7\u20ac per plaats HEEN?! Overdrijven jullie niet een beetje? Kan het ook gratis en wat zijn de opties?"
+    },
+    {
+      "id": "383:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wat een gare wifi heeft telenet toch ook"
+    }
+  ],
+  "9536": [
+    {
+      "id": "7087:0",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> storing op het netwerk?"
+    },
+    {
+      "id": "4552:6",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bedankt!"
+    },
+    {
+      "id": "3457:3",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bedankt!"
+    },
+    {
+      "id": "2334:4",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Done! \u263a\ufe0f"
+    },
+    {
+      "id": "5816:4",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bedankt!"
+    },
+    {
+      "id": "7346:6",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt!"
+    },
+    {
+      "id": "1510:4",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Tot wanneer zijn deze promos geldig?"
+    },
+    {
+      "id": "6631:0",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hey, hoezo het verschil tussen die bovenste en onderste data? <http_url>"
+    }
+  ],
+  "9599": [
+    {
+      "id": "10697:0",
+      "activation": 0.4444444477558136,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "neeeee ik word gekkkk kanker telenet"
+    },
+    {
+      "id": "3604:0",
+      "activation": 0.44117647409439087,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Telent gaje gidr me race uitrijden ip F1 mss!!! \ud83d\ude24 kverliezen ier kostbare punten telent!!!! <at_user>"
+    },
+    {
+      "id": "4307:0",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 3.0,
+      "text": "Zuig men kleine teen <at_user>"
+    },
+    {
+      "id": "10062:0",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "telenet hun dozen zijn highkey schattig"
+    },
+    {
+      "id": "469:0",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Komaan zeg al 2 dagen dak bijna heel de dag geen internet heb <at_user> doe der maar keer iets aan"
+    },
+    {
+      "id": "203:0",
+      "activation": 0.375,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Kzit dus gwn WEERAL OP 4G eh stomme telenet"
+    },
+    {
+      "id": "10118:4",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Antwrrpen centraal"
+    },
+    {
+      "id": "7549:0",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "wanneer gaat telenet zijn foking internet fixen"
+    }
+  ],
+  "9794": [
+    {
+      "id": "6619:0",
+      "activation": 0.5166666507720947,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> <at_user> hoe lang gaan jullie clown Alex nog aan het werk laten op jullie professionele TWITTER account? Is er dan echt geen enkele controle op wat er daar geschreven wordt ?? Dit zijn trouwens maar enkele voorbeelden van de laatste weken... <http_url>"
+    },
+    {
+      "id": "5552:2",
+      "activation": 0.5102040767669678,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Maar ... alleen wij Vlamingen moeten weer klacht indienen om dezelfde rechten te krijgen. Als men nu eens het Frans laat vallen en in de plaats Nederlands zet ? Ik vraag mij af wat dan plots zou gebeuren !"
+    },
+    {
+      "id": "9988:0",
+      "activation": 0.4264705777168274,
+      "labels": [
+        "Anger",
+        "Annoyance",
+        "Joy"
+      ],
+      "intensity": 5.0,
+      "text": "Blij om geen \u201cViking\u201d meer te zijn! Jullie zijn gaandeweg jullie waarden &amp; normen verloren en zijn dezelfde geldwolven geworden zoals bij de grote bedrijven... mijn respect zijn jullie verloren! Money trumps service telt nu ook bij jullie duidelijk... BAH! <at_user> \ud83d\udc4e\ud83c\udffb\ud83d\udc4e\ud83c\udffb\ud83d\udc4e\ud83c\udffb"
+    },
+    {
+      "id": "7356:6",
+      "activation": 0.3469387888908386,
+      "labels": [
+        "Anger",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Geen steen naar jou Phil, jij doet ook maar je job, maar volgens mij kan ik nog wel een bord lezen en mijn uurwerk. Nog maar eens bewijs van onkunde van de <at_user> ."
+    },
+    {
+      "id": "8015:2",
+      "activation": 0.3461538553237915,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Oh, dus dat doorgeven doen jullie zelf niet eens meer. Lekker lui leven bij jullie precies"
+    },
+    {
+      "id": "7902:0",
+      "activation": 0.3243243098258972,
+      "labels": [
+        "Desire",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> allemaal heel tof dat jullie klanten nu \"uitzonderlijk\" meer data geven. Maar hoe komt het dat in onze buurlanden, NL, UK, FR, DE er nooit een data limiet is? Misschien de perfecte gelegenheid om deze voorbeelden eindelijk te volgen! #samenErdoor #telenet #datalimit"
+    },
+    {
+      "id": "3025:2",
+      "activation": 0.3235294222831726,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Waarom kunnen jullie niet op mij reageren maar wel op mijn tweet , moet ik het fimpje op internet gooien can de vlucht ?"
+    },
+    {
+      "id": "7358:1",
+      "activation": 0.31168830394744873,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hoe komt het toch dat er iedere dag problemen zijn met jullie?is het niet met tv is het internet.veel beloven maar geen waar voor uw geld.zolang de c.e.o tjes maar hun zakken kunnen vullen he.in ieder geval volgende week komt telenet om hun boeltje te installeren.bye bye brol"
+    }
+  ],
+  "10249": [
+    {
+      "id": "1831:0",
+      "activation": 0.699999988079071,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Zo leuk dat <at_user> elke week wel eens stilvalt, zoals nu, top echt"
+    },
+    {
+      "id": "7571:2",
+      "activation": 0.6499999761581421,
+      "labels": [
+        "Gratitude",
+        "Joy",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Thanks voor het snelle antwoord en het goede nieuws! \ud83d\ude4c Fijne avond"
+    },
+    {
+      "id": "1266:6",
+      "activation": 0.6285714507102966,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Merci voor de opvolging Robbe. \ud83d\udc4d En bedankt aan de wanbetaler voor de vertraging en de gemiste aansluiting! \ud83d\udca9"
+    },
+    {
+      "id": "2845:2",
+      "activation": 0.5769230723381042,
+      "labels": [
+        "Gratitude",
+        "Joy",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Super! Dankjewel voor het snelle antwoord! \ud83d\ude0b Fijne avond gewenst! #topservice"
+    },
+    {
+      "id": "7179:2",
+      "activation": 0.5625,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt, ik kijk uit naar een snelle oplossing"
+    },
+    {
+      "id": "6930:8",
+      "activation": 0.5555555820465088,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Prima alvast dank voor hulp en een fijne dag gewenst"
+    },
+    {
+      "id": "4838:3",
+      "activation": 0.5333333611488342,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dankjewel Carlos respect voor jullie en de chauffeurs"
+    },
+    {
+      "id": "3141:4",
+      "activation": 0.5263158082962036,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Aha, dat verklaart! Succes met de lancering volgende week \ud83d\udc4d"
+    }
+  ],
+  "10283": [
+    {
+      "id": "9283:0",
+      "activation": 0.45945945382118225,
+      "labels": [
+        "Annoyance",
+        "Joy",
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "Ik kan Temptation niemeer aaaaaaaaan stomme Telenet Play met hun aflevering vooruit, ik wil spoilers droppen!!!!!!! Geef me geld en ik vertel wie cheat"
+    },
+    {
+      "id": "1693:0",
+      "activation": 0.4166666567325592,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet fix your shit ik wil gewoon rustig tv kijken"
+    },
+    {
+      "id": "10697:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "neeeee ik word gekkkk kanker telenet"
+    },
+    {
+      "id": "3339:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wtf telenet fix je wifi"
+    },
+    {
+      "id": "4276:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Fucking telenet waarom moet ik mijn 4g gebruiken thuis"
+    },
+    {
+      "id": "1907:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Nu kan ik mijn 3G int buitenland gebruiken en werkt het niet. Please #base wtf are u doing this to me?????"
+    },
+    {
+      "id": "4358:0",
+      "activation": 0.3214285671710968,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> are you serious?! Nu weer technische problemen met het vervangtoestel en w\u00e9\u00e9r vertraging?? #crazy"
+    },
+    {
+      "id": "3435:0",
+      "activation": 0.30434781312942505,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "pls telenet fix uw wifi, hoe tefok kan ik straks fatsoenlijk mondeling online doen?"
+    }
+  ],
+  "10469": [
+    {
+      "id": "9706:2",
+      "activation": 0.3076923191547394,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Alright, dankjewel voor de info \ud83d\ude0a"
+    },
+    {
+      "id": "1420:2",
+      "activation": 0.2666666805744171,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank zoals altijd Stefan \u2661 zonnige dag nog verder"
+    },
+    {
+      "id": "2817:6",
+      "activation": 0.23529411852359772,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Doe ik ! Dank u wel ! Fijne dag nog \ud83d\ude00"
+    },
+    {
+      "id": "1907:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Nu kan ik mijn 3G int buitenland gebruiken en werkt het niet. Please #base wtf are u doing this to me?????"
+    },
+    {
+      "id": "1577:2",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank je wel \ud83d\ude0a"
+    },
+    {
+      "id": "5620:2",
+      "activation": 0.2142857164144516,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hey Alex is goed. Groetjes Bart"
+    },
+    {
+      "id": "6801:0",
+      "activation": 0.2142857164144516,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Yes eindelijk terug digitale TV!!!! Dank u <at_user>"
+    },
+    {
+      "id": "72:2",
+      "activation": 0.2142857164144516,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Thanks Tony! \ud83e\udd17 Fijne dag nog!"
+    }
+  ],
+  "10795": [
+    {
+      "id": "4814:0",
+      "activation": 0.4399999976158142,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> voicemail uitschakelen. Is daar een shortcode voor of kunnen jullie dat regelen voor mij?"
+    },
+    {
+      "id": "5486:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Is er een manier om data eenmalig bij een abo bij te kopen?<at_user>"
+    },
+    {
+      "id": "6945:0",
+      "activation": 0.2571428716182709,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Bestaat bij <at_user> <at_user> of Base de mogelijkheid om zelf je gemakkelijk nummer te kiezen? #mobile #phone #nergensopwebsite"
+    },
+    {
+      "id": "6571:0",
+      "activation": 0.24242424964904785,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Voicemail checken in Japan kost 5eur/min? Is er een manier om dat via een app te doen zoals bij Base?"
+    },
+    {
+      "id": "6492:2",
+      "activation": 0.2380952388048172,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Is het mogelijk om het via twitter te bekijken want ik zit namelijk in Bangkok..."
+    },
+    {
+      "id": "7018:0",
+      "activation": 0.2380952388048172,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Is het mogelijk om de voicemail van mijn gsm volledig uit te schakelen aub?"
+    },
+    {
+      "id": "4273:0",
+      "activation": 0.2222222238779068,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> hoe kan ik de tarieven berekenen voor buiten Europa?"
+    },
+    {
+      "id": "3552:0",
+      "activation": 0.21311475336551666,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> mails laten forwarden naar een ander adres lukt maar tijdelijk. Na een tijdje worden mails niet meer doorgestuurd en staat de optie ook weer af in myscarlet instellingen. Hoe kan ik mails permanent laten forwarden naar een ander adres? Bedankt"
+    }
+  ],
+  "10823": [
+    {
+      "id": "7563:0",
+      "activation": 0.6724137663841248,
+      "labels": [
+        "Annoyance",
+        "Nervousness"
+      ],
+      "intensity": 5.0,
+      "text": "\u2066<at_user>\u2069 op dit moment in station #Aalter machinist rijdt station voorbij en reizigers moeten uitstappen langs spoor! Zeer gevaarlijk en ongehoord! Benieuwd of machinist een blaam krijgt... #nmbs <http_url>"
+    },
+    {
+      "id": "3431:0",
+      "activation": 0.6399999856948853,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Again, \u2066<at_user>\u2069. Wat is de betekenis van dit bordje? <http_url>"
+    },
+    {
+      "id": "2842:0",
+      "activation": 0.6140350699424744,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 2.0,
+      "text": "Raar dat deze morgen de #S2_3657 trein van 8u17 in #Ruisbroek maar half zo lang is als normaal. #Covid_19 #SocialDistancing <at_user> wat was/is de reden hiervoor?"
+    },
+    {
+      "id": "3345:0",
+      "activation": 0.6136363744735718,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "\u2066<at_user>\u2069 : verjaren jullie weerom ? Weeral #spam zeker ? Popup bij het opstarten van <at_user> pagina in #safari op iPad <http_url>"
+    },
+    {
+      "id": "7363:0",
+      "activation": 0.6129032373428345,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Heb ik eigenlijk al #dankjewel gezegd <at_user>? \ud83e\udd14 #thinkpossible #CoronaCrisis #Proximus \ud83d\udc4c\ud83c\udffb <http_url>"
+    },
+    {
+      "id": "3719:0",
+      "activation": 0.6111111044883728,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "\u2066<at_user>\u2069 Gruwelijk vervelend! <http_url>"
+    },
+    {
+      "id": "7641:0",
+      "activation": 0.6111111044883728,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "\u2066<at_user>\u2069 Euh ... En nu? <http_url>"
+    },
+    {
+      "id": "2985:0",
+      "activation": 0.6000000238418579,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "\u2066\u2066<at_user>\u2069 aankondigingsbord op de Bist in Wilrijk (aan Europapark). Nog steeds defect (zie melding vorige week)? Of opnieuw defect? #operationalexcellence <http_url>"
+    }
+  ],
+  "11021": [
+    {
+      "id": "2935:2",
+      "activation": 0.3529411852359772,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Raar dat het verder helpen maar lukt nadien....."
+    },
+    {
+      "id": "7514:0",
+      "activation": 0.3076923191547394,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> rijden jullie tramen vndg in Gent of hebben jullie besloten om verlengd weekend te nemen?"
+    },
+    {
+      "id": "5944:0",
+      "activation": 0.3076923191547394,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Vandaag multi swap card gekocht. Activatie via base.be lukt niet want heb gsmnr. nodig van SIM (wat niet op de kaart staat). Help!?"
+    },
+    {
+      "id": "9869:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> is er een netwerkprobleem? ik kan blikbaar wel berichten ontvangen van mijn dochter, maar het lijkt of ze mijn berichten niet ontvangt."
+    },
+    {
+      "id": "5422:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> waar is bus 2 halte is Pareipoelstraat richting sint maarten? Volgens de app is hij gepasseerd maar ik zie hem niet"
+    },
+    {
+      "id": "5201:0",
+      "activation": 0.2857142984867096,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Wanneer ik zoek naar mijn boeking komt dit op mijn scherm, maar aangezien ik mails en mijn ticketten heb ontvangen snap ik niet hoe het kan dat mijn boeking niet vindbaar is? <http_url>"
+    },
+    {
+      "id": "10610:0",
+      "activation": 0.2800000011920929,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> VPN gebruik met Vikings? Mijn laptop heeft geen sim-kaart, iPad evenmin? Dongle??"
+    },
+    {
+      "id": "4878:0",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo, waarom werkt de betaling met bank app niet als je online wil herladen ?"
+    }
+  ],
+  "11262": [
+    {
+      "id": "10681:2",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> wat willen jullie exact doen?"
+    },
+    {
+      "id": "8020:2",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> En ik bedoelde inderdaad Orange Factuur \ud83d\ude09\ud83d\ude48"
+    },
+    {
+      "id": "5871:0",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hoi Tui\ud83d\ude0a Zouden jullie naar mijn DM willen kijken?"
+    },
+    {
+      "id": "2751:0",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Goeiemorgen <at_user> wanneer gaan jullie VoLTE ondersteunen?"
+    },
+    {
+      "id": "4332:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> ja, wel al minder denk ik"
+    },
+    {
+      "id": "3501:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Ik wil beginnen aan mijn opdracht als telenet wilt meewerken"
+    },
+    {
+      "id": "3682:6",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Wanneer mag ik dat verwachten?"
+    },
+    {
+      "id": "3887:0",
+      "activation": 0.1599999964237213,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hoe willen jullie dat ik les ga volgen als de wifi om de 5 seconden uitvalt?"
+    }
+  ],
+  "11388": [
+    {
+      "id": "2611:0",
+      "activation": 0.65625,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Compleet nieuwe tv ervaring ... vijf seconden bewegend beeld en geluid daarna niets meer ... pakt gelukkig op elke zender \ud83e\udd2a <at_user>"
+    },
+    {
+      "id": "3667:2",
+      "activation": 0.6363636255264282,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Het gaat niet om de afstandsbedieningen, zowel met de tv-afstandsbediening als die van de bbox, is de tv aanzetten voldoende om de bbox automatisch te doen opstarten. Hij lijkt dit zelf te doen als hij op het HDMI kanaal komt waar hij in steekt."
+    },
+    {
+      "id": "1097:0",
+      "activation": 0.6000000238418579,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Telenet fix uw wifi"
+    },
+    {
+      "id": "1857:2",
+      "activation": 0.59375,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Alle zenders, maar het is niet de digicorder. Zo blijkt. Het is de 4k matrix van de Home cinema versterker die stuk is. Rechtstreeks van de digicorder naar de TV werkt alles prima. Dus... digicorder zijde is alles ok."
+    },
+    {
+      "id": "4648:0",
+      "activation": 0.5773195624351501,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Beste, onze digicorder stuurt het beeld met veel storende blokken naar de TV. TV kijken is hierdoor behoorlijk storend. Kan deze omgewisseld worden ? Ben zeker dat het aan de digicorder ligt aangezien mijn AndroidTV wel normaal beeld geeft. (ook HDMI kabel al vervangen) Dit als voorbeeld, op alle posten, ook de opgenomen programma's op de digicorder . <http_url>"
+    },
+    {
+      "id": "9939:0",
+      "activation": 0.5531914830207825,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> als ik programma opstart met tv replay of opneem op de hd zender krijg ik sd kwaliteit. Live is wel nog in hd. Hoe komt dit? Graag opgenomen en op tv replay ook in hd"
+    },
+    {
+      "id": "2065:0",
+      "activation": 0.5405405163764954,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> mijn #TVbox was top tot enkele weken geleden. Nu moet ik alles hier regelmatig rebooten om beeld en/of geluid te krijgen. Firmware #issues ?"
+    },
+    {
+      "id": "6243:12",
+      "activation": 0.5396825671195984,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> De modem staat in een hoek, daarnaast steekt een PLC in de stekker. Aan de tv steekt er ook een PLC in een stekker en die is verbonden met een draad naar de digicorder. Het enige wat in een tv kast zit is de digicorder"
+    }
+  ],
+  "11451": [
+    {
+      "id": "1530:0",
+      "activation": 0.6756756901741028,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> wat een slecht service. Ik kies te bellen maar ik MOET emailen? tsss. Gelukkig moet u mij geld, anders was ik weg..."
+    },
+    {
+      "id": "7202:0",
+      "activation": 0.625,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Vandaag een afspraak normaal, niemand komen opdagen. Is niet eerste keer! Na een jaar proberen nog steeds geen klant. Het is altijd iets...! Omdat jullie de goedkoopste zijn kan ik niet anders dan blijven wachten. GANGSTERS!"
+    },
+    {
+      "id": "2630:0",
+      "activation": 0.5348837375640869,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Ik heb echt nog nooit zo een slechte WiFi verbinding gehad over heel mijn huis als bij jullie !!!! Doet er iets aan en snel want door jullie kan ik niet netflixe \ud83d\ude21\ud83e\udd2c <at_user>"
+    },
+    {
+      "id": "3912:0",
+      "activation": 0.5277777910232544,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "net geland,wat een arrogante hostesse ?! + dreigement: we zouden haar nog niet kwaad gezien hebben?!! <at_user> #1rotteappel"
+    },
+    {
+      "id": "7829:2",
+      "activation": 0.517241358757019,
+      "labels": [
+        "Disappointment",
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> dank voor uiteindelijk de juiste service te bieden, wel jammer dat het zo complex moest verlopen! See ya next time \ud83d\udc4c"
+    },
+    {
+      "id": "4000:0",
+      "activation": 0.5147058963775635,
+      "labels": [
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> 2keer in minder dan een week. Zeg mij eens, waarvoor betaal ik jullie eigenlijk? In het begin waren jullie echt TOP. Waar is het fout gegaan? Jullie klantenservice trekt op niets. We worden zelfs niet beloond voor ons geduld en loyauteit. Echt jammer."
+    },
+    {
+      "id": "2032:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Netwerk al lang weg.... Serieus??? Weeral ik wil bij jullie blijven maar nu is het wel een beetje te veel hoe komt dit?? <at_user>"
+    },
+    {
+      "id": "9712:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> ik heb geen eerste voucher gekregen. Jarenlange klant en klantenservice niet bereikbaar. Minder aanbod en slechte dienstverlening is genoeg reden om alles op te zeggen."
+    }
+  ],
+  "11551": [
+    {
+      "id": "5935:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Telenet is mijn geduld zwaar aan het testen"
+    },
+    {
+      "id": "1403:0",
+      "activation": 0.4333333373069763,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Wanneer gaat telenet iets aan de fucking snelheid van hun internet doen? Om gek van te worden, constant 4G gebruiken omdat niks laadt"
+    },
+    {
+      "id": "6112:0",
+      "activation": 0.40425533056259155,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Kom op seg, weer geen netwerk ! Dit kan toch niet meer. Hoe vaak is dit de laatste tijd. Moeten we dan ook maar een half maand betalen Ipv een hele? #FRUSTRATION"
+    },
+    {
+      "id": "4547:0",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Annoyance",
+        "Nervousness"
+      ],
+      "intensity": 4.0,
+      "text": "Ik krijg zo een stress van telenet laatste tijd"
+    },
+    {
+      "id": "10007:0",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Lieve Telenet, fix jullie WiFi!! \ud83d\ude2d(ik wil ook rustig kunnen bellen hoor)"
+    },
+    {
+      "id": "2032:0",
+      "activation": 0.3529411852359772,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Netwerk al lang weg.... Serieus??? Weeral ik wil bij jullie blijven maar nu is het wel een beetje te veel hoe komt dit?? <at_user>"
+    },
+    {
+      "id": "2279:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Ik ga echt overstappen man jullie <at_user> sucken echt"
+    },
+    {
+      "id": "3703:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Hi <at_user>, Wanneer komt er een oplossing voor de problemen op het netwerk? We weten dat jullie ''er aan werken'', maar om de paar dagen doet er zich weer iets voor.. Het is even frustrerend voor jullie als voor ons, dat weet ik. Maar het moet toch ooit stoppen?"
+    }
+  ],
+  "11605": [
+    {
+      "id": "6472:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "7596:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "5720:2",
+      "activation": 0.1875,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ah! Dan komt alles goed uit. Dankjewel!"
+    },
+    {
+      "id": "4491:4",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Top! Hartelijk bedankt! Veilig thuis Phil!"
+    },
+    {
+      "id": "5800:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Heel mooie APP <at_user> ! Ook met de partners erbij + doorklikmogelijkheid. Super."
+    },
+    {
+      "id": "3352:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Super! Dank voor uw reactie."
+    },
+    {
+      "id": "2543:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Dank u Telenet..."
+    },
+    {
+      "id": "3686:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Top! Alvast bedankt Phil!"
+    }
+  ],
+  "12155": [
+    {
+      "id": "8008:4",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Fijne feestdagen voor jullie allemaal!!!"
+    },
+    {
+      "id": "5433:12",
+      "activation": 0.3125,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt. Voor u ook nog een fijne avond."
+    },
+    {
+      "id": "519:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank u voor jouw tweet Jordi! Ik wens je een fijne dag toe."
+    },
+    {
+      "id": "3919:0",
+      "activation": 0.29629629850387573,
+      "labels": [
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "Sorry <at_user> ! Prettige feesten en smakelijk eten! \ud83d\udc68\ud83c\udffc\u200d\ud83c\udf73 <http_url>"
+    },
+    {
+      "id": "3141:4",
+      "activation": 0.2631579041481018,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Aha, dat verklaart! Succes met de lancering volgende week \ud83d\udc4d"
+    },
+    {
+      "id": "2314:2",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt, fijne feestdagen!"
+    },
+    {
+      "id": "9127:6",
+      "activation": 0.23529411852359772,
+      "labels": [
+        "Gratitude",
+        "Joy",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Haha! Dank jullie wel Allisson, Bjarne en Filip. Geniet van jullie weekend! <at_user> En Jolien*"
+    },
+    {
+      "id": "4550:2",
+      "activation": 0.22727273404598236,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Thx, afwachten dus, en hopen dat iPads wel meemogen :-)"
+    }
+  ],
+  "12306": [
+    {
+      "id": "9204:2",
+      "activation": 0.5454545617103577,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank je wel, Tony!"
+    },
+    {
+      "id": "2543:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Dank u Telenet..."
+    },
+    {
+      "id": "6474:4",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank u wel Tony!"
+    },
+    {
+      "id": "1577:2",
+      "activation": 0.4444444477558136,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank je wel \ud83d\ude0a"
+    },
+    {
+      "id": "5641:5",
+      "activation": 0.4444444477558136,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9 bedankt!"
+    },
+    {
+      "id": "3293:4",
+      "activation": 0.4166666567325592,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9 bedankt voor de info!"
+    },
+    {
+      "id": "4919:5",
+      "activation": 0.4166666567325592,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ok\u00e9 , bedankt voor de info"
+    },
+    {
+      "id": "3527:2",
+      "activation": 0.4166666567325592,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, dankjewel! \ud83d\ude04"
+    }
+  ],
+  "12423": [
+    {
+      "id": "2543:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Dank u Telenet..."
+    },
+    {
+      "id": "1577:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank je wel \ud83d\ude0a"
+    },
+    {
+      "id": "5754:0",
+      "activation": 0.3076923191547394,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> dank je wel voor de service \ud83d\udc4d\ud83d\udc4d"
+    },
+    {
+      "id": "3:4",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "1563:4",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "10135:2",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank u! \ud83d\ude4f\ud83c\udffc"
+    },
+    {
+      "id": "2508:2",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> dank u voor de info"
+    },
+    {
+      "id": "6474:4",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank u wel Tony!"
+    }
+  ],
+  "12470": [
+    {
+      "id": "4276:0",
+      "activation": 0.75,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Fucking telenet waarom moet ik mijn 4g gebruiken thuis"
+    },
+    {
+      "id": "3449:0",
+      "activation": 0.7446808218955994,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Vlucht geannuleerd op Heraklion. Al vast op luchthaven van 20u15. Slecht geinformeerd van <at_user>. Het is intussen 3u30 lokale tijd."
+    },
+    {
+      "id": "4316:0",
+      "activation": 0.7419354915618896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Waardeloze service en beloftes <at_user>! Betaald en bevestigd, maar zonder overleg een down-grade. #fail"
+    },
+    {
+      "id": "7741:0",
+      "activation": 0.7419354915618896,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Meer dan 1u vertraging, meer dan 1u op uw bagage moeten wachten en dan mama dat nog eens 46euro parking moet betalen omdat ze net iets langer dan 25 min op de drop off stond en dit door omstandigheden, schandalig gewoon <at_user>"
+    },
+    {
+      "id": "7978:0",
+      "activation": 0.7346938848495483,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Slechtste ervaring ooit bij helpdesk van <at_user>. Na x aantal telefoontjes is er na ruim 10 dagen niemand die mij ook maar bij benadering kan zeggen waarom mijn emails niet toekomen. #waardeloos"
+    },
+    {
+      "id": "2714:0",
+      "activation": 0.7289719581604004,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> klantenservice\ud83e\udd2c. 10feb wordt er een sim opgestuurd. 24feb nog niets. 10feb wordt er een Google Hub &amp; Google Mini toegezegd, niets gehoord. Nu hang ik alweer 40min aan te telefoon om tot de slotsom te komen dat ze niets kunnen doen met mijn ID en ik naar een Shop moet <http_url> <at_user> Make that 51 minuten waarop ze hebben ingehaakt."
+    },
+    {
+      "id": "7485:0",
+      "activation": 0.7236841917037964,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Wat een rampzalig traject <at_user>. Eerste afspraak installatie begin januari, werd last-minute geannuleerd. Herpland voor 2 weken later. Weer last-minute geannuleerd (2x verlof weg). Nu al een dikke maand zonder internet en worden steeds van het kaske naar de muur gestuurd.\ud83d\udc4b"
+    },
+    {
+      "id": "7198:0",
+      "activation": 0.7236841917037964,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Wat een rampzalig traject <at_user>. Eerste afspraak installatie begin januari, werd last-minute geannuleerd. Herpland voor 2 weken later. Weer last-minute geannuleerd (2x verlof weg). Nu al een dikke maand zonder internet en worden steeds van het kaske naar de muur gestuurd.\ud83d\udc4b"
+    }
+  ],
+  "12507": [
+    {
+      "id": "1841:0",
+      "activation": 0.550000011920929,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> sinds vrijdagavond valt ons internet constant uit. helpdesk 3x gebeld maar nemen niet op na 15 min aan de lijn?! Dit kan toch niet!"
+    },
+    {
+      "id": "3954:0",
+      "activation": 0.4727272689342499,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> dagelijks moeten we de modem resetten omdat internet nog amper werkt op WiFi en kabel. Problemen: Wegvallen in video calls, zoon die uit zijn ps games vliegt. Dochter die video leerkracht niet kan laden ... Nochtans business abonnement."
+    },
+    {
+      "id": "229:0",
+      "activation": 0.4716981053352356,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 3.0,
+      "text": "WFH gaat lastig worden morgen. Telenet modem heeft het wat moeilijk, vermoedelijk door een probleem in de straat. En nog erger... geen Internet voor onze tiener!!! Aaaarghhhh... \ud83d\ude1e\ud83e\udd23\ud83e\udd23 <http_url>"
+    },
+    {
+      "id": "2497:0",
+      "activation": 0.44999998807907104,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Elke dag word ik gebeld door verschillende nummers uit het Brusselse. Nooit dezelfde nummer. Ze laten ook niets achter op voicemail en als ik opneem wordt ik precies doorgeschakeld en hoor ik niets. Wat kan ik het beste doen? <at_user> #dtv"
+    },
+    {
+      "id": "550:0",
+      "activation": 0.43396225571632385,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wauw, dus <at_user> botst tegen mijn moeder haar auto, haar spiegel is er af, die spiegel knalt kei hard tegen haar raam, en vervolgens tegen haar deur en die bus rijdt gewoon rustig verder? nou wat leuk"
+    },
+    {
+      "id": "7884:2",
+      "activation": 0.4285714328289032,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> nog niet. Zal dat morgen proberen, intussen vertrokken op mijn werk"
+    },
+    {
+      "id": "5568:0",
+      "activation": 0.42592594027519226,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "H\u00e9 <at_user>, al sinds 11u problemen met bellen: slechte lijn, moeilijk om verbinding te krijgen. Ervoor echter geen problemen gehad. Is het netwerk mss overbelast? Best vervelend in tijden van corona en thuiswerk..."
+    },
+    {
+      "id": "5816:0",
+      "activation": 0.42424243688583374,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Als ondernemer wil je goed bereikbaar zijn voor je klanten. Dus bel ik ff Proximus 20 minuten geleden. Ik word na 8 min doorverwezen. Nog 10 min erbij gewacht. Doorschakeling niet gelukt en verbinding verbroken. Haha goed bezig Proximus.\ud83d\ude21"
+    }
+  ],
+  "12602": [
+    {
+      "id": "5636:6",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Gegevens zijn verstuurd. Dirk. Oostende."
+    },
+    {
+      "id": "3691:1",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ga ik doen. Bedankt."
+    },
+    {
+      "id": "762:4",
+      "activation": 0.16129031777381897,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ja hoor. Zelfs ander gsm. Is al beter geweest. Nu weer erg. Is wel goed met gsm van mijn werk."
+    },
+    {
+      "id": "5636:4",
+      "activation": 0.15789473056793213,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Welke gegevens heeft u nodig van mij. Dirk. Oostende."
+    },
+    {
+      "id": "4490:2",
+      "activation": 0.15789473056793213,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hallo. \u0130k heb dit gedaan. Maar ik krijg geen antwoord."
+    },
+    {
+      "id": "6462:4",
+      "activation": 0.15789473056793213,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Richting Brussel. Wakker worden. Ik sta in Lede."
+    },
+    {
+      "id": "7818:4",
+      "activation": 0.1538461595773697,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, got it. Thanks."
+    },
+    {
+      "id": "10799:2",
+      "activation": 0.1538461595773697,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ja hoor. Alles werkt terug. \ud83d\udc4d"
+    }
+  ],
+  "12935": [
+    {
+      "id": "4061:4",
+      "activation": 0.27272728085517883,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Oke bedankt voor de info!"
+    },
+    {
+      "id": "7662:2",
+      "activation": 0.2666666805744171,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Opgelost, bedankt voor de ondersteuning"
+    },
+    {
+      "id": "3293:4",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9 bedankt voor de info!"
+    },
+    {
+      "id": "4919:5",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ok\u00e9 , bedankt voor de info"
+    },
+    {
+      "id": "7179:2",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt, ik kijk uit naar een snelle oplossing"
+    },
+    {
+      "id": "3527:2",
+      "activation": 0.25,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, dankjewel! \ud83d\ude04"
+    },
+    {
+      "id": "7818:4",
+      "activation": 0.23076923191547394,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9, got it. Thanks."
+    },
+    {
+      "id": "4937:2",
+      "activation": 0.23076923191547394,
+      "labels": [
+        "Desire",
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Bedankt voor de snelle reply - ik kijk er naar uit :) (naar de terugbetaling :))"
+    }
+  ],
+  "13019": [
+    {
+      "id": "5322:2",
+      "activation": 0.375,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Thx ;^)"
+    },
+    {
+      "id": "2269:2",
+      "activation": 0.3529411852359772,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Oh WoW ... zo simpel \ud83e\udd26\u200d\u2640\ufe0f \ud83d\ude02\ud83d\ude02 #muchasgracias \ud83d\udc4c"
+    },
+    {
+      "id": "7813:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> OK thx ;^)"
+    },
+    {
+      "id": "9547:0",
+      "activation": 0.3125,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Brussels Airlines \ud83d\ude17 heeft mijn \ud83d\udc4c\ud83c\udffc vlucht \ud83d\ude18 geannuleerd \ud83e\udd70"
+    },
+    {
+      "id": "9016:0",
+      "activation": 0.30434781312942505,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Klant zijn bij <at_user> be like ... \ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f <http_url>"
+    },
+    {
+      "id": "9232:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Ik heb niks \ud83d\ude12 <http_url>"
+    },
+    {
+      "id": "3:4",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "6472:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    }
+  ],
+  "13177": [
+    {
+      "id": "6930:8",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Prima alvast dank voor hulp en een fijne dag gewenst"
+    },
+    {
+      "id": "2029:0",
+      "activation": 0.4375,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ik heb een vraagje voor jullie via DM verstuurd. Zouden jullie dat eens kunnen bekijken als jullie tijd hebben? Bedankt"
+    },
+    {
+      "id": "2305:2",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ok bedankt voor het antwoord."
+    },
+    {
+      "id": "94:2",
+      "activation": 0.3529411852359772,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Perfect. Alvast veel dank voor het snelle antwoord."
+    },
+    {
+      "id": "5415:2",
+      "activation": 0.3499999940395355,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank voor het snelle antwoord. Nog een fijne dag gewenst."
+    },
+    {
+      "id": "2360:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ok\u00e9, bedankt voor de snelle respons!"
+    },
+    {
+      "id": "7330:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> <at_user> Dankjewel voor de snelle reply. Hartelijke groeten, Ann"
+    },
+    {
+      "id": "3293:4",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok\u00e9 bedankt voor de info!"
+    }
+  ],
+  "13286": [
+    {
+      "id": "3336:0",
+      "activation": 0.699999988079071,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Pfffff Telenet echt rotte WiFi"
+    },
+    {
+      "id": "3339:0",
+      "activation": 0.6666666865348816,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wtf telenet fix je wifi"
+    },
+    {
+      "id": "351:0",
+      "activation": 0.6034482717514038,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> get your shit together fucking heel quaranaine moet ik 4g gebruiken omdat jullie wifi helft van de tijd niet eens werkt?? Besteed jullie tijd liever daar aan in plaats van onze hersene te roosteren met jullie 5g masten van mijn kloten"
+    },
+    {
+      "id": "4276:0",
+      "activation": 0.5833333134651184,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Fucking telenet waarom moet ik mijn 4g gebruiken thuis"
+    },
+    {
+      "id": "7861:0",
+      "activation": 0.47826087474823,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Rookkamer <at_user> weer gesloten. Rokers zijn geen blijkbaar geen klanten. Smerige vuile debiele rotzakken. Marginale klootzakken op de luchthaven van Zaventem. In stakingen en technische storingen zijn ze wereldkampioen. Reizigers worden beschouwd als stront."
+    },
+    {
+      "id": "6812:0",
+      "activation": 0.47058823704719543,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> fix jullie kut internet makker das elke dag het zelfde"
+    },
+    {
+      "id": "6158:0",
+      "activation": 0.4615384638309479,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> fix your shit ow elke dag hetzelfde probleem"
+    },
+    {
+      "id": "1365:0",
+      "activation": 0.4545454680919647,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 4.0,
+      "text": "Ge kunt geen klote aanvangen me de service van <at_user> en da zijn dikke facts"
+    }
+  ],
+  "13825": [
+    {
+      "id": "7751:0",
+      "activation": 1.0,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Rijdt bus 21 vandaag? Volgens de app zijn er enkele geschrapt, en de overige komen niet opdagen. Ik sta hier al een half uur aan het station Antwerpen Berchem. #delijn"
+    },
+    {
+      "id": "2735:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 3.0,
+      "text": "Dankuwel chauffeur van de lijn. Die drie minuten te vroeg vertrok en weigerde z'n deur te openen... #delijn"
+    },
+    {
+      "id": "5505:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Na 3 dagen zegt helpdesk <at_user> \"binnen 2 uur bent u terug bereikbaar\". 2 uur later, 3 maal raden ... NIET DUS!"
+    },
+    {
+      "id": "10527:0",
+      "activation": 1.0,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Dus telenet en internet gaat da samen of hemmekik ier iets gemist"
+    },
+    {
+      "id": "3395:0",
+      "activation": 1.0,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Elke nacht rond 3 u moet Telenet wifi moeilijk doen?????"
+    },
+    {
+      "id": "2208:0",
+      "activation": 1.0,
+      "labels": [
+        "Nervousness"
+      ],
+      "intensity": 3.0,
+      "text": "ik was de hele tijd rustig met mijn 4g aant netflixen alsof base van mijn vader is en ik heb dat nu pas door \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d Pray voor mijn rekening"
+    },
+    {
+      "id": "6167:0",
+      "activation": 1.0,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Waarom valt Telenet internet continue weg ? Heel de dag door, al weken lang"
+    },
+    {
+      "id": "3501:0",
+      "activation": 1.0,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Ik wil beginnen aan mijn opdracht als telenet wilt meewerken"
+    }
+  ],
+  "13848": [
+    {
+      "id": "448:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Telenet is mij aan het testen <http_url>"
+    },
+    {
+      "id": "8020:2",
+      "activation": 0.13333334028720856,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> En ik bedoelde inderdaad Orange Factuur \ud83d\ude09\ud83d\ude48"
+    },
+    {
+      "id": "4715:0",
+      "activation": 0.1304347813129425,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "In Antwerpen zijn alle nieuwe ticketautomaten al buiten werking. Wat gebeurt er, <at_user>?"
+    },
+    {
+      "id": "3426:0",
+      "activation": 0.125,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 2.0,
+      "text": "Richting kust alvast ook serieuze vertragingen... <http_url>"
+    },
+    {
+      "id": "3205:0",
+      "activation": 0.125,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Waarom zijn er zondag weinig bussen naar Merchtem? <at_user>"
+    },
+    {
+      "id": "1722:0",
+      "activation": 0.125,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Thanks <at_user> ... extra beenruimte \ud83d\ude00 <http_url>"
+    },
+    {
+      "id": "1883:0",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "veel duurder geworden <http_url>"
+    },
+    {
+      "id": "24:0",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Kan u mij helpen <at_user> ? &gt; <http_url>"
+    }
+  ],
+  "14000": [
+    {
+      "id": "6472:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "7596:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "1275:2",
+      "activation": 0.1818181872367859,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Maand? Twee maand?"
+    },
+    {
+      "id": "2529:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "moetik telenet bellen ofzo ? ik ? bellen ? khaat het hier"
+    },
+    {
+      "id": "4892:6",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Top! Van callsign veranderd? Of ineens twee?"
+    },
+    {
+      "id": "9716:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hoe dan? Is dit prive?"
+    },
+    {
+      "id": "2873:0",
+      "activation": 0.1538461595773697,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> internet weg??? Panne bij jullie?"
+    },
+    {
+      "id": "1877:2",
+      "activation": 0.1428571492433548,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> adres? van waar ik nu ben of..?"
+    }
+  ],
+  "14111": [
+    {
+      "id": "9203:2",
+      "activation": 0.25,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> DM! :)"
+    },
+    {
+      "id": "6472:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "7596:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "8067:0",
+      "activation": 0.1875,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Shout out naar Orange!! Echte echte gunners! <http_url>"
+    },
+    {
+      "id": "4491:4",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Top! Hartelijk bedankt! Veilig thuis Phil!"
+    },
+    {
+      "id": "5052:0",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Yugo voor iPad update, klasse! \ud83d\udcaa\ud83c\udffb\ud83d\udc4c\ud83c\udffb"
+    },
+    {
+      "id": "6288:0",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Goedemorgen! Checken jullie DM nog eens? :)"
+    },
+    {
+      "id": "3686:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Top! Alvast bedankt Phil!"
+    }
+  ],
+  "14171": [
+    {
+      "id": "6167:0",
+      "activation": 0.4117647111415863,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Waarom valt Telenet internet continue weg ? Heel de dag door, al weken lang"
+    },
+    {
+      "id": "6473:0",
+      "activation": 0.375,
+      "labels": [
+        "Annoyance",
+        "Disappointment"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hier ook weer problemen.... Wel echt vaak laatste tijd \ud83e\udd14"
+    },
+    {
+      "id": "1008:2",
+      "activation": 0.34375,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> voorlopig ga ik dat nog niet nemen. Misschien binnen enkele maanden en dan activeer ik het wel. Alvast bedankt."
+    },
+    {
+      "id": "1110:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Liefst ergens einde februari of begin maart."
+    },
+    {
+      "id": "10070:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "3 dagen verder, nog altijd internetproblemen &amp; niemand die het kan oplossen \ud83d\ude43 <at_user>"
+    },
+    {
+      "id": "2162:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Nu opnieuw normaal, blijkbaar telkens \u2019s morgens heel traag..."
+    },
+    {
+      "id": "4562:6",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ja anders wel ja"
+    },
+    {
+      "id": "2448:2",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Inderdaad over de bundel op zich, duidelijk duurder per mb"
+    }
+  ],
+  "14179": [
+    {
+      "id": "3580:0",
+      "activation": 0.2753623127937317,
+      "labels": [
+        "Desire",
+        "Joy"
+      ],
+      "intensity": 3.0,
+      "text": "Een goed idee, <at_user> jullie hebben denk ik dit idee ook ? De 1 euro waterflesjes zijn al een heel goed initiatief, het zal natuurlijk ook heel fijn zijn dat je eigen drinkbussen makkelijk kunt vullen. Het is belangrijk om genoeg water te drinken tijdens je vluchten. <http_url>"
+    },
+    {
+      "id": "7539:2",
+      "activation": 0.2631579041481018,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Super! Het is alleszins een heel aangename rit geworden! \ud83d\ude0d"
+    },
+    {
+      "id": "6440:0",
+      "activation": 0.21212121844291687,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Gratis Woestijnvis programma\u2019s te zien op Telenet is een zeldzaam pluspuntje van deze Coronatijden! <http_url>"
+    },
+    {
+      "id": "5800:0",
+      "activation": 0.2083333283662796,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Heel mooie APP <at_user> ! Ook met de partners erbij + doorklikmogelijkheid. Super."
+    },
+    {
+      "id": "7907:0",
+      "activation": 0.20454545319080353,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Proficiat <at_user> wat de staat niet kan/wil/durft doe je beter zelf. Chapeau voor deze extra service!! Poor <at_user> #fedreg <http_url>"
+    },
+    {
+      "id": "10784:4",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Goed bezig, echt. <http_url>"
+    },
+    {
+      "id": "1831:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Zo leuk dat <at_user> elke week wel eens stilvalt, zoals nu, top echt"
+    },
+    {
+      "id": "2133:0",
+      "activation": 0.19230769574642181,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Thumbs up! Voor klantendienst <at_user> . Snel en effici\u00ebnte dienstverlening! \ud83d\udc4d\ud83c\udffc"
+    }
+  ],
+  "14856": [
+    {
+      "id": "6349:0",
+      "activation": 1.0,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Waarschijnlijk is het nog steeds Nina maar thanks for the effort \ud83e\udd23 <http_url>"
+    },
+    {
+      "id": "7842:0",
+      "activation": 1.0,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Zijn er problemen met het netwerk? SMSen kan ik ontvangen, maar versturen lukt niet. <at_user>"
+    },
+    {
+      "id": "909:0",
+      "activation": 1.0,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Op de app kan je Valencia niet kiezen. <http_url>"
+    },
+    {
+      "id": "9151:0",
+      "activation": 1.0,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Ik ben telenet echt beu, ik kan niet eens vijf minuten mijn live les volgen zonder haperingen"
+    },
+    {
+      "id": "6440:0",
+      "activation": 1.0,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Gratis Woestijnvis programma\u2019s te zien op Telenet is een zeldzaam pluspuntje van deze Coronatijden! <http_url>"
+    },
+    {
+      "id": "1097:0",
+      "activation": 1.0,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Telenet fix uw wifi"
+    },
+    {
+      "id": "199:0",
+      "activation": 1.0,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Hey <at_user> zijn er werken aan de gang aan het vaste internet/wifi in de buurt van de lange Koepoortstraat in Antwerpen?"
+    },
+    {
+      "id": "9340:0",
+      "activation": 1.0,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Storing van <at_user> in Antwerpen?"
+    }
+  ],
+  "15107": [
+    {
+      "id": "308:2",
+      "activation": 0.2777777910232544,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> nee, en dit sinds enkele weken zo...\ud83d\ude36\ud83d\ude36\ud83d\ude36\ud83d\ude36"
+    },
+    {
+      "id": "9016:0",
+      "activation": 0.21739129722118378,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Klant zijn bij <at_user> be like ... \ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd26\u200d\u2642\ufe0f <http_url>"
+    },
+    {
+      "id": "4898:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> stuurt een nieuwe modem op, maar vergeet hem te activeren \ud83d\ude48. Zou maandag in orde gemaakt worden, maar tot nu toe nog steeds niet \ud83d\ude27\ud83d\ude22\u2639 .... pffff!"
+    },
+    {
+      "id": "1934:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> problemen in Gent ...? Plots alles weg - zowel internet als digitale tv ..."
+    },
+    {
+      "id": "1965:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> geen bereik? :("
+    },
+    {
+      "id": "9121:0",
+      "activation": 0.1794871836900711,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Al meer dan 40 min aant proberen voor mn #netflix aan te krijgen \ud83d\ude05 40 MINUTEN!! #scarlet is brol \ud83d\ude24\ud83d\ude24\ud83d\ude24 <at_user>"
+    },
+    {
+      "id": "4576:0",
+      "activation": 0.1764705926179886,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Wifi van Telenet zo slecht dat ik 4G in huis moet gebruiken \ud83d\udc80"
+    },
+    {
+      "id": "9772:0",
+      "activation": 0.17391304671764374,
+      "labels": [
+        "Anger",
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Alweer problemen met het netwerk. Goedkoop is ook niet alles hoor... \ud83d\ude21 <at_user>"
+    }
+  ],
+  "15136": [
+    {
+      "id": "5433:12",
+      "activation": 0.5,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt. Voor u ook nog een fijne avond."
+    },
+    {
+      "id": "6170:1",
+      "activation": 0.4285714328289032,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Ok Marianne bedankt voor respons alvast. \ud83d\udc4d"
+    },
+    {
+      "id": "10031:2",
+      "activation": 0.4117647111415863,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dankjewel. Dat heb ik net gedaan. Groetjes"
+    },
+    {
+      "id": "1563:4",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "10135:2",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Dank u! \ud83d\ude4f\ud83c\udffc"
+    },
+    {
+      "id": "3:4",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Danku \u2764\ufe0f\ud83d\ude4f\ud83c\udffb"
+    },
+    {
+      "id": "5754:0",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> dank je wel voor de service \ud83d\udc4d\ud83d\udc4d"
+    },
+    {
+      "id": "7898:4",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt, het werkt nu. \ud83d\ude0a"
+    }
+  ],
+  "15241": [
+    {
+      "id": "3813:2",
+      "activation": 0.4444444477558136,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Top! Ik had geluk en vond nog een plaatsje \ud83e\udd1e"
+    },
+    {
+      "id": "6801:0",
+      "activation": 0.4285714328289032,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Yes eindelijk terug digitale TV!!!! Dank u <at_user>"
+    },
+    {
+      "id": "4265:4",
+      "activation": 0.4285714328289032,
+      "labels": [
+        "Annoyance",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Aghahahha yaaay Deze ochtend was de tram 1 richting Luchtbal gewoon NIET komen opdagen"
+    },
+    {
+      "id": "4938:0",
+      "activation": 0.4117647111415863,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Waauw, we zuipen megabits voor de moment"
+    },
+    {
+      "id": "8008:4",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Fijne feestdagen voor jullie allemaal!!!"
+    },
+    {
+      "id": "3141:4",
+      "activation": 0.3684210479259491,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Aha, dat verklaart! Succes met de lancering volgende week \ud83d\udc4d"
+    },
+    {
+      "id": "9986:2",
+      "activation": 0.3636363744735718,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Het werkt weer, bedankt!"
+    },
+    {
+      "id": "1068:0",
+      "activation": 0.3571428656578064,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "TelenetWiFree is beter dan mijn eigen Wi-Fi these days"
+    }
+  ],
+  "15353": [
+    {
+      "id": "2830:0",
+      "activation": 0.6000000238418579,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Bedankt telenet voor het supersnelle internet, TOTALLY NOT ! \ud83d\ude21"
+    },
+    {
+      "id": "2133:0",
+      "activation": 0.5769230723381042,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Thumbs up! Voor klantendienst <at_user> . Snel en effici\u00ebnte dienstverlening! \ud83d\udc4d\ud83c\udffc"
+    },
+    {
+      "id": "1411:0",
+      "activation": 0.5454545617103577,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Geen service in Mechelen <at_user> ?"
+    },
+    {
+      "id": "5173:0",
+      "activation": 0.5,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Wow. Net de beste croissants op Aarde gegeten \ud83d\ude32 Mag op al jullie vluchten van &amp; naar Murcia, <at_user> \ud83d\ude09 <http_url>"
+    },
+    {
+      "id": "9845:0",
+      "activation": 0.5,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 3.0,
+      "text": "Bedankt telenet <http_url>"
+    },
+    {
+      "id": "5800:0",
+      "activation": 0.5,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Heel mooie APP <at_user> ! Ook met de partners erbij + doorklikmogelijkheid. Super."
+    },
+    {
+      "id": "6077:0",
+      "activation": 0.4848484992980957,
+      "labels": [
+        "Gratitude",
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Jullie hebben wel toffe en lieve conducteurs! Keep up the good work! Het was een toffe rit! :)) Bedankt \u2764"
+    },
+    {
+      "id": "7539:2",
+      "activation": 0.4736842215061188,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Super! Het is alleszins een heel aangename rit geworden! \ud83d\ude0d"
+    }
+  ],
+  "15625": [
+    {
+      "id": "1405:6",
+      "activation": 0.43478259444236755,
+      "labels": [
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Voor u en uw collega's ook fijne feestdagen gewenst, Tineke!"
+    },
+    {
+      "id": "3247:0",
+      "activation": 0.4285714328289032,
+      "labels": [
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "Veel mooie momenten terug aan iedereen van <at_user>. We wensen je fijne feesten en een sprankelend 2020! <http_url> via <at_user>"
+    },
+    {
+      "id": "4838:3",
+      "activation": 0.4000000059604645,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dankjewel Carlos respect voor jullie en de chauffeurs"
+    },
+    {
+      "id": "6930:8",
+      "activation": 0.3888888955116272,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Prima alvast dank voor hulp en een fijne dag gewenst"
+    },
+    {
+      "id": "8008:4",
+      "activation": 0.38461539149284363,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Fijne feestdagen voor jullie allemaal!!!"
+    },
+    {
+      "id": "2314:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt, fijne feestdagen!"
+    },
+    {
+      "id": "3919:0",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Relief"
+      ],
+      "intensity": 4.0,
+      "text": "Sorry <at_user> ! Prettige feesten en smakelijk eten! \ud83d\udc68\ud83c\udffc\u200d\ud83c\udf73 <http_url>"
+    },
+    {
+      "id": "1420:2",
+      "activation": 0.3333333432674408,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Dank zoals altijd Stefan \u2661 zonnige dag nog verder"
+    }
+  ],
+  "16025": [
+    {
+      "id": "9732:0",
+      "activation": 0.4399999976158142,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Need help met een app probleempje! Kan ik jullie via dm bereiken? Thanks alvast!"
+    },
+    {
+      "id": "230:0",
+      "activation": 0.3684210479259491,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Iemand iets over #samenerdoor bij <at_user> ? Ik vind het niet"
+    },
+    {
+      "id": "2232:0",
+      "activation": 0.3529411852359772,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> goeiemiddag kunnen jullie mij met een probleem helpen?"
+    },
+    {
+      "id": "10713:0",
+      "activation": 0.32499998807907104,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "Welke mobile provider in #Belgie doet er mee aan #IPv6? <at_user> ? <at_user> alvast niet, afaict. Misschien <at_user>?"
+    },
+    {
+      "id": "5096:4",
+      "activation": 0.31578946113586426,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Zou er dan ook iemand kunnen reageren aub ? alvast bedankt!"
+    },
+    {
+      "id": "5709:0",
+      "activation": 0.3125,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> guys, ik zou tijdelijk internet in USA willen? Kan ik iets aan mijn abonnement doen? Wat zijn de opties? Thx!"
+    },
+    {
+      "id": "5143:2",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Keep us posted \ud83d\ude09\ud83d\udc4d"
+    },
+    {
+      "id": "317:0",
+      "activation": 0.30000001192092896,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "internet plat in mortsel? DSL connectie OK - maar login onmogelijk <at_user>"
+    }
+  ],
+  "16203": [
+    {
+      "id": "2314:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Gratitude",
+        "Relief"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Bedankt, fijne feestdagen!"
+    },
+    {
+      "id": "3042:2",
+      "activation": 0.1666666716337204,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> Ik ben super blij ermee!!"
+    },
+    {
+      "id": "8008:4",
+      "activation": 0.1538461595773697,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Fijne feestdagen voor jullie allemaal!!!"
+    },
+    {
+      "id": "2868:0",
+      "activation": 0.15000000596046448,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "Zeer tevreden van <at_user> tegenwoordig \ud83d\ude03 #mobiel <http_url>"
+    },
+    {
+      "id": "6688:2",
+      "activation": 0.125,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Ja, graag"
+    },
+    {
+      "id": "464:6",
+      "activation": 0.125,
+      "labels": [
+        "Desire"
+      ],
+      "intensity": 2.0,
+      "text": "<at_user> Ik hoop het"
+    },
+    {
+      "id": "6526:2",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Hey Cedric, superbedankt!! De kids gaan blij zijn!"
+    },
+    {
+      "id": "10123:2",
+      "activation": 0.1111111119389534,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Thanks, als jullie mij nu tegenhouden ga ik boos zijn xxx"
+    }
+  ],
+  "16377": [
+    {
+      "id": "7596:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Anger"
+      ],
+      "intensity": 5.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "6472:0",
+      "activation": 0.20000000298023224,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "Crisistijd!?!?!? <at_user>"
+    },
+    {
+      "id": "5210:6",
+      "activation": 0.1428571492433548,
+      "labels": [
+        "Neutral"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Hoe??"
+    },
+    {
+      "id": "4474:0",
+      "activation": 0.1428571492433548,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "<at_user> al heel de avond geen bereik??!!!"
+    },
+    {
+      "id": "6260:0",
+      "activation": 0.13636364042758942,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 5.0,
+      "text": "Ik heb meer verbinding in de bergen van Kabul dan in mijn eigen huis?? <at_user> !!!?????"
+    },
+    {
+      "id": "2158:0",
+      "activation": 0.13333334028720856,
+      "labels": [
+        "Annoyance"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> komt 214 nog eens??? of????"
+    },
+    {
+      "id": "2834:4",
+      "activation": 0.13333334028720856,
+      "labels": [
+        "Gratitude"
+      ],
+      "intensity": 3.0,
+      "text": "<at_user> Op de gsm dan toch he?? \ud83d\udc4d\ud83d\udc4dBedankt"
+    },
+    {
+      "id": "7636:2",
+      "activation": 0.125,
+      "labels": [
+        "Joy"
+      ],
+      "intensity": 4.0,
+      "text": "<at_user> Superactie!!"
+    }
+  ]
+}

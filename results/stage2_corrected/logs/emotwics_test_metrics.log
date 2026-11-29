@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/data/hyojin/NLP-PROJECT12/stage2_remaining.py", line 709, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/data/hyojin/NLP-PROJECT12/stage2_remaining.py", line 706, in main
+    globals()[args.command](args)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/hyojin/NLP-PROJECT12/stage2_remaining.py", line 564, in metrics
+    'generation_sha256':file_digest(folder/'generations.jsonl'),'bert_model':args.bert_model,
+                        ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/hyojin/NLP-PROJECT12/stage2_protocol.py", line 13, in file_digest
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                          ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/hyojin/anaconda3/envs/nlp12/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/data/hyojin/anaconda3/envs/nlp12/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/stage2_corrected/emotwics/test/generations.jsonl'
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2494.98it/s]
+Reference metrics:   0%|          | 0/100 [00:00<?, ?it/s]Reference metrics:   1%|          | 1/100 [00:01<01:49,  1.10s/it]Reference metrics:   2%|▏         | 2/100 [00:01<00:50,  1.93it/s]Reference metrics:   3%|▎         | 3/100 [00:01<00:35,  2.70it/s]Reference metrics:   4%|▍         | 4/100 [00:01<00:30,  3.14it/s]Reference metrics:   5%|▌         | 5/100 [00:01<00:30,  3.10it/s]Reference metrics:   6%|▌         | 6/100 [00:02<00:30,  3.09it/s]Reference metrics:   7%|▋         | 7/100 [00:02<00:24,  3.81it/s]Reference metrics:   8%|▊         | 8/100 [00:02<00:22,  4.04it/s]Reference metrics:   9%|▉         | 9/100 [00:02<00:18,  4.81it/s]Reference metrics:  10%|█         | 10/100 [00:02<00:17,  5.22it/s]Reference metrics:  11%|█         | 11/100 [00:03<00:15,  5.88it/s]Reference metrics:  12%|█▏        | 12/100 [00:03<00:13,  6.53it/s]Reference metrics:  13%|█▎        | 13/100 [00:03<00:12,  7.08it/s]Reference metrics:  26%|██▌       | 26/100 [00:03<00:02, 28.54it/s]Reference metrics:  29%|██▉       | 29/100 [00:03<00:03, 19.18it/s]Reference metrics:  31%|███       | 31/100 [00:03<00:03, 19.10it/s]Reference metrics:  34%|███▍      | 34/100 [00:04<00:03, 20.66it/s]Reference metrics:  37%|███▋      | 37/100 [00:04<00:05, 11.36it/s]Reference metrics:  73%|███████▎  | 73/100 [00:04<00:00, 53.28it/s]Reference metrics:  82%|████████▏ | 82/100 [00:04<00:00, 55.00it/s]Reference metrics: 100%|██████████| 100/100 [00:04<00:00, 20.29it/s]

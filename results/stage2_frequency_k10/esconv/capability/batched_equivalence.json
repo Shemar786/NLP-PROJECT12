@@ -1,0 +1,8 @@
+[
+  {
+    "max_token_logprob_difference": 0.013424873352050781,
+    "tolerance": 0.03,
+    "tokens": 4,
+    "profile": "category_ae003102556a"
+  }
+]

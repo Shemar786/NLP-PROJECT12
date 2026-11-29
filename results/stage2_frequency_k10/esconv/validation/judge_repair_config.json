@@ -1,0 +1,23 @@
+{
+  "criteria": [
+    "empathy",
+    "appropriateness",
+    "helpfulness",
+    "overall_quality"
+  ],
+  "judge_config_sha256": "537cc026eb0cef2d039636a0498914559b26b38293c4c93e2f32ba5f8b390370",
+  "method": "finite JSON grammar on retries only",
+  "pair_values": [
+    "A",
+    "B",
+    "TIE"
+  ],
+  "point_values": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "version": 1
+}

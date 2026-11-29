@@ -1,0 +1,17 @@
+\begin{table*}
+\caption{Stage 1 layer-17 validation probes. Vanilla uses mean-pooled unedited residual activations. SAE rows use max or frequency pooling. Scores average the available split seeds.}
+\label{tab:table_3}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Dataset & Representation & Macro-F1 & UAR & Arousal/distress CCC & Split seeds \\
+\midrule
+ESConv & Vanilla residual (mean) & 0.363 & 0.365 & 0.118 & 5 \\
+ESConv & Max-pooled SAE & 0.440 & 0.462 & 0.079 & 5 \\
+ESConv & Frequency-pooled SAE & 0.403 & 0.423 & 0.073 & 5 \\
+EmoTwiCS & Vanilla residual (mean) & 0.462 & 0.615 & 0.542 & 1 \\
+EmoTwiCS & Max-pooled SAE & 0.481 & 0.676 & 0.572 & 1 \\
+EmoTwiCS & Frequency-pooled SAE & 0.437 & 0.702 & 0.546 & 1 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

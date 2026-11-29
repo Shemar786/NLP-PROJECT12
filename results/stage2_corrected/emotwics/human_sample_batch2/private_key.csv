@@ -1,0 +1,5 @@
+pair_id,id,condition,reference,condition_is
+P00000,1207:2,category_oracle,none,A
+P00001,3827:0,category_oracle,none,B
+P00002,927:0,category_oracle,none,B
+P00003,986:2,category_oracle,none,A

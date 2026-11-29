@@ -1,0 +1,5 @@
+{"key": "category|-1.0|1092:1|none|1795018090078590965", "raw": "{\"empathy\":\"TIE\",\"appropriateness\":\"A|B\",\"helpfulness\":\"A|B\",\"overall_quality\":\"A|B\"}", "attempt": 0, "kind": "pair"}
+{"key": "category|-1.0|7329:0|none|1795018097836665266", "raw": "{\"empathy\":\"TIE\",\"appropriateness\":\"A|A\",\"helpfulness\":\"A|A\",\"overall_quality\":\"A|A\"}", "attempt": 0, "kind": "pair"}
+{"key": "category|-1.0|9065:0|none|1795018097836753128", "raw": "{\"empathy\":\"TIE\",\"appropriateness\":\"A|B\",\"helpfulness\":\"A|B\",\"overall_quality\":\"A|B\"}", "attempt": 0, "kind": "pair"}
+{"key": "intensity_oracle|1.0|6922:0|none|1795018104228892855", "raw": "{\"empathy\":\"TIE\",\"appropriateness\":\"A|B\",\"helpfulness\":\"A|B\",\"overall_quality\":\"A|B\"}", "attempt": 0, "kind": "pair"}
+{"key": "intensity_oracle|1.0|6976:0|none|1795018104228987597", "raw": "{\"empathy\":\"TIE\",\"appropriateness\":\"A|B\",\"helpfulness\":\"A|B\",\"overall_quality\":\"A|B\"}", "attempt": 0, "kind": "pair"}

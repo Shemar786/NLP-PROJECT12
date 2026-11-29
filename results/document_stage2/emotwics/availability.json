@@ -1,0 +1,32 @@
+{
+  "category_counts": {
+    "Anger": 10,
+    "Annoyance": 10,
+    "Desire": 10,
+    "Disappointment": 10,
+    "Gratitude": 10,
+    "Joy": 10,
+    "Nervousness": 10,
+    "Neutral": 6,
+    "Relief": 10
+  },
+  "intensity_count": 10,
+  "unavailable_category_fallback": "no category intervention",
+  "intensity_construct": "arousal",
+  "stage1_counts": {
+    "intensity": 268,
+    "category": 359,
+    "both": 49,
+    "none": 9630
+  },
+  "supported_conditions": [
+    "none",
+    "category",
+    "random",
+    "oracle_category",
+    "oracle_joint",
+    "intensity",
+    "joint"
+  ],
+  "warning": "Do not interpret unavailable ESConv intensity/joint conditions as measured null effects."
+}

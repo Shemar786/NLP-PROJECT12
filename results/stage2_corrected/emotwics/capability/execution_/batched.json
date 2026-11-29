@@ -1,0 +1,6 @@
+{
+  "batch_size": 4,
+  "equivalence_tolerance": 0.03,
+  "scoring": "batched",
+  "semantic_protocol": "fe0719708523f7706a8e43a9c9ddc64e0bb160bd77809d254658a98e3219754d"
+}

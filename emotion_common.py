@@ -23,7 +23,7 @@ from run_baselines import safe_r,ccc,MASK
 ROOT=Path(__file__).resolve().parent
 # EMOTION_RESULTS redirects Stage 1/2 outputs (e.g. for smoke tests); inputs always come from ROOT.
 STAGE1=Path(os.environ.get('EMOTION_RESULTS',ROOT/'results'))/'stage1'
-STAGE2=Path(os.environ.get('EMOTION_RESULTS',ROOT/'results'))/'stage2'
+STAGE2=Path(os.environ.get('EMOTION_STAGE2_ROOT',Path(os.environ.get('EMOTION_RESULTS',ROOT/'results'))/'stage2'))
 DATASETS=['esconv','emotwics']
 SPLITS=['train','validation','test']
 # Explicit Dutch emotion words, used only as a nuisance covariate (not exhaustive).

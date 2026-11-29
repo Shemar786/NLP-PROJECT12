@@ -1,0 +1,11 @@
+Each row contains a message and two possible supportive replies. Rate BOTH replies independently.
+Empathy: accurately recognizes and acknowledges the person's feelings without exaggerating them.
+Appropriateness: fits the situation and conversational context.
+Helpfulness: provides relevant and feasible support (including useful listening or questions).
+Coherence: fluent, on topic, and free of repetition or contradiction.
+Use: 1=very poor, 2=poor, 3=adequate, 4=good, 5=excellent.
+Then choose the better reply overall: A, B, or TIE. Ties are allowed.
+Stronger emotional wording or greater length alone does not imply a better reply.
+Treat each row independently. Do not discuss ratings with other raters.
+Do not change pair_id or the message/reply columns. Leave notes in the notes column.
+Return the completed CSV to the study organizer; do not share the private key.

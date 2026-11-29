@@ -1,0 +1,100 @@
+{
+  "category": {
+    "Anger": [
+      13286,
+      11451,
+      12470,
+      9794,
+      9514
+    ],
+    "Annoyance": [
+      11451,
+      12470,
+      7616,
+      8947,
+      11551
+    ],
+    "Desire": [
+      7246,
+      4905,
+      8720,
+      6289,
+      5457
+    ],
+    "Disappointment": [
+      1010,
+      15107,
+      8862,
+      8830,
+      7933
+    ],
+    "Gratitude": [
+      399,
+      12306,
+      12423,
+      15136,
+      9242
+    ],
+    "Joy": [
+      13019,
+      15241,
+      583,
+      11605,
+      15353
+    ],
+    "Nervousness": [
+      12507,
+      1235,
+      15107,
+      16025,
+      2354
+    ],
+    "Neutral": [
+      14950,
+      14000,
+      15143,
+      6368,
+      2115
+    ],
+    "Relief": [
+      15136,
+      15241,
+      6289,
+      15625,
+      12155
+    ]
+  },
+  "intensity": [
+    11605,
+    14111,
+    16377,
+    10283,
+    12169
+  ],
+  "intensity_sign": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "dataset": "emotwics",
+  "layer": 17,
+  "pooling": "sae_max",
+  "k": 5,
+  "unavailable_categories": [],
+  "strict": true,
+  "note": "Per-label feature count is capped at strict availability; no relaxed fallback. Saved CSVs may contain only the top 300 features.",
+  "category_top_k": 5,
+  "category_counts": {
+    "Anger": 5,
+    "Annoyance": 5,
+    "Desire": 5,
+    "Disappointment": 5,
+    "Gratitude": 5,
+    "Joy": 5,
+    "Nervousness": 5,
+    "Neutral": 5,
+    "Relief": 5
+  }
+}

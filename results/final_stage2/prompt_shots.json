@@ -1,0 +1,23 @@
+[
+  {
+    "id": "463",
+    "emotion": "anger",
+    "intensity": 5.0,
+    "seeker": "my boss cut my pay to save his bonus this year",
+    "supporter": "I would be furious too. It puts you in a very strange spot. If you say something, you look bad, and if you don't you feel bad."
+  },
+  {
+    "id": "1290",
+    "emotion": "depression",
+    "intensity": 4.0,
+    "seeker": "My husband quit his job to stay home with our teenage son who is very difficult and has been in legal trouble. My husband feels like it is important for him to be home more but this is putting a financial strain on us and our son is causing a lot of emotion conflict.",
+    "supporter": "I'm sorry to hear that. Feeling resentment for both your husband's loss of work and your son's loss of his job is entirely understandable."
+  },
+  {
+    "id": "1183",
+    "emotion": "anxiety",
+    "intensity": 5.0,
+    "seeker": "Ever since the insurgent of Covid-19 ,I was hit hard when I was relieved from my full-time job for a non justifiable reason. I blame it to Covid because business was slow and it affected production. I was so frustrated and I didn't know what next to do as I had past due bills and family to take care of. I started applying for government benefits none was fast coming forth and requires a lot of processing time. I later got a part-time job that the pay was low and i could not put up with the bills .it was really tough. I almost went into depression but I did not give up home. Recently I got a full-time job but I have been scared and anxious because they keep laying off employees weekly. I wouldn't want to go through the terrible situation I had last time.",
+    "supporter": "IT seem you need some encouragement to accomplish your goal. Hope I understood it correctly."
+  }
+]

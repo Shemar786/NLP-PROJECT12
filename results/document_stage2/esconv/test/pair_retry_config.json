@@ -1,0 +1,9 @@
+{
+  "judge_config_sha256": "cf309e5ce366532e8fca7c37c1acaeefd23fd970459dab935839f8aa47a2c203",
+  "parser": "explicit flat choices or explicit all-criterion tie; no preference inference from scores",
+  "suffixes": [
+    "\nFormatting correction: output a flat JSON object only. Each value must be exactly \"A\", \"B\", or \"TIE\". Do not output numeric scores, nested objects, or explanations. Required schema: {\"empathy\":\"A|B|TIE\",\"appropriateness\":\"A|B|TIE\",\"helpfulness\":\"A|B|TIE\",\"overall_quality\":\"A|B|TIE\"}. Replace each A|B|TIE placeholder with your chosen single value.",
+    "\nReturn only the four preference decisions as JSON, for example {\"empathy\":\"TIE\",\"appropriateness\":\"A\",\"helpfulness\":\"B\",\"overall_quality\":\"TIE\"}. The example illustrates format only. Choose independently from the replies; no numbers or nested ratings."
+  ],
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "labels": [
+    "Affirmation and Reassurance",
+    "Information",
+    "Others",
+    "Providing Suggestions",
+    "Question",
+    "Reflection of feelings",
+    "Restatement or Paraphrasing",
+    "Self-disclosure"
+  ],
+  "C": 1.0,
+  "validation_macro_f1": 0.4654286324741672,
+  "train_response_count": 12644,
+  "validation_response_count": 2692,
+  "threshold": 0.5,
+  "limitation": "Classifier-based strategy alignment proxy, not verified human strategy annotation."
+}

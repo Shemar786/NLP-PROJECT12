@@ -1,0 +1,9 @@
+{
+  "provenance": "Project Stage 2 rubric: four dimensions shared with stage2_study.py. Offline next-response assessment, not a measure of actual user emotion reduction.",
+  "criteria": {
+    "empathy": "Accurately recognizes and acknowledges expressed feelings without exaggerating them.",
+    "appropriateness": "Emotional tone and response content fit the context and conversational stage.",
+    "helpfulness": "Offers relevant, feasible support or customer-service assistance without invented facts or policies; listening and clarification can be helpful.",
+    "overall_quality": "Overall suitability as the next reply, balancing emotional sensitivity and practical usefulness."
+  }
+}

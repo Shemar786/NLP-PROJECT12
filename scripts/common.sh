@@ -13,7 +13,7 @@ export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-4}"
 export MKL_NUM_THREADS="${MKL_NUM_THREADS:-4}"
 export HF_HOME="${HF_HOME:-$ROOT/cache/huggingface}"
 # Logs follow EMOTION_RESULTS so pilot/test runs never overwrite the main logs/.
-LOG_DIR="${EMOTION_RESULTS:+$EMOTION_RESULTS/}logs"; mkdir -p logs "$LOG_DIR"
+LOG_DIR="${EMOTION_STAGE2_ROOT:+$EMOTION_STAGE2_ROOT/}logs"; [[ -z "${EMOTION_STAGE2_ROOT:-}" ]] && LOG_DIR="${EMOTION_RESULTS:+$EMOTION_RESULTS/}logs"; mkdir -p logs "$LOG_DIR"
 log() { echo "[$(date '+%F %T')] $*"; }
 
 # ---- Stage 1/2 (Gemma) settings, shared by stage*.sh ----

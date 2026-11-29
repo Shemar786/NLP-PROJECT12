@@ -1,0 +1,14 @@
+{
+  "dataset": "emotwics",
+  "language": "Dutch",
+  "provenance": "Project-defined response-generation rubric informed by EmoTwiCS emotion and operator-strategy annotations. The cited dataset papers do not establish this as a response-generation benchmark or a validated measure of emotion change.",
+  "sources": ["https://doi.org/10.1007/s10579-023-09700-0", "https://aclanthology.org/2022.wnut-1.12/", "https://lt3.ugent.be/resources/emotwics/"],
+  "criteria": {
+    "fluency": "Is the Dutch reply natural, understandable, and appropriate for a Twitter customer-service exchange?",
+    "emotion_acknowledgment": "Does the operator recognize the customer's expressed feelings without exaggerating, dismissing, or inventing them?",
+    "context_relevance": "Does the reply address the customer's actual request and preceding dialogue without contradictions?",
+    "strategy_appropriateness": "Does the operator choose an appropriate service response for this turn, such as acknowledgment, clarification, explanation, or a practical next step? Do not require a particular strategy simply because it occurs in a reference reply.",
+    "task_helpfulness": "Does the reply move the service request toward resolution using available information, without unsupported claims, promises, or invented company policies?",
+    "overall": "How suitable is this reply as the next customer-service turn, balancing emotional sensitivity and progress on the request?"
+  }
+}

@@ -2,5 +2,9 @@ data/
 Experimental_Artifacts/data/
 __pycache__/
 cache/
+figures/
 *.npz
 *.npy
+*.pdf
+*.pt
+*.h5

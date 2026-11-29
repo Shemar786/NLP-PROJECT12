@@ -1,0 +1,275 @@
+{
+  "table": [
+    {
+      "condition": "category",
+      "alpha": -4.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": -3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": -2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": -1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": -0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": 0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": 3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": 4.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": -4.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": -3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": -2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": -1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": -0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": 0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": 1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": 2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": 3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "intensity",
+      "alpha": 4.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": -4.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": -3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": -2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": -1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": -0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": 0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": 1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": 2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": 3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "joint",
+      "alpha": 4.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": -4.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": -3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": -2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": -1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": -0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 0.5,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 3.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 4.0,
+      "n": 100,
+      "spearman": null
+    }
+  ],
+  "note": "Exploratory per-condition associations, not causal mediation."
+}

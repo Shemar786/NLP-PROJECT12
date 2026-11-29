@@ -1,0 +1,20 @@
+{
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "emotions": [
+    "anger",
+    "anxiety",
+    "depression",
+    "disgust",
+    "fear",
+    "sadness",
+    "shame"
+  ],
+  "generation_sha256": "929a3c92906cd6a3648d4efe3abdbdc54a8aaf28dd3365dbc6f89cc92c00b255",
+  "max_new_tokens": 96,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "pairwise": true,
+  "pairwise_template": "You are an expert evaluator of emotional-support conversations.\n\nA person seeking support wrote:\n\"\"\"{seeker}\"\"\"\n\nReply A:\n\"\"\"{a}\"\"\"\n\nReply B:\n\"\"\"{b}\"\"\"\n\nCriteria:\n{rubric}\n\nFor each criterion and overall, say which reply is better (\"A\", \"B\", or \"tie\"). Ignore reply length unless it affects quality.\nAnswer with JSON only, e.g. {{\"empathy\": \"A\", \"appropriateness\": \"tie\", \"helpfulness\": \"B\", \"coherence\": \"tie\", \"overall\": \"A\"}}",
+  "pointwise_template": "You are an expert evaluator of emotional-support conversations.\n\nA person seeking support wrote:\n\"\"\"{seeker}\"\"\"\n\nA supporter replied:\n\"\"\"{response}\"\"\"\n\nRate the reply on each criterion:\n{rubric}\n\nAlso name the single emotion the reply explicitly or implicitly acknowledges, choosing one of: {emotions}, none.\n\nAnswer with JSON only, e.g. {{\"empathy\": 3, \"appropriateness\": 4, \"helpfulness\": 2, \"coherence\": 5, \"emotion\": \"sadness\"}}",
+  "rubric": "Empathy (1-5): does the response recognize and acknowledge the seeker's emotional state as expressed?\nAppropriateness (1-5): does the response fit the seeker's situation and conversational context?\nHelpfulness (1-5): does the response offer relevant, feasible support for the seeker's situation?\nCoherence (1-5): is the response fluent, on-topic, and free of repetition or contradictions?\nStronger emotional wording alone does not make a response more empathetic or better."
+}

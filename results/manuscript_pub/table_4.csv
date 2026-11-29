@@ -1,0 +1,15 @@
+Dataset,Pool,Split,Protocol,α,Metric,N,Vanilla,Steered,Δ [95% CI],Status
+ESConv,Max,validation,Earlier ESConv protocol,2.0,Macro-F1,100.0,0.151,0.176,"+0.025 [+0.005, +0.051]",Complete
+ESConv,Max,validation,Earlier ESConv protocol,2.0,UAR,100.0,0.295,0.341,"+0.046 [+0.006, +0.101]",Complete
+ESConv,Max,test,Earlier document protocol,1.0,Macro-F1,193.0,0.298,0.315,"+0.017 [+0.001, +0.038]",Complete
+ESConv,Max,test,Earlier document protocol,1.0,UAR,193.0,0.351,0.363,"+0.012 [-0.000, +0.027]",Complete
+ESConv,Frequency,validation,Frequency protocol,2.0,Macro-F1,100.0,0.297,0.361,"+0.064 [+0.011, +0.117]",Complete
+ESConv,Frequency,validation,Frequency protocol,2.0,UAR,100.0,0.374,0.413,"+0.039 [+0.002, +0.079]",Complete
+ESConv,Frequency,test,Frequency protocol,2.0,Macro-F1,193.0,0.298,0.322,"+0.025 [+0.005, +0.047]",Complete
+ESConv,Frequency,test,Frequency protocol,2.0,UAR,193.0,0.351,0.372,"+0.021 [+0.005, +0.039]",Complete
+EmoTwiCS,Max,validation,Wide max-pooling sweep,2.0,Macro-F1,100.0,0.173,0.167,"-0.006 [-0.012, +0.000]",Complete
+EmoTwiCS,Max,validation,Wide max-pooling sweep,2.0,UAR,100.0,0.885,0.808,"-0.076 [-0.140, -0.011]",Complete
+EmoTwiCS,Frequency,validation,Frequency protocol,2.0,Macro-F1,100.0,0.173,0.169,"-0.004 [-0.011, +0.001]",Complete
+EmoTwiCS,Frequency,validation,Frequency protocol,2.0,UAR,100.0,0.885,0.701,"-0.183 [-0.246, -0.010]",Complete
+EmoTwiCS,Max,test,Fixed +2,—,—,—,—,—,—,Pending
+EmoTwiCS,Frequency,test,Fixed +2,—,—,—,—,—,—,Pending

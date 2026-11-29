@@ -1,0 +1,15 @@
+{
+  "bert_layers": 9,
+  "bert_model": "bert-base-multilingual-cased",
+  "bert_revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+  "generation_sha256": "790ddfb38b5333748e3bdb4f9ca6160aa05a43bde2a89682f8bf7bc10fc804db",
+  "idf": false,
+  "libraries": {
+    "bert-score": "0.3.13",
+    "rouge-score": "0.1.2",
+    "scikit-learn": "1.9.1"
+  },
+  "rescale": false,
+  "rouge": "rougeL F1, no English stemming; Unicode word tokenizer",
+  "strategy": "train-only classifier, validation-selected C"
+}

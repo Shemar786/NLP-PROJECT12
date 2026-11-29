@@ -1,0 +1,242 @@
+experiment,dataset,condition,status,source,n,required_action
+validation/generations,esconv,category,Completed,results/document_stage2/esconv/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,none,Completed,results/document_stage2/esconv/validation/generations.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,oracle_category,Completed,results/document_stage2/esconv/validation/generations.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,oracle_joint,Completed,results/document_stage2/esconv/validation/generations.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,random_0,Completed,results/document_stage2/esconv/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,random_1,Completed,results/document_stage2/esconv/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,random_2,Completed,results/document_stage2/esconv/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,random_3,Completed,results/document_stage2/esconv/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,esconv,random_4,Completed,results/document_stage2/esconv/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,category,Completed,results/document_stage2/esconv/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,none,Completed,results/document_stage2/esconv/validation/judgments.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,oracle_category,Completed,results/document_stage2/esconv/validation/judgments.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,oracle_joint,Completed,results/document_stage2/esconv/validation/judgments.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,random_0,Completed,results/document_stage2/esconv/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,random_1,Completed,results/document_stage2/esconv/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,random_2,Completed,results/document_stage2/esconv/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,random_3,Completed,results/document_stage2/esconv/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,esconv,random_4,Completed,results/document_stage2/esconv/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,category,Completed,results/document_stage2/esconv/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,oracle_category,Completed,results/document_stage2/esconv/validation/preferences.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,oracle_joint,Completed,results/document_stage2/esconv/validation/preferences.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,random_0,Completed,results/document_stage2/esconv/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,random_1,Completed,results/document_stage2/esconv/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,random_2,Completed,results/document_stage2/esconv/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,random_3,Completed,results/document_stage2/esconv/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,esconv,random_4,Completed,results/document_stage2/esconv/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,category,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,none,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,oracle_category,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,oracle_joint,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,random_0,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,random_1,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,random_2,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,random_3,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,esconv,random_4,Completed,results/document_stage2/esconv/test/generations.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,category,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,none,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,oracle_category,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,oracle_joint,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,random_0,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,random_1,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,random_2,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,random_3,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,esconv,random_4,Completed,results/document_stage2/esconv/test/judgments.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,category,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,oracle_category,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,oracle_joint,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,random_0,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,random_1,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,random_2,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,random_3,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,esconv,random_4,Completed,results/document_stage2/esconv/test/preferences.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,esconv,category,Completed,results/document_stage2/esconv/test/recognition.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,esconv,none,Completed,results/document_stage2/esconv/test/recognition.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,esconv,random_0,Completed,results/document_stage2/esconv/test/recognition.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,esconv,random_1,Completed,results/document_stage2/esconv/test/recognition.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,esconv,random_2,Completed,results/document_stage2/esconv/test/recognition.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,esconv,random_3,Completed,results/document_stage2/esconv/test/recognition.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,esconv,random_4,Completed,results/document_stage2/esconv/test/recognition.jsonl,193,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/history_protocol,esconv,all required conditions,Partial,results/stage2_frequency_k10/esconv/validation,100,100 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference
+test/history_protocol,esconv,all required conditions,Partial,results/stage2_frequency_k10/esconv/test,193,193 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference
+corrected/validation/generations,esconv,none,Completed,results/stage2_frequency_k10/esconv/validation/generations.jsonl,100,Reuse
+corrected/validation/generations,esconv,random_0,Completed,results/stage2_frequency_k10/esconv/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,esconv,category,Completed,results/stage2_frequency_k10/esconv/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,esconv,category_oracle,Completed,results/stage2_frequency_k10/esconv/validation/generations.jsonl,500,Reuse
+corrected/validation/judgments,esconv,none,Completed,results/stage2_frequency_k10/esconv/validation/judgments.jsonl,100,Reuse
+corrected/validation/judgments,esconv,random_0,Completed,results/stage2_frequency_k10/esconv/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,esconv,category,Completed,results/stage2_frequency_k10/esconv/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,esconv,category_oracle,Completed,results/stage2_frequency_k10/esconv/validation/judgments.jsonl,500,Reuse
+corrected/validation/preferences,esconv,random_0,Completed,results/stage2_frequency_k10/esconv/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,esconv,category,Completed,results/stage2_frequency_k10/esconv/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,esconv,category_oracle,Completed,results/stage2_frequency_k10/esconv/validation/preferences.jsonl,500,Reuse
+corrected/test/generations,esconv,none,Completed,results/stage2_frequency_k10/esconv/test/generations.jsonl,193,Reuse
+corrected/test/generations,esconv,random_0,Completed,results/stage2_frequency_k10/esconv/test/generations.jsonl,193,Reuse
+corrected/test/generations,esconv,category,Completed,results/stage2_frequency_k10/esconv/test/generations.jsonl,193,Reuse
+corrected/test/generations,esconv,category_oracle,Completed,results/stage2_frequency_k10/esconv/test/generations.jsonl,193,Reuse
+corrected/test/judgments,esconv,none,Completed,results/stage2_frequency_k10/esconv/test/judgments.jsonl,193,Reuse
+corrected/test/judgments,esconv,random_0,Completed,results/stage2_frequency_k10/esconv/test/judgments.jsonl,193,Reuse
+corrected/test/judgments,esconv,category,Completed,results/stage2_frequency_k10/esconv/test/judgments.jsonl,193,Reuse
+corrected/test/judgments,esconv,category_oracle,Completed,results/stage2_frequency_k10/esconv/test/judgments.jsonl,193,Reuse
+corrected/test/preferences,esconv,random_0,Completed,results/stage2_frequency_k10/esconv/test/preferences.jsonl,193,Reuse
+corrected/test/preferences,esconv,category,Completed,results/stage2_frequency_k10/esconv/test/preferences.jsonl,193,Reuse
+corrected/test/preferences,esconv,category_oracle,Completed,results/stage2_frequency_k10/esconv/test/preferences.jsonl,193,Reuse
+corrected/test/reference_metrics,esconv,none,Completed,results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl,193,Reuse
+corrected/test/reference_metrics,esconv,random_0,Completed,results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl,193,Reuse
+corrected/test/reference_metrics,esconv,category,Completed,results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl,193,Reuse
+corrected/test/reference_metrics,esconv,category_oracle,Completed,results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl,193,Reuse
+capability,esconv,none,Completed,results/document_stage2/esconv/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,esconv,category_a683096011db,Completed,results/document_stage2/esconv/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,esconv,random_0_a03a19169328,Completed,results/document_stage2/esconv/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,esconv,random_1_8c3ca029b2a2,Completed,results/document_stage2/esconv/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,esconv,random_2_3ab81e2bb545,Completed,results/document_stage2/esconv/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,esconv,random_3_b731c2437cd2,Completed,results/document_stage2/esconv/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,esconv,random_4_7a42e3c6d635,Completed,results/document_stage2/esconv/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+corrected_evaluation,esconv,bertscore_f1,Completed,results/stage2_frequency_k10/esconv/test,772,Reuse completed outputs; evaluate or infer only missing keys
+corrected_evaluation,esconv,rougeL,Completed,results/stage2_frequency_k10/esconv/test,772,Reuse completed outputs; evaluate or infer only missing keys
+corrected_evaluation,esconv,strategy_macro_f1,Completed,results/stage2_frequency_k10/esconv/test,772,Reuse completed outputs; evaluate or infer only missing keys
+corrected_evaluation,esconv,oracle_SAE_steering,Completed,results/stage2_frequency_k10/esconv/test,193,Reuse completed outputs; evaluate or infer only missing keys
+validation/generations,emotwics,category,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,intensity,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,joint,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,none,Completed,results/document_stage2/emotwics/validation/generations.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,oracle_category,Completed,results/document_stage2/emotwics/validation/generations.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,oracle_joint,Completed,results/document_stage2/emotwics/validation/generations.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,random_0,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,random_1,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,random_2,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,random_3,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/generations,emotwics,random_4,Completed,results/document_stage2/emotwics/validation/generations.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,category,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,intensity,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,joint,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,none,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,oracle_category,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,oracle_joint,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,random_0,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,random_1,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,random_2,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,random_3,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/judgments,emotwics,random_4,Completed,results/document_stage2/emotwics/validation/judgments.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,category,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,intensity,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,joint,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,oracle_category,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,oracle_joint,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,100,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,random_0,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,random_1,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,random_2,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,random_3,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/preferences,emotwics,random_4,Completed,results/document_stage2/emotwics/validation/preferences.jsonl,500,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,category,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,intensity,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,joint,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,none,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,oracle_category,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,oracle_joint,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,random_0,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,random_1,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,random_2,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,random_3,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/generations,emotwics,random_4,Completed,results/document_stage2/emotwics/test/generations.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,category,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,intensity,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,joint,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,none,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,oracle_category,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,oracle_joint,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,random_0,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,random_1,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,random_2,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,random_3,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/judgments,emotwics,random_4,Completed,results/document_stage2/emotwics/test/judgments.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,category,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,intensity,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,joint,Completed,results/document_stage2/emotwics/test/preferences.jsonl,1800,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,oracle_category,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,oracle_joint,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,random_0,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,random_1,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,random_2,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,random_3,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/preferences,emotwics,random_4,Completed,results/document_stage2/emotwics/test/preferences.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,category,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,intensity,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,joint,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,none,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,random_0,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,random_1,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,random_2,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,random_3,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+test/recognition,emotwics,random_4,Completed,results/document_stage2/emotwics/test/recognition.jsonl,200,Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol
+validation/history_protocol,emotwics,all required conditions,Partial,results/stage2_frequency_k10/emotwics/validation,100,85 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference
+test/history_protocol,emotwics,all required conditions,Partial,results/stage2_frequency_k10/emotwics/test,200,165 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference
+corrected/validation/generations,emotwics,none,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,100,Reuse
+corrected/validation/generations,emotwics,random_0,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,emotwics,category,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,emotwics,category_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,emotwics,intensity,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,emotwics,intensity_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,emotwics,joint,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,500,Reuse
+corrected/validation/generations,emotwics,joint_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/generations.jsonl,500,Reuse
+corrected/validation/judgments,emotwics,none,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,100,Reuse
+corrected/validation/judgments,emotwics,random_0,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,emotwics,category,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,emotwics,category_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,emotwics,intensity,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,emotwics,intensity_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,emotwics,joint,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,500,Reuse
+corrected/validation/judgments,emotwics,joint_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/judgments.jsonl,500,Reuse
+corrected/validation/preferences,emotwics,random_0,Completed,results/stage2_frequency_k10/emotwics/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,emotwics,category,Completed,results/stage2_frequency_k10/emotwics/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,emotwics,category_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,emotwics,intensity,Completed,results/stage2_frequency_k10/emotwics/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,emotwics,intensity_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,emotwics,joint,Completed,results/stage2_frequency_k10/emotwics/validation/preferences.jsonl,500,Reuse
+corrected/validation/preferences,emotwics,joint_oracle,Completed,results/stage2_frequency_k10/emotwics/validation/preferences.jsonl,500,Reuse
+corrected/test/generations,emotwics,none,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/generations,emotwics,random_0,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/generations,emotwics,category,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/generations,emotwics,category_oracle,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/generations,emotwics,intensity,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/generations,emotwics,intensity_oracle,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/generations,emotwics,joint,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/generations,emotwics,joint_oracle,Completed,results/stage2_frequency_k10/emotwics/test/generations.jsonl,200,Reuse
+corrected/test/judgments,emotwics,none,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/judgments,emotwics,random_0,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/judgments,emotwics,category,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/judgments,emotwics,category_oracle,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/judgments,emotwics,intensity,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/judgments,emotwics,intensity_oracle,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/judgments,emotwics,joint,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/judgments,emotwics,joint_oracle,Completed,results/stage2_frequency_k10/emotwics/test/judgments.jsonl,200,Reuse
+corrected/test/preferences,emotwics,random_0,Completed,results/stage2_frequency_k10/emotwics/test/preferences.jsonl,200,Reuse
+corrected/test/preferences,emotwics,category,Completed,results/stage2_frequency_k10/emotwics/test/preferences.jsonl,200,Reuse
+corrected/test/preferences,emotwics,category_oracle,Completed,results/stage2_frequency_k10/emotwics/test/preferences.jsonl,200,Reuse
+corrected/test/preferences,emotwics,intensity,Completed,results/stage2_frequency_k10/emotwics/test/preferences.jsonl,200,Reuse
+corrected/test/preferences,emotwics,intensity_oracle,Completed,results/stage2_frequency_k10/emotwics/test/preferences.jsonl,200,Reuse
+corrected/test/preferences,emotwics,joint,Completed,results/stage2_frequency_k10/emotwics/test/preferences.jsonl,200,Reuse
+corrected/test/preferences,emotwics,joint_oracle,Completed,results/stage2_frequency_k10/emotwics/test/preferences.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,none,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,random_0,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,category,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,category_oracle,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,intensity,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,intensity_oracle,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,joint,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+corrected/test/reference_metrics,emotwics,joint_oracle,Completed,results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl,200,Reuse
+capability,emotwics,none,Completed,results/document_stage2/emotwics/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,emotwics,category_8e54e6d0e2f2,Completed,results/document_stage2/emotwics/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,emotwics,intensity_2885b85d69ad,Completed,results/document_stage2/emotwics/capability/records.jsonl,12982,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+capability,emotwics,joint_3274de025f2b,Partial,results/document_stage2/emotwics/capability/records.jsonl,10421,"Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 8045}; new intensity routing is a different intervention"
+capability,emotwics,random_0_4572cf84e17e,Partial,results/document_stage2/emotwics/capability/records.jsonl,0,Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention
+capability,emotwics,random_1_e58a1cc74f11,Partial,results/document_stage2/emotwics/capability/records.jsonl,0,Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention
+capability,emotwics,random_2_5e17bee836f7,Partial,results/document_stage2/emotwics/capability/records.jsonl,0,Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention
+capability,emotwics,random_3_d3d7180c60e4,Partial,results/document_stage2/emotwics/capability/records.jsonl,0,Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention
+capability,emotwics,random_4_24f7e8816e29,Partial,results/document_stage2/emotwics/capability/records.jsonl,0,Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention
+corrected_evaluation,emotwics,bertscore_f1,Completed,results/stage2_frequency_k10/emotwics/test,1600,Reuse completed outputs; evaluate or infer only missing keys
+corrected_evaluation,emotwics,rougeL,Completed,results/stage2_frequency_k10/emotwics/test,1600,Reuse completed outputs; evaluate or infer only missing keys
+corrected_evaluation,emotwics,strategy_macro_f1,Completed,results/stage2_frequency_k10/emotwics/test,1600,Reuse completed outputs; evaluate or infer only missing keys
+corrected_evaluation,emotwics,oracle_SAE_steering,Completed,results/stage2_frequency_k10/emotwics/test,600,Reuse completed outputs; evaluate or infer only missing keys
+corrected_evaluation,emotwics,predicted_arousal_routing,Completed,results/stage2_frequency_k10/emotwics/test,400,Reuse completed outputs; evaluate or infer only missing keys

@@ -1,0 +1,19 @@
+{
+  "labels": [
+    "Apology",
+    "Cheerfulness",
+    "Empathy",
+    "Explanation",
+    "Gratitude",
+    "Help\\_offline",
+    "None",
+    "Other",
+    "Request\\_information"
+  ],
+  "C": 1.0,
+  "validation_macro_f1": 0.6131204322615734,
+  "train_response_count": 8433,
+  "validation_response_count": 2120,
+  "threshold": 0.5,
+  "limitation": "Classifier-based strategy alignment proxy, not verified human strategy annotation."
+}

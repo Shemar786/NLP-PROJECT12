@@ -1,0 +1,85 @@
+{
+  "manifest": "a8222980f0b6caf747da48d92c2667e7c854a76aedd008d997f4689278e5b8f0",
+  "sets": {
+    "category": {
+      "anger": [
+        12470,
+        12740,
+        2792,
+        10918,
+        1258,
+        3852,
+        2001,
+        3454,
+        4394,
+        4076
+      ],
+      "anxiety": [
+        1235,
+        7442,
+        16064,
+        13369,
+        13280,
+        74,
+        7540,
+        11232,
+        15960,
+        873
+      ],
+      "depression": [
+        11609,
+        4669,
+        5462,
+        5591,
+        11202,
+        15242,
+        7220,
+        1023,
+        15846,
+        5958
+      ],
+      "fear": [
+        15351,
+        10975,
+        16064,
+        11217,
+        13280,
+        7442,
+        1121,
+        5457,
+        1235,
+        2329
+      ],
+      "sadness": [
+        14136,
+        4880,
+        14388,
+        5623,
+        1411,
+        10001,
+        16115,
+        8218,
+        5307,
+        2460
+      ]
+    },
+    "dataset": "esconv",
+    "intensity": [],
+    "intensity_sign": [],
+    "k": 10,
+    "layer": 17,
+    "note": "Per-label feature count is capped at strict availability; no relaxed fallback. Saved CSVs may contain only the top 300 features.",
+    "pooling": "sae_max",
+    "strict": true,
+    "unavailable_categories": [
+      "disgust",
+      "shame"
+    ]
+  },
+  "source_files": {
+    "category_features.csv": "bdac0ee441ae93a2a3ac2174aaf027f03e561a8420ef5f7e4934aae7890e715b",
+    "intensity_features.csv": "16902e3a24742d02c7d1c94eaf48d64ed6bec89acbd3a4cc5431140864f0bcd7",
+    "summary.json": "0ba0d3a532ea20730785f826e224e08e48543fb24fcb95d5524bf200bf9899eb"
+  },
+  "version": 1
+}

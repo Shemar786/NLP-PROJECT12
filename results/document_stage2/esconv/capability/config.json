@@ -1,0 +1,218 @@
+{
+  "benchmarks": {
+    "arc_easy": {
+      "fingerprint": "b019ca21ba59e1f3",
+      "full_rows": 2376,
+      "repo": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "split": "test",
+      "subset": "ARC-Easy"
+    },
+    "hellaswag": {
+      "fingerprint": "71a62ba9d49be089",
+      "full_rows": 10042,
+      "repo": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "split": "validation",
+      "subset": null
+    },
+    "wikitext2": {
+      "fingerprint": "a46124b21ac53738",
+      "full_rows": 4358,
+      "repo": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "split": "test",
+      "subset": "wikitext-2-raw-v1"
+    }
+  },
+  "bootstrap": 2000,
+  "context": 1024,
+  "frozen_sha256": "a8719a106ea2e91157987ff2bb1a93c01d7c1e277a1ded7cc22d9031764f48ac",
+  "generation_sha256": "1f31411a177b3d2704b8cf59ec647c07e9652e659de7c7c4eb751328e7b17745",
+  "limit": 0,
+  "mc_normalization": "sum log likelihood and divide by continuation character count",
+  "ppl": "raw text joined by two newlines; no added BOS; sliding window, incremental KV; first corpus token unscored",
+  "profiles": [
+    {
+      "alpha": 0.0,
+      "coefficients": [],
+      "condition": "none",
+      "features": [],
+      "profile": "none"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 6,
+      "coefficients": [],
+      "condition": "category",
+      "features": [],
+      "no_effect": true,
+      "profile": "category_a683096011db",
+      "source_id": "1008"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 154,
+      "coefficients": [
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963
+      ],
+      "condition": "random_0",
+      "features": [
+        14829,
+        7378,
+        7384,
+        11776,
+        6964,
+        984,
+        5879,
+        12128,
+        13551,
+        13299
+      ],
+      "no_effect": false,
+      "profile": "random_0_a03a19169328",
+      "source_id": "1143"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 154,
+      "coefficients": [
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678,
+        1.5589210195675678
+      ],
+      "condition": "random_1",
+      "features": [
+        6151,
+        7279,
+        15255,
+        10910,
+        8559,
+        12586,
+        14204,
+        5431,
+        4827,
+        2308
+      ],
+      "no_effect": false,
+      "profile": "random_1_8c3ca029b2a2",
+      "source_id": "512"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 154,
+      "coefficients": [
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938,
+        1.0959202887284938
+      ],
+      "condition": "random_2",
+      "features": [
+        13553,
+        13943,
+        14313,
+        1423,
+        13590,
+        10097,
+        5447,
+        10268,
+        12007,
+        15127
+      ],
+      "no_effect": false,
+      "profile": "random_2_3ab81e2bb545",
+      "source_id": "303"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 154,
+      "coefficients": [
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334,
+        1.0358973662412334
+      ],
+      "condition": "random_3",
+      "features": [
+        2081,
+        7260,
+        1181,
+        12669,
+        1818,
+        3075,
+        7420,
+        14658,
+        14810,
+        15093
+      ],
+      "no_effect": false,
+      "profile": "random_3_b731c2437cd2",
+      "source_id": "114"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 154,
+      "coefficients": [
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055,
+        1.1464104687707055
+      ],
+      "condition": "random_4",
+      "features": [
+        231,
+        15510,
+        12840,
+        11439,
+        749,
+        12921,
+        1747,
+        13823,
+        2192,
+        9674
+      ],
+      "no_effect": false,
+      "profile": "random_4_7a42e3c6d635",
+      "source_id": "434"
+    }
+  ],
+  "seed": 42,
+  "stride": 512,
+  "version": 1,
+  "wiki_tokens": 0
+}

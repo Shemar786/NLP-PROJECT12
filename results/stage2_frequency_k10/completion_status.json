@@ -1,0 +1,2171 @@
+[
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "esconv",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "esconv",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "esconv",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "esconv",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "esconv",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "esconv",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/recognition.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/recognition.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/recognition.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "esconv",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/recognition.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "esconv",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/recognition.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "esconv",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/recognition.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "esconv",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/test/recognition.jsonl",
+    "n": 193,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/history_protocol",
+    "dataset": "esconv",
+    "condition": "all required conditions",
+    "status": "Partial",
+    "source": "results/stage2_frequency_k10/esconv/validation",
+    "n": 100,
+    "required_action": "100 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference"
+  },
+  {
+    "experiment": "test/history_protocol",
+    "dataset": "esconv",
+    "condition": "all required conditions",
+    "status": "Partial",
+    "source": "results/stage2_frequency_k10/esconv/test",
+    "n": 193,
+    "required_action": "193 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "esconv",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "esconv",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "esconv",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "esconv",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/generations.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "esconv",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/judgments.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "esconv",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/preferences.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "esconv",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "esconv",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "esconv",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test/reference_metrics.jsonl",
+    "n": 193,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "esconv",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "esconv",
+    "condition": "category_a683096011db",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "esconv",
+    "condition": "random_0_a03a19169328",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "esconv",
+    "condition": "random_1_8c3ca029b2a2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "esconv",
+    "condition": "random_2_3ab81e2bb545",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "esconv",
+    "condition": "random_3_b731c2437cd2",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "esconv",
+    "condition": "random_4_7a42e3c6d635",
+    "status": "Completed",
+    "source": "results/document_stage2/esconv/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "esconv",
+    "condition": "bertscore_f1",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test",
+    "n": 772,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "esconv",
+    "condition": "rougeL",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test",
+    "n": 772,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "esconv",
+    "condition": "strategy_macro_f1",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test",
+    "n": 772,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "esconv",
+    "condition": "oracle_SAE_steering",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/esconv/test",
+    "n": 193,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/generations",
+    "dataset": "emotwics",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/judgments",
+    "dataset": "emotwics",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 100,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/preferences",
+    "dataset": "emotwics",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/generations",
+    "dataset": "emotwics",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/judgments",
+    "dataset": "emotwics",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 1800,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "oracle_category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "oracle_joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/preferences",
+    "dataset": "emotwics",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "random_1",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "random_2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "random_3",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "test/recognition",
+    "dataset": "emotwics",
+    "condition": "random_4",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/test/recognition.jsonl",
+    "n": 200,
+    "required_action": "Reuse as legacy results; import only exact prompt/intervention matches into corrected protocol"
+  },
+  {
+    "experiment": "validation/history_protocol",
+    "dataset": "emotwics",
+    "condition": "all required conditions",
+    "status": "Partial",
+    "source": "results/stage2_frequency_k10/emotwics/validation",
+    "n": 100,
+    "required_action": "85 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference"
+  },
+  {
+    "experiment": "test/history_protocol",
+    "dataset": "emotwics",
+    "condition": "all required conditions",
+    "status": "Partial",
+    "source": "results/stage2_frequency_k10/emotwics/test",
+    "n": 200,
+    "required_action": "165 exact vanilla prompt matches reusable; other histories require new inference; 0 excluded total without next reference"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 100,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "intensity_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/generations",
+    "dataset": "emotwics",
+    "condition": "joint_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/generations.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 100,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "intensity_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/judgments",
+    "dataset": "emotwics",
+    "condition": "joint_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/judgments.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "emotwics",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "emotwics",
+    "condition": "intensity_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/validation/preferences",
+    "dataset": "emotwics",
+    "condition": "joint_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/validation/preferences.jsonl",
+    "n": 500,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "intensity_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/generations",
+    "dataset": "emotwics",
+    "condition": "joint_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/generations.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "intensity_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/judgments",
+    "dataset": "emotwics",
+    "condition": "joint_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/judgments.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "emotwics",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "emotwics",
+    "condition": "intensity_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/preferences",
+    "dataset": "emotwics",
+    "condition": "joint_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/preferences.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "random_0",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "category",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "category_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "intensity",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "intensity_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "joint",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "corrected/test/reference_metrics",
+    "dataset": "emotwics",
+    "condition": "joint_oracle",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test/reference_metrics.jsonl",
+    "n": 200,
+    "required_action": "Reuse"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "none",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "category_8e54e6d0e2f2",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "intensity_2885b85d69ad",
+    "status": "Completed",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 12982,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 10042, 'wikitext2': 564}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "joint_3274de025f2b",
+    "status": "Partial",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 10421,
+    "required_action": "Reuse saved benchmark predictions; counts={'arc_easy': 2376, 'hellaswag': 8045}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "random_0_4572cf84e17e",
+    "status": "Partial",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 0,
+    "required_action": "Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "random_1_e58a1cc74f11",
+    "status": "Partial",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 0,
+    "required_action": "Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "random_2_5e17bee836f7",
+    "status": "Partial",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 0,
+    "required_action": "Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "random_3_d3d7180c60e4",
+    "status": "Partial",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 0,
+    "required_action": "Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "capability",
+    "dataset": "emotwics",
+    "condition": "random_4_24f7e8816e29",
+    "status": "Partial",
+    "source": "results/document_stage2/emotwics/capability/records.jsonl",
+    "n": 0,
+    "required_action": "Reuse saved benchmark predictions; counts={}; new intensity routing is a different intervention"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "emotwics",
+    "condition": "bertscore_f1",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test",
+    "n": 1600,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "emotwics",
+    "condition": "rougeL",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test",
+    "n": 1600,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "emotwics",
+    "condition": "strategy_macro_f1",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test",
+    "n": 1600,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "emotwics",
+    "condition": "oracle_SAE_steering",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test",
+    "n": 600,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  },
+  {
+    "experiment": "corrected_evaluation",
+    "dataset": "emotwics",
+    "condition": "predicted_arousal_routing",
+    "status": "Completed",
+    "source": "results/stage2_frequency_k10/emotwics/test",
+    "n": 400,
+    "required_action": "Reuse completed outputs; evaluate or infer only missing keys"
+  }
+]

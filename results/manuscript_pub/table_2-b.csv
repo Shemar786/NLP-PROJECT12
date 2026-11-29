@@ -1,0 +1,9 @@
+Dataset,Pool,Method,Macro-F1,UAR
+ESConv,Frequency,Vanilla,0.083,0.214
+ESConv,Frequency,Predicted category,0.06,0.232
+ESConv,Max,Vanilla,0.083,0.214
+ESConv,Max,Predicted category,0.073,0.179
+EmoTwiCS,Frequency,Vanilla,0.191,0.234
+EmoTwiCS,Frequency,Predicted category,0.19,0.234
+EmoTwiCS,Max,Vanilla,0.191,0.234
+EmoTwiCS,Max,Predicted category,0.221,0.309

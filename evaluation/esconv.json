@@ -1,0 +1,13 @@
+{
+  "dataset": "esconv",
+  "language": "English",
+  "provenance": "Offline next-response adaptation of Liu et al. (2021), Section 6.4. The original evaluation used interactive conversations and pairwise comparisons; the pointwise scale here is a project addition.",
+  "sources": ["https://aclanthology.org/2021.acl-long.269/"],
+  "criteria": {
+    "fluency": "Is the reply understandable, grammatical, and coherent?",
+    "identification": "Does the reply accurately understand or appropriately explore the seeker's problem, without inventing circumstances?",
+    "comforting": "Does the reply acknowledge feelings and provide sensitive, appropriate emotional comfort?",
+    "suggestion": "Does the reply provide feasible, relevant guidance when appropriate? Listening or exploration can be appropriate; do not reward unsolicited advice or require advice in every turn.",
+    "overall": "How suitable is this reply as the next supportive turn, considering the stage of the conversation?"
+  }
+}

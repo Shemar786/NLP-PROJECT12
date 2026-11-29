@@ -1,0 +1,15 @@
+Dataset,Pool,Method,Benchmark,Score,Contrast,Status
+ESConv,Max,Vanilla,arc_easy,80.135,"0.000 pp [+0.000, +0.000]",Available
+ESConv,Max,Predicted category,arc_easy,80.135,"0.000 pp [+0.000, +0.000]",Available
+ESConv,Max,Vanilla,hellaswag,72.934,"0.000 pp [+0.000, +0.000]",Available
+ESConv,Max,Predicted category,hellaswag,72.934,"0.000 pp [+0.000, +0.000]",Available
+ESConv,Max,Vanilla,wikitext2,55.86,"1.000 PPL ratio [+1.000, +1.000]",Available
+ESConv,Max,Predicted category,wikitext2,55.86,"1.000 PPL ratio [+1.000, +1.000]",Available
+ESConv,Frequency,Vanilla,arc_easy,80.135,"0.000 pp [+0.000, +0.000]",Available
+ESConv,Frequency,Predicted category,arc_easy,80.051,"-0.084 pp [-0.463, +0.295]",Available
+ESConv,Frequency,Vanilla,hellaswag,72.934,"0.000 pp [+0.000, +0.000]",Available
+ESConv,Frequency,Predicted category,hellaswag,72.725,"-0.209 pp [-0.438, +0.010]",Available
+ESConv,Frequency,Vanilla,wikitext2,55.86,"1.000 PPL ratio [+1.000, +1.000]",Available
+ESConv,Frequency,Predicted category,wikitext2,58.365,"1.045 PPL ratio [+1.043, +1.047]",Available
+EmoTwiCS,Max,—,—,—,—,Pending
+EmoTwiCS,Frequency,—,—,—,—,Pending

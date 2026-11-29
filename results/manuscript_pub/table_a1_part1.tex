@@ -1,0 +1,35 @@
+\begin{table*}
+\caption{Absolute response-quality means and paired 95\% intervals versus Vanilla across steering conditions. EmoTwiCS steering uses $\alpha$=+2. Vanilla uses zero.}
+\label{tab:table_a1_part1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrlrrrl}
+\toprule
+Dataset & Pool & Method & $\alpha$ & Criterion & N & Vanilla & Steered & $\Delta$ [95\% CI] \\
+\midrule
+ESConv & Max & Vanilla & 0.000 & Empathy & 193 & 2.565 & 2.565 & +0.000 [+0.000, +0.000] \\
+ESConv & Max & Vanilla & 0.000 & Appropriateness & 193 & 3.202 & 3.202 & +0.000 [+0.000, +0.000] \\
+ESConv & Max & Vanilla & 0.000 & Helpfulness & 193 & 2.658 & 2.658 & +0.000 [+0.000, +0.000] \\
+ESConv & Max & Random control & 1.000 & Empathy & 193 & 2.565 & 2.585 & +0.021 [-0.036, +0.078] \\
+ESConv & Max & Random control & 1.000 & Appropriateness & 193 & 3.202 & 3.244 & +0.041 [-0.031, +0.114] \\
+ESConv & Max & Random control & 1.000 & Helpfulness & 193 & 2.658 & 2.689 & +0.031 [-0.047, +0.109] \\
+ESConv & Max & Predicted category & 1.000 & Empathy & 193 & 2.565 & 2.565 & +0.000 [-0.083, +0.078] \\
+ESConv & Max & Predicted category & 1.000 & Appropriateness & 193 & 3.202 & 3.218 & +0.016 [-0.057, +0.083] \\
+ESConv & Max & Predicted category & 1.000 & Helpfulness & 193 & 2.658 & 2.648 & -0.010 [-0.093, +0.067] \\
+ESConv & Max & Oracle category & 2.000 & Empathy & 193 & 2.565 & 2.762 & +0.197 [+0.104, +0.285] \\
+ESConv & Max & Oracle category & 2.000 & Appropriateness & 193 & 3.202 & 3.301 & +0.098 [+0.000, +0.197] \\
+ESConv & Max & Oracle category & 2.000 & Helpfulness & 193 & 2.658 & 2.772 & +0.114 [+0.021, +0.212] \\
+ESConv & Frequency & Vanilla & 0.000 & Empathy & 193 & 2.565 & 2.565 & +0.000 [+0.000, +0.000] \\
+ESConv & Frequency & Vanilla & 0.000 & Appropriateness & 193 & 3.202 & 3.202 & +0.000 [+0.000, +0.000] \\
+ESConv & Frequency & Vanilla & 0.000 & Helpfulness & 193 & 2.658 & 2.658 & +0.000 [+0.000, +0.000] \\
+ESConv & Frequency & Random control & 2.000 & Empathy & 193 & 2.565 & 2.736 & +0.171 [+0.067, +0.275] \\
+ESConv & Frequency & Random control & 2.000 & Appropriateness & 193 & 3.202 & 3.295 & +0.093 [-0.010, +0.202] \\
+ESConv & Frequency & Random control & 2.000 & Helpfulness & 193 & 2.658 & 2.767 & +0.109 [-0.010, +0.223] \\
+ESConv & Frequency & Predicted category & 2.000 & Empathy & 193 & 2.565 & 2.736 & +0.171 [+0.067, +0.280] \\
+ESConv & Frequency & Predicted category & 2.000 & Appropriateness & 193 & 3.202 & 3.254 & +0.052 [-0.062, +0.161] \\
+ESConv & Frequency & Predicted category & 2.000 & Helpfulness & 193 & 2.658 & 2.762 & +0.104 [-0.005, +0.223] \\
+ESConv & Frequency & Oracle category & 2.000 & Empathy & 193 & 2.565 & 2.808 & +0.244 [+0.119, +0.358] \\
+ESConv & Frequency & Oracle category & 2.000 & Appropriateness & 193 & 3.202 & 3.358 & +0.155 [+0.026, +0.285] \\
+ESConv & Frequency & Oracle category & 2.000 & Helpfulness & 193 & 2.658 & 2.865 & +0.207 [+0.083, +0.326] \\
+\bottomrule
+\end{tabular}}
+\end{table*}

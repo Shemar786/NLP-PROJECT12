@@ -61,3 +61,15 @@ When the licensed Gemma base files are available locally, use both restored dire
 ```
 
 The restoration utility also supports ordered multipart assets for larger model files. It checks the combined digest before placing a complete file at its destination.
+
+## Qualitative response evaluation
+
+Dataset-specific response rubrics, blinded human-rating sheets, and paired summaries for ESConv and EmoTwiCS are available through `evaluate_responses.py`. See [evaluation/README.md](evaluation/README.md) for commands, input format, paper references, and the distinction between published ESConv criteria and the project-adapted EmoTwiCS rubric.
+
+The document-aligned, two-dataset Stage 2 runner is documented in [STAGE2_EXPERIMENTS.md](STAGE2_EXPERIMENTS.md), including validation/test commands, strict feature availability, intensity analysis, recognition, ablations, and optional human evaluation. It writes to `results/document_stage2` separately from the older ESConv final protocol.
+
+General capability diagnostics for frozen steering use ARC-Easy/HellaSwag accuracy and WikiText-2 perplexity. See [evaluation/CAPABILITY.md](evaluation/CAPABILITY.md) for running the benchmarks separately or through the full experiment runner.
+
+The latest requirements (true oracle steering, predicted/oracle arousal routing, dialogue-history references, BERTScore/ROUGE-L/strategy alignment, and batched capability scoring) use the default **reuse-first corrected runner**. See [STAGE2_REMAINING.md](STAGE2_REMAINING.md) for the audited completion table and exact remaining-only commands. Old experiment roots and numerical results are preserved.
+
+For the corrected Stage 2 results, open [stage2_analysis.ipynb](stage2_analysis.ipynb). It reads saved response/reference/pairwise/arousal/capability results, plots paired confidence intervals and oracle contrasts, and includes a separately labeled emotion-recognition section. Corrected recognition is preferred when available; existing legacy recognition is not relabeled as the corrected protocol. The earlier `steering_analysis.ipynb` is preserved.

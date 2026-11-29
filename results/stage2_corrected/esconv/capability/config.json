@@ -1,0 +1,90 @@
+{
+  "benchmarks": {
+    "arc_easy": {
+      "fingerprint": "b019ca21ba59e1f3",
+      "full_rows": 2376,
+      "repo": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "split": "test",
+      "subset": "ARC-Easy"
+    },
+    "hellaswag": {
+      "fingerprint": "71a62ba9d49be089",
+      "full_rows": 10042,
+      "repo": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "split": "validation",
+      "subset": null
+    },
+    "wikitext2": {
+      "fingerprint": "a46124b21ac53738",
+      "full_rows": 4358,
+      "repo": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "split": "test",
+      "subset": "wikitext-2-raw-v1"
+    }
+  },
+  "bootstrap": 1000,
+  "context": 1024,
+  "frozen_sha256": "df610318218c1b846d87c078e87450c4dee5adcbe0253b73f80d1e73fa90b705",
+  "generation_sha256": "0491470f6e8ffe4e44b1279b864eba6a66a8d3ed07b87d1fad73bdd8180d3bcb",
+  "limit": 0,
+  "mc_normalization": "sum log likelihood and divide by continuation character count",
+  "ppl": "raw text joined by two newlines; no added BOS; sliding window, incremental KV; first corpus token unscored",
+  "profiles": [
+    {
+      "alpha": 0.0,
+      "coefficients": [],
+      "condition": "none",
+      "features": [],
+      "profile": "none"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 6,
+      "coefficients": [],
+      "condition": "category",
+      "features": [],
+      "no_effect": true,
+      "profile": "category_a683096011db",
+      "source_id": "1008"
+    },
+    {
+      "alpha": 1.0,
+      "available_unique_profiles": 154,
+      "coefficients": [
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963,
+        1.0687489943005963
+      ],
+      "condition": "random_0",
+      "features": [
+        14829,
+        7378,
+        7384,
+        11776,
+        6964,
+        984,
+        5879,
+        12128,
+        13551,
+        13299
+      ],
+      "no_effect": false,
+      "profile": "random_0_a03a19169328",
+      "source_id": "1143"
+    }
+  ],
+  "seed": 42,
+  "stride": 512,
+  "version": 1,
+  "wiki_tokens": 0
+}

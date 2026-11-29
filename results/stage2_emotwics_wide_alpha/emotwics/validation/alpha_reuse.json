@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "generations.jsonl": "00be343bdd1c8f3ddd2f0bd217627ee2b81731a067cf9b7cca105234a8d7a77c",
+    "judgments.jsonl": "634ef7010fead32bc86843e9d2854e338743530417d86ec07bc8f96336f8e7fd",
+    "preferences.jsonl": "2372cf062801711376b5a0ca5df1e9474ec2d7d44750bd35b6c46e1b6f72607a"
+  },
+  "source": "/data/hyojin/NLP-PROJECT12/results/stage2_corrected/emotwics/validation"
+}

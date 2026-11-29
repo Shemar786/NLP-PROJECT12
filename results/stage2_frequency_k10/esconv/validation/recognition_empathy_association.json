@@ -1,0 +1,71 @@
+{
+  "table": [
+    {
+      "condition": "category",
+      "alpha": -2.0,
+      "n": 100,
+      "spearman": 0.002805442586163936
+    },
+    {
+      "condition": "category",
+      "alpha": -1.0,
+      "n": 100,
+      "spearman": 0.002805442586163936
+    },
+    {
+      "condition": "category",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "n": 100,
+      "spearman": -0.04167563252271626
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "n": 100,
+      "spearman": 0.0333711021827504
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": -2.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": -1.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 0.0,
+      "n": 100,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "n": 100,
+      "spearman": -0.12201862999880687
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "n": 100,
+      "spearman": 0.1114060513653535
+    }
+  ],
+  "note": "Exploratory per-condition associations, not causal mediation."
+}

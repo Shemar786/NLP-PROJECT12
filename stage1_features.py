@@ -11,6 +11,7 @@ shuffled-label control) and top-activating training contexts are written alongsi
 import os
 os.environ.setdefault('OMP_NUM_THREADS','4')
 import argparse,csv,json
+from pathlib import Path
 import numpy as np
 from scipy.stats import norm,t as student_t
 from emotion_common import (aligned,load_manifest,load_features,stage1_dir,STAGE1,write_json,dense,active_columns,auroc_columns,
@@ -97,7 +98,11 @@ def main(args):
     if layer is None:raise ValueError('No selected layer; run scripts/stage1_select_layers.sh or pass --layer')
     ds=aligned(args.dataset,manifest);X=load_features(args.dataset,layer,pooling);train,validation,_=ds.split_indices()
     cols=active_columns(X,train,args.min_frequency);A=dense(X[train],cols);V=dense(X[validation],cols)
-    out=stage1_dir(args.dataset)/f'features_layer{layer}';out.mkdir(exist_ok=True)
+    name = f'features_layer{layer}'
+    if pooling == 'sae_frequency':
+        name += '_frequency'
+    out = args.output or stage1_dir(args.dataset) / name
+    out.mkdir(parents=True, exist_ok=True)
     print(f'{args.dataset} layer {layer} {pooling}: {len(cols)} active features',flush=True)
     cat=category_analysis(ds,A,V,train,validation,cols);inten=intensity_analysis(ds,X,train,validation,cols,args)
     labels=list(cat)
@@ -131,9 +136,9 @@ def main(args):
         auc=auroc_columns(A,ds.Y[train,k][perm]==1);sets['shuffled_category'][l]=[int(cols[j]) for j in np.argsort(-auc)[:args.k]]
     write_json(out/'feature_sets.json',sets)
     # Top-activating training contexts for every steering feature (inspect before naming features).
-    Xmax=load_features(args.dataset,layer,'sae_max');examples={}
+    examples={}
     for f in sorted({j for v in [*sets['category'].values(),sets['intensity_pos'],sets['intensity_neg']] for j in v}):
-        act=dense(Xmax[train],[f]).ravel();top=np.argsort(-act)[:args.examples]
+        act=dense(X[train],[f]).ravel();top=np.argsort(-act)[:args.examples]
         examples[str(f)]=[{'id':str(ds.ids[train[i]]),'activation':float(act[i]),'labels':[l for k,l in enumerate(ds.labels) if ds.Y[train[i],k]],'intensity':float(ds.intensity[train[i]]),'text':ds.texts[train[i]][:400]} for i in top if act[i]>0]
     write_json(out/'feature_examples.json',examples)
     summary={'dataset':args.dataset,'layer':int(layer),'pooling':pooling,'active_features':int(len(cols)),'type_counts':{t:int((kind==t).sum()) for t in ['intensity','category','both','none']},
@@ -148,6 +153,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--dataset',choices=['esconv','emotwics'],required=True)
     p.add_argument('--layer',type=int,help='default: selected layer in results/stage1/layer_selection.json')
+    p.add_argument('--output', type=Path, help='Override the feature discovery output directory')
     p.add_argument('--pooling',choices=['sae_mean','sae_max','sae_frequency','sae_last'])
     p.add_argument('--k',type=int,default=8,help='features per steering set')
     p.add_argument('--permutations',type=int,default=1000);p.add_argument('--seed',type=int,default=42)

@@ -1,0 +1,51 @@
+{
+  "alpha": {
+    "category": 0.0,
+    "intensity": 0.0,
+    "joint": 0.0,
+    "none": 0.0,
+    "oracle_category": 0.0,
+    "oracle_joint": 0.0,
+    "random": 0.0
+  },
+  "contract": {
+    "alphas": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "conditions": [
+      "none",
+      "category",
+      "random",
+      "oracle_category",
+      "oracle_joint",
+      "intensity",
+      "joint"
+    ],
+    "dataset": "emotwics",
+    "header": "Schrijf \u00e9\u00e9n passend, behulpzaam antwoord in het Nederlands als klantenservicemedewerker. Verzin geen bedrijfsbeleid of toezeggingen.\n",
+    "max_new_tokens": 80,
+    "options": {
+      "dtype": "float16",
+      "model_dir": null,
+      "sae_dir": null,
+      "target_l0": 75
+    },
+    "preparation": "b0f34daaa0bceab72e22a9fc0180cbbd447cf3fdf5e43dd0fdb043185ac9efa3",
+    "random_sets": 5,
+    "seed": 42,
+    "sets": "b09528576929251aa9d18f35174e0bbc301c934ee6c7d4f66fdb6df30eaf0fd7",
+    "version": 1
+  },
+  "selection": "validation mean of empathy, appropriateness, helpfulness, overall_quality; ties smaller absolute alpha",
+  "validation_files": {
+    "generations.jsonl": "8ce185f06bee5a86fa705bbb9c8d7166ef0642f8964d8df5cfdfc3318ae914e4",
+    "judge_config.json": "1afdb386a49323fc1cfaba47ee940c7245dd1c7772052c283fc5a28bc06cba0b",
+    "judgments.jsonl": "dec8a5972d5198a30446965124c26078ee38c1883acda24a1998bc1eae49f544",
+    "model.json": "a4f96baab46b7b901b897d86b5e25b6d08faf7bfbe49fa672e61371a3bb10d92",
+    "protocol.json": "82b72184bfec576be2a9435d0b97a7fc248e65b30021f8e32aa5db0088052f6a"
+  }
+}

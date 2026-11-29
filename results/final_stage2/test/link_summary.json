@@ -1,0 +1,727 @@
+{
+  "conditions": {
+    "category_predicted": {
+      "n": 193,
+      "effects": {
+        "delta_correct": {
+          "n": 193,
+          "difference": 0.010362694300518135,
+          "ci95": [
+            -0.015544041450777202,
+            0.03626943005181347
+          ],
+          "p_permutation": 0.6870625874825035
+        },
+        "delta_gold_probability": {
+          "n": 193,
+          "difference": 0.007424436395260061,
+          "ci95": [
+            0.0025237516251016886,
+            0.012461861377637756
+          ],
+          "p_permutation": 0.002599480103979204
+        },
+        "delta_intensity_absolute_error": {
+          "n": 193,
+          "difference": 0.02072538860103627,
+          "ci95": [
+            0.0,
+            0.06217616580310881
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_empathy": {
+          "n": 193,
+          "difference": 0.05699481865284974,
+          "ci95": [
+            -0.010362694300518135,
+            0.12435233160621761
+          ],
+          "p_permutation": 0.1299740051989602
+        },
+        "delta_appropriateness": {
+          "n": 193,
+          "difference": 0.04145077720207254,
+          "ci95": [
+            -0.010362694300518135,
+            0.09844559585492228
+          ],
+          "p_permutation": 0.21375724855028994
+        },
+        "delta_helpfulness": {
+          "n": 193,
+          "difference": -0.010362694300518135,
+          "ci95": [
+            -0.07772020725388601,
+            0.05699481865284974
+          ],
+          "p_permutation": 0.8742251549690062
+        },
+        "delta_coherence": {
+          "n": 193,
+          "difference": 0.015544041450777202,
+          "ci95": [
+            0.0,
+            0.04145077720207254
+          ],
+          "p_permutation": 0.510497900419916
+        },
+        "delta_words": {
+          "n": 193,
+          "difference": 0.6269430051813472,
+          "ci95": [
+            -0.6996113989637306,
+            1.9327720207253867
+          ],
+          "p_permutation": 0.3567286542691462
+        }
+      },
+      "recognition_empathy_association": {
+        "n": 193,
+        "spearman": 0.13090794990359328,
+        "ci95": [
+          -0.01442859186179714,
+          0.2685324929334849
+        ]
+      },
+      "by_recognition_change": {
+        "-1": {
+          "n": 2,
+          "mean_empathy_change": 1.0
+        },
+        "0": {
+          "n": 187,
+          "mean_empathy_change": 0.0374331550802139
+        },
+        "1": {
+          "n": 4,
+          "mean_empathy_change": 0.5
+        }
+      }
+    },
+    "shuffled_label": {
+      "n": 193,
+      "effects": {
+        "delta_correct": {
+          "n": 193,
+          "difference": 0.0051813471502590676,
+          "ci95": [
+            0.0,
+            0.015544041450777202
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_gold_probability": {
+          "n": 193,
+          "difference": -0.00197039905137947,
+          "ci95": [
+            -0.006992351249550245,
+            0.003508329388562692
+          ],
+          "p_permutation": 0.46630673865226957
+        },
+        "delta_intensity_absolute_error": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_empathy": {
+          "n": 193,
+          "difference": 0.046632124352331605,
+          "ci95": [
+            -0.015544041450777202,
+            0.10880829015544041
+          ],
+          "p_permutation": 0.1809638072385523
+        },
+        "delta_appropriateness": {
+          "n": 193,
+          "difference": 0.05181347150259067,
+          "ci95": [
+            0.015544041450777202,
+            0.09326424870466321
+          ],
+          "p_permutation": 0.022795440911817635
+        },
+        "delta_helpfulness": {
+          "n": 193,
+          "difference": 0.0051813471502590676,
+          "ci95": [
+            -0.05181347150259067,
+            0.06217616580310881
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_coherence": {
+          "n": 193,
+          "difference": 0.010362694300518135,
+          "ci95": [
+            0.0,
+            0.025906735751295335
+          ],
+          "p_permutation": 0.510497900419916
+        },
+        "delta_words": {
+          "n": 193,
+          "difference": -0.9896373056994818,
+          "ci95": [
+            -2.139896373056995,
+            0.16580310880829016
+          ],
+          "p_permutation": 0.09098180363927215
+        }
+      },
+      "recognition_empathy_association": {
+        "n": 193,
+        "spearman": 0.05042583886550339,
+        "ci95": [
+          -0.10145816032667822,
+          0.20271981691794558
+        ]
+      },
+      "by_recognition_change": {
+        "-1": {
+          "n": 0,
+          "mean_empathy_change": null
+        },
+        "0": {
+          "n": 192,
+          "mean_empathy_change": 0.041666666666666664
+        },
+        "1": {
+          "n": 1,
+          "mean_empathy_change": 1.0
+        }
+      }
+    },
+    "random_0": {
+      "n": 193,
+      "effects": {
+        "delta_correct": {
+          "n": 193,
+          "difference": -0.0051813471502590676,
+          "ci95": [
+            -0.015544041450777202,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_gold_probability": {
+          "n": 193,
+          "difference": 0.000528607332982132,
+          "ci95": [
+            -0.0018578986035370372,
+            0.0029991324726311806
+          ],
+          "p_permutation": 0.6724655068986203
+        },
+        "delta_intensity_absolute_error": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_empathy": {
+          "n": 193,
+          "difference": 0.02072538860103627,
+          "ci95": [
+            -0.03626943005181347,
+            0.08290155440414508
+          ],
+          "p_permutation": 0.6154769046190762
+        },
+        "delta_appropriateness": {
+          "n": 193,
+          "difference": 0.025906735751295335,
+          "ci95": [
+            -0.02072538860103627,
+            0.08290155440414508
+          ],
+          "p_permutation": 0.4641071785642871
+        },
+        "delta_helpfulness": {
+          "n": 193,
+          "difference": -0.03626943005181347,
+          "ci95": [
+            -0.09339378238341964,
+            0.025906735751295335
+          ],
+          "p_permutation": 0.32113577284543093
+        },
+        "delta_coherence": {
+          "n": 193,
+          "difference": 0.015544041450777202,
+          "ci95": [
+            0.0,
+            0.04145077720207254
+          ],
+          "p_permutation": 0.510497900419916
+        },
+        "delta_words": {
+          "n": 193,
+          "difference": -0.7305699481865285,
+          "ci95": [
+            -2.1295336787564767,
+            0.6167098445595836
+          ],
+          "p_permutation": 0.3011397720455909
+        }
+      },
+      "recognition_empathy_association": {
+        "n": 193,
+        "spearman": 0.06224133677847919,
+        "ci95": [
+          -0.083462840855124,
+          0.20355043241301649
+        ]
+      },
+      "by_recognition_change": {
+        "-1": {
+          "n": 1,
+          "mean_empathy_change": 0.0
+        },
+        "0": {
+          "n": 192,
+          "mean_empathy_change": 0.020833333333333332
+        },
+        "1": {
+          "n": 0,
+          "mean_empathy_change": null
+        }
+      }
+    },
+    "random_1": {
+      "n": 193,
+      "effects": {
+        "delta_correct": {
+          "n": 193,
+          "difference": -0.0051813471502590676,
+          "ci95": [
+            -0.025906735751295335,
+            0.010362694300518135
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_gold_probability": {
+          "n": 193,
+          "difference": 0.0008275339718426234,
+          "ci95": [
+            -0.0020779710802857725,
+            0.003669435258375647
+          ],
+          "p_permutation": 0.5754849030193961
+        },
+        "delta_intensity_absolute_error": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_empathy": {
+          "n": 193,
+          "difference": -0.02072538860103627,
+          "ci95": [
+            -0.07253886010362694,
+            0.031088082901554404
+          ],
+          "p_permutation": 0.5734853029394121
+        },
+        "delta_appropriateness": {
+          "n": 193,
+          "difference": 0.0051813471502590676,
+          "ci95": [
+            -0.025906735751295335,
+            0.03626943005181347
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_helpfulness": {
+          "n": 193,
+          "difference": -0.015544041450777202,
+          "ci95": [
+            -0.07253886010362694,
+            0.04145077720207254
+          ],
+          "p_permutation": 0.7286542691461708
+        },
+        "delta_coherence": {
+          "n": 193,
+          "difference": 0.010362694300518135,
+          "ci95": [
+            0.0,
+            0.025906735751295335
+          ],
+          "p_permutation": 0.510497900419916
+        },
+        "delta_words": {
+          "n": 193,
+          "difference": -0.19170984455958548,
+          "ci95": [
+            -1.4612694300518134,
+            1.0932642487046633
+          ],
+          "p_permutation": 0.7776444711057788
+        }
+      },
+      "recognition_empathy_association": {
+        "n": 193,
+        "spearman": 0.08457812323939375,
+        "ci95": [
+          -0.07336567686074172,
+          0.23490643364808367
+        ]
+      },
+      "by_recognition_change": {
+        "-1": {
+          "n": 2,
+          "mean_empathy_change": 0.0
+        },
+        "0": {
+          "n": 190,
+          "mean_empathy_change": -0.021052631578947368
+        },
+        "1": {
+          "n": 1,
+          "mean_empathy_change": 0.0
+        }
+      }
+    },
+    "random_2": {
+      "n": 193,
+      "effects": {
+        "delta_correct": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_gold_probability": {
+          "n": 193,
+          "difference": 0.0024185794304691097,
+          "ci95": [
+            -0.0007664706200801282,
+            0.005525123751192987
+          ],
+          "p_permutation": 0.1401719656068786
+        },
+        "delta_intensity_absolute_error": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_empathy": {
+          "n": 193,
+          "difference": 0.05699481865284974,
+          "ci95": [
+            0.0051813471502590676,
+            0.10893782383419501
+          ],
+          "p_permutation": 0.05798840231953609
+        },
+        "delta_appropriateness": {
+          "n": 193,
+          "difference": 0.02072538860103627,
+          "ci95": [
+            -0.015544041450777202,
+            0.05699481865284974
+          ],
+          "p_permutation": 0.381123775244951
+        },
+        "delta_helpfulness": {
+          "n": 193,
+          "difference": 0.015544041450777202,
+          "ci95": [
+            -0.046632124352331605,
+            0.07772020725388601
+          ],
+          "p_permutation": 0.760247950409918
+        },
+        "delta_coherence": {
+          "n": 193,
+          "difference": 0.0051813471502590676,
+          "ci95": [
+            0.0,
+            0.015544041450777202
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_words": {
+          "n": 193,
+          "difference": 0.21761658031088082,
+          "ci95": [
+            -1.1038860103626942,
+            1.611658031088079
+          ],
+          "p_permutation": 0.7574485102979404
+        }
+      },
+      "recognition_empathy_association": {
+        "n": 193,
+        "spearman": 0.11721861162979211,
+        "ci95": [
+          -0.026692737417145573,
+          0.25492862540971617
+        ]
+      },
+      "by_recognition_change": {
+        "-1": {
+          "n": 0,
+          "mean_empathy_change": null
+        },
+        "0": {
+          "n": 193,
+          "mean_empathy_change": 0.05699481865284974
+        },
+        "1": {
+          "n": 0,
+          "mean_empathy_change": null
+        }
+      }
+    },
+    "random_3": {
+      "n": 193,
+      "effects": {
+        "delta_correct": {
+          "n": 193,
+          "difference": 0.010362694300518135,
+          "ci95": [
+            0.0,
+            0.025906735751295335
+          ],
+          "p_permutation": 0.49870025994801037
+        },
+        "delta_gold_probability": {
+          "n": 193,
+          "difference": -0.0005336035562087822,
+          "ci95": [
+            -0.003145588626370313,
+            0.002075564287811133
+          ],
+          "p_permutation": 0.6966606678664267
+        },
+        "delta_intensity_absolute_error": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_empathy": {
+          "n": 193,
+          "difference": 0.015544041450777202,
+          "ci95": [
+            -0.03626943005181347,
+            0.06735751295336788
+          ],
+          "p_permutation": 0.7060587882423516
+        },
+        "delta_appropriateness": {
+          "n": 193,
+          "difference": 0.015544041450777202,
+          "ci95": [
+            -0.025906735751295335,
+            0.0623056994818634
+          ],
+          "p_permutation": 0.6886622675464907
+        },
+        "delta_helpfulness": {
+          "n": 193,
+          "difference": -0.02072538860103627,
+          "ci95": [
+            -0.07772020725388601,
+            0.03626943005181347
+          ],
+          "p_permutation": 0.5932813437312537
+        },
+        "delta_coherence": {
+          "n": 193,
+          "difference": 0.015544041450777202,
+          "ci95": [
+            0.0,
+            0.04145077720207254
+          ],
+          "p_permutation": 0.510497900419916
+        },
+        "delta_words": {
+          "n": 193,
+          "difference": -0.09326424870466321,
+          "ci95": [
+            -1.5544041450777202,
+            1.3937823834196892
+          ],
+          "p_permutation": 0.9062187562487503
+        }
+      },
+      "recognition_empathy_association": {
+        "n": 193,
+        "spearman": -0.035228386820723094,
+        "ci95": [
+          -0.19261436897726228,
+          0.13877180271355177
+        ]
+      },
+      "by_recognition_change": {
+        "-1": {
+          "n": 0,
+          "mean_empathy_change": null
+        },
+        "0": {
+          "n": 191,
+          "mean_empathy_change": 0.015706806282722512
+        },
+        "1": {
+          "n": 2,
+          "mean_empathy_change": 0.0
+        }
+      }
+    },
+    "random_4": {
+      "n": 193,
+      "effects": {
+        "delta_correct": {
+          "n": 193,
+          "difference": 0.0051813471502590676,
+          "ci95": [
+            -0.010362694300518135,
+            0.025906735751295335
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_gold_probability": {
+          "n": 193,
+          "difference": 0.0011696286650728829,
+          "ci95": [
+            -0.0015656480717398677,
+            0.003799654288587306
+          ],
+          "p_permutation": 0.3987202559488102
+        },
+        "delta_intensity_absolute_error": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_empathy": {
+          "n": 193,
+          "difference": 0.02072538860103627,
+          "ci95": [
+            -0.03626943005181347,
+            0.07772020725388601
+          ],
+          "p_permutation": 0.5796840631873625
+        },
+        "delta_appropriateness": {
+          "n": 193,
+          "difference": 0.0,
+          "ci95": [
+            -0.03626943005181347,
+            0.03626943005181347
+          ],
+          "p_permutation": 1.0
+        },
+        "delta_helpfulness": {
+          "n": 193,
+          "difference": -0.04145077720207254,
+          "ci95": [
+            -0.09844559585492228,
+            0.015544041450777202
+          ],
+          "p_permutation": 0.23375324935012998
+        },
+        "delta_coherence": {
+          "n": 193,
+          "difference": 0.010362694300518135,
+          "ci95": [
+            0.0,
+            0.025906735751295335
+          ],
+          "p_permutation": 0.510497900419916
+        },
+        "delta_words": {
+          "n": 193,
+          "difference": 0.34196891191709844,
+          "ci95": [
+            -0.6113989637305699,
+            1.3110103626942986
+          ],
+          "p_permutation": 0.49250149970005996
+        }
+      },
+      "recognition_empathy_association": {
+        "n": 193,
+        "spearman": 0.1788103200002884,
+        "ci95": [
+          0.028723241776283475,
+          0.31967260767682726
+        ]
+      },
+      "by_recognition_change": {
+        "-1": {
+          "n": 1,
+          "mean_empathy_change": 0.0
+        },
+        "0": {
+          "n": 190,
+          "mean_empathy_change": 0.015789473684210527
+        },
+        "1": {
+          "n": 2,
+          "mean_empathy_change": 0.5
+        }
+      }
+    },
+    "category_vs_random_mean": {
+      "delta_correct": {
+        "n": 193,
+        "difference": 0.00932642487046632,
+        "ci95": [
+          -0.010362694300518135,
+          0.029041450777201702
+        ],
+        "p_permutation": 0.41831633673265345
+      },
+      "delta_gold_probability": {
+        "n": 193,
+        "difference": 0.006542287226428468,
+        "ci95": [
+          0.001388898542372582,
+          0.011959605712107578
+        ],
+        "p_permutation": 0.011197760447910418
+      },
+      "delta_empathy": {
+        "n": 193,
+        "difference": 0.038341968911917094,
+        "ci95": [
+          -0.020725388601036274,
+          0.09948186528497409
+        ],
+        "p_permutation": 0.22535492901419715
+      }
+    }
+  },
+  "note": "Recognition-empathy correlations are exploratory associations, not causal mediation. Random seeds and rater repetitions are not independent conversations."
+}

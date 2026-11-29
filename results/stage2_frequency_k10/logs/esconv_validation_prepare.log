@@ -1,0 +1,2 @@
+Strict category factors per label: {'anger': 10, 'anxiety': 10, 'depression': 10, 'disgust': 2, 'fear': 10, 'sadness': 10, 'shame': 0}
+Prepared history tasks: {'validation': 100, 'test': 193} excluded 0

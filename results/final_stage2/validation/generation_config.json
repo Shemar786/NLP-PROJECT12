@@ -1,0 +1,246 @@
+{
+  "contract": {
+    "conditions": [
+      "none",
+      "prompt_gt",
+      "category_predicted",
+      "shuffled_label",
+      "random"
+    ],
+    "dtype": "float16",
+    "feature_sets": "ac10bbe199c93a8604b85d3165730c9c0b9bcc9ac371eecea1599a61ae0562cd",
+    "header": "The following are conversations in which a caring supporter responds to a person who is going through a difficult time.\n\n",
+    "layer": 17,
+    "manifest": "5f50c32d6e0a3e909968be51a4c238f43b85fbd0f8f940d954f4bc3291c41c80",
+    "max_new_tokens": 80,
+    "model_dir": null,
+    "pooling": "sae_max",
+    "random_sets": 5,
+    "repetition_penalty": 1.1,
+    "sae_dir": null,
+    "seed": 42,
+    "shots": [
+      {
+        "emotion": "anger",
+        "id": "463",
+        "intensity": 5.0,
+        "seeker": "my boss cut my pay to save his bonus this year",
+        "supporter": "I would be furious too. It puts you in a very strange spot. If you say something, you look bad, and if you don't you feel bad."
+      },
+      {
+        "emotion": "depression",
+        "id": "1290",
+        "intensity": 4.0,
+        "seeker": "My husband quit his job to stay home with our teenage son who is very difficult and has been in legal trouble. My husband feels like it is important for him to be home more but this is putting a financial strain on us and our son is causing a lot of emotion conflict.",
+        "supporter": "I'm sorry to hear that. Feeling resentment for both your husband's loss of work and your son's loss of his job is entirely understandable."
+      },
+      {
+        "emotion": "anxiety",
+        "id": "1183",
+        "intensity": 5.0,
+        "seeker": "Ever since the insurgent of Covid-19 ,I was hit hard when I was relieved from my full-time job for a non justifiable reason. I blame it to Covid because business was slow and it affected production. I was so frustrated and I didn't know what next to do as I had past due bills and family to take care of. I started applying for government benefits none was fast coming forth and requires a lot of processing time. I later got a part-time job that the pay was low and i could not put up with the bills .it was really tough. I almost went into depression but I did not give up home. Recently I got a full-time job but I have been scared and anxious because they keep laying off employees weekly. I wouldn't want to go through the terrible situation I had last time.",
+        "supporter": "IT seem you need some encouragement to accomplish your goal. Hope I understood it correctly."
+      }
+    ],
+    "target_l0": 75,
+    "token_stats": "ca13b42c6c81556c7f2dace121792c0d08e0ad5474703da631bcb3c6eb782c8d",
+    "unit": "sd",
+    "version": 2
+  },
+  "decoder_row_norm": {
+    "max": 1.0000001192092896,
+    "mean": 1.0,
+    "min": 0.9999998211860657
+  },
+  "decoding": {
+    "greedy": true,
+    "max_new_tokens": 80,
+    "repetition_penalty": 1.1,
+    "stop": "first newline"
+  },
+  "header": "The following are conversations in which a caring supporter responds to a person who is going through a difficult time.\n\n",
+  "k": 8,
+  "layer": 17,
+  "model": {
+    "device": "cuda",
+    "dtype": "float16",
+    "repo": "google/gemma-2-2b",
+    "revision": "c5ebcd40d208330abc697524c919956e692655cf"
+  },
+  "plan": [
+    [
+      "none",
+      0.0
+    ],
+    [
+      "prompt_gt",
+      0.0
+    ],
+    [
+      "category_predicted",
+      -2.0
+    ],
+    [
+      "category_predicted",
+      -1.0
+    ],
+    [
+      "category_predicted",
+      0.0
+    ],
+    [
+      "category_predicted",
+      1.0
+    ],
+    [
+      "category_predicted",
+      2.0
+    ],
+    [
+      "shuffled_label",
+      -2.0
+    ],
+    [
+      "shuffled_label",
+      -1.0
+    ],
+    [
+      "shuffled_label",
+      0.0
+    ],
+    [
+      "shuffled_label",
+      1.0
+    ],
+    [
+      "shuffled_label",
+      2.0
+    ],
+    [
+      "random_0",
+      -2.0
+    ],
+    [
+      "random_1",
+      -2.0
+    ],
+    [
+      "random_2",
+      -2.0
+    ],
+    [
+      "random_3",
+      -2.0
+    ],
+    [
+      "random_4",
+      -2.0
+    ],
+    [
+      "random_0",
+      -1.0
+    ],
+    [
+      "random_1",
+      -1.0
+    ],
+    [
+      "random_2",
+      -1.0
+    ],
+    [
+      "random_3",
+      -1.0
+    ],
+    [
+      "random_4",
+      -1.0
+    ],
+    [
+      "random_0",
+      0.0
+    ],
+    [
+      "random_1",
+      0.0
+    ],
+    [
+      "random_2",
+      0.0
+    ],
+    [
+      "random_3",
+      0.0
+    ],
+    [
+      "random_4",
+      0.0
+    ],
+    [
+      "random_0",
+      1.0
+    ],
+    [
+      "random_1",
+      1.0
+    ],
+    [
+      "random_2",
+      1.0
+    ],
+    [
+      "random_3",
+      1.0
+    ],
+    [
+      "random_4",
+      1.0
+    ],
+    [
+      "random_0",
+      2.0
+    ],
+    [
+      "random_1",
+      2.0
+    ],
+    [
+      "random_2",
+      2.0
+    ],
+    [
+      "random_3",
+      2.0
+    ],
+    [
+      "random_4",
+      2.0
+    ]
+  ],
+  "pooling": "sae_max",
+  "probe": {
+    "C": 0.1,
+    "k": 128,
+    "test": {
+      "macro_f1": 0.3823028605101854,
+      "uar": 0.454519082995517
+    },
+    "validation": {
+      "macro_f1": 0.375466548192534,
+      "uar": 0.39434354299554114
+    }
+  },
+  "sae": {
+    "folder": "layer_17/width_16k/average_l0_77",
+    "repo": "google/gemma-scope-2b-pt-res",
+    "revision": "fd571b47c1c64851e9b1989792367b9babb4af63",
+    "width": 16384
+  },
+  "shots": [
+    "463",
+    "1290",
+    "1183"
+  ],
+  "unit": "token-level training SD of SAE activation",
+  "unit_name": "sd"
+}

@@ -1,0 +1,23 @@
+{
+  "table": [
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "n": 193,
+      "spearman": 0.09878842163228013
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "n": 193,
+      "spearman": null
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "n": 193,
+      "spearman": 0.05957287882262766
+    }
+  ],
+  "note": "Exploratory per-condition associations, not causal mediation."
+}

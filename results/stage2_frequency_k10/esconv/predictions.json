@@ -1,0 +1,1760 @@
+{
+  "10": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1009": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "101": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1010": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "1011": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1033": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "1040": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "1041": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1061": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1062": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1092": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1096": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1125": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1129": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "1136": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "1141": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "1153": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1189": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "1206": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1236": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1255": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1260": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1295": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "131": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "140": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "148": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "153": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "162": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "175": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "176": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "180": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "197": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "235": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "237": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "253": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "257": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "279": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "331": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "357": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "369": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "371": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "374": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "380": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "387": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "389": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "394": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "395": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "403": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "417": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "424": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "452": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "478": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "487": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "492": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "523": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "525": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "530": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "57": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "593": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "594": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "60": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "608": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "627": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "630": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "635": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "649": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "655": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "665": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "667": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "670": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "677": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "71": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "714": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "716": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "722": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "724": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "75": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "750": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "753": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "756": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "797": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "798": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "805": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "822": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "830": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "848": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "855": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "858": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "866": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "88": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "890": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "920": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "950": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "957": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "96": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "961": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "984": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "992": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "994": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "995": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "1004": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1008": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "1016": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1018": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1024": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1029": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1031": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1036": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1042": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1047": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1048": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1065": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1067": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1071": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1073": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1074": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1081": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1084": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1090": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1101": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1121": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "1132": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1137": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "114": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "1142": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1143": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1144": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1149": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1151": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1156": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "116": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1160": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1173": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "1184": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1186": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1190": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "1199": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "1203": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "1205": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "1209": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "1219": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "1221": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1239": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1242": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1245": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1249": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "1254": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1265": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "1268": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "127": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "1275": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "1277": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "1282": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "1293": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "1296": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "1299": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "133": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "134": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "141": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "146": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "147": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "150": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "151": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "154": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "158": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "16": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "172": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "174": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "178": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "185": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "194": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "196": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "2": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "208": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "211": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "216": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "228": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "23": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "233": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "24": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "25": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "250": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "256": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "271": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "277": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "280": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "285": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "299": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "303": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "317": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "320": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "330": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "334": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "35": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "351": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "355": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "36": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "360": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "368": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "375": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "376": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "383": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "393": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "397": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "400": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "410": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "427": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "434": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "439": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "44": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "45": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "458": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "459": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "462": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "473": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "483": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "486": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "488": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "491": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "5": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "502": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "509": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "512": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "516": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "53": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "539": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "541": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "562": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "568": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "573": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "577": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "579": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "580": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "586": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "589": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "592": {
+    "category": [
+      "fear"
+    ],
+    "arousal": null
+  },
+  "596": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "600": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "609": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "620": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "626": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "644": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "645": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "646": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "657": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "661": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "672": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "679": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "684": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "696": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "715": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "718": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "720": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "725": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "731": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "732": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "737": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "739": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "74": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "760": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "762": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "764": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "77": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "772": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "776": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "779": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "782": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "786": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "789": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "8": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "803": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "808": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "814": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "834": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "835": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "850": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "867": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "875": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "879": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "885": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "886": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "897": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "898": {
+    "category": [
+      "shame"
+    ],
+    "arousal": null
+  },
+  "904": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "908": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "919": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "921": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "945": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  },
+  "95": {
+    "category": [
+      "sadness"
+    ],
+    "arousal": null
+  },
+  "973": {
+    "category": [
+      "disgust"
+    ],
+    "arousal": null
+  },
+  "974": {
+    "category": [
+      "anger"
+    ],
+    "arousal": null
+  },
+  "975": {
+    "category": [
+      "depression"
+    ],
+    "arousal": null
+  },
+  "986": {
+    "category": [
+      "anxiety"
+    ],
+    "arousal": null
+  }
+}

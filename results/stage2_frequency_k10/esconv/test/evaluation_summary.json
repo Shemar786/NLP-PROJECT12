@@ -1,0 +1,684 @@
+{
+  "table": [
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "empathy",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.7357512953367875,
+      "ci95": [
+        2.6010362694300517,
+        2.8756476683937824
+      ],
+      "delta_vs_none": 0.17098445595854922,
+      "delta_ci95": [
+        0.06735751295336788,
+        0.27461139896373055
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "appropriateness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 3.2538860103626943,
+      "ci95": [
+        3.1191709844559585,
+        3.38860103626943
+      ],
+      "delta_vs_none": 0.05181347150259067,
+      "delta_ci95": [
+        -0.05699481865284974,
+        0.16580310880829016
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "helpfulness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.761658031088083,
+      "ci95": [
+        2.6321243523316062,
+        2.901554404145078
+      ],
+      "delta_vs_none": 0.10362694300518134,
+      "delta_ci95": [
+        0.0,
+        0.21243523316062177
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "overall_quality",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.854922279792746,
+      "ci95": [
+        2.715025906735751,
+        2.994818652849741
+      ],
+      "delta_vs_none": 0.16062176165803108,
+      "delta_ci95": [
+        0.046632124352331605,
+        0.2747409326424869
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "bertscore_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.6144136499246785,
+      "ci95": [
+        0.605860654832168,
+        0.6234663432666675
+      ],
+      "delta_vs_none": -0.0016303936434533311,
+      "delta_ci95": [
+        -0.006296106759902727,
+        0.0025409006315809455
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "rougeL",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.089927260429869,
+      "ci95": [
+        0.07475123335152484,
+        0.10864847324340117
+      ],
+      "delta_vs_none": -0.004260604489657732,
+      "delta_ci95": [
+        -0.013105419091974251,
+        0.0024919254667329182
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "strategy_macro_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.06025278900362531,
+      "ci95": [
+        0.03400130991458072,
+        0.08575008246546179
+      ],
+      "delta_vs_none": -0.02247582373835641,
+      "delta_ci95": [
+        -0.04979183445181576,
+        0.004007263188179104
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "empathy",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.8082901554404147,
+      "ci95": [
+        2.66839378238342,
+        2.94300518134715
+      ],
+      "delta_vs_none": 0.24352331606217617,
+      "delta_ci95": [
+        0.12435233160621761,
+        0.36787564766839376
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "appropriateness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 3.3575129533678756,
+      "ci95": [
+        3.2330310880829014,
+        3.4870466321243523
+      ],
+      "delta_vs_none": 0.15544041450777202,
+      "delta_ci95": [
+        0.031088082901554404,
+        0.28510362694300506
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "helpfulness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.865284974093264,
+      "ci95": [
+        2.7357512953367875,
+        3.0
+      ],
+      "delta_vs_none": 0.20725388601036268,
+      "delta_ci95": [
+        0.08808290155440414,
+        0.32642487046632124
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "overall_quality",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.94300518134715,
+      "ci95": [
+        2.8031088082901556,
+        3.0830310880829015
+      ],
+      "delta_vs_none": 0.24870466321243523,
+      "delta_ci95": [
+        0.12435233160621761,
+        0.37823834196891193
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "bertscore_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.6152470704805048,
+      "ci95": [
+        0.6063077735700139,
+        0.6245590034003703
+      ],
+      "delta_vs_none": -0.0007969730876270354,
+      "delta_ci95": [
+        -0.005335488660656727,
+        0.0034854810665617287
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "rougeL",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.09105874705133377,
+      "ci95": [
+        0.07552847304489993,
+        0.10946124370496858
+      ],
+      "delta_vs_none": -0.003129117868192942,
+      "delta_ci95": [
+        -0.011313676715139933,
+        0.0035516316797918977
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "strategy_macro_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.07959681412724945,
+      "ci95": [
+        0.04904744992324928,
+        0.11203902344705727
+      ],
+      "delta_vs_none": -0.00313179861473227,
+      "delta_ci95": [
+        -0.025549951721147397,
+        0.02396052563801769
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "metric": "empathy",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.564766839378238,
+      "ci95": [
+        2.4404145077720205,
+        2.6944300518134714
+      ],
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "metric": "appropriateness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 3.2020725388601035,
+      "ci95": [
+        3.088082901554404,
+        3.33160621761658
+      ],
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "metric": "helpfulness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.6580310880829017,
+      "ci95": [
+        2.5231865284974093,
+        2.8082901554404147
+      ],
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "metric": "overall_quality",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.694300518134715,
+      "ci95": [
+        2.5544041450777204,
+        2.8341968911917097
+      ],
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "metric": "bertscore_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.6160440435681318,
+      "ci95": [
+        0.6061079532988949,
+        0.6257235283254033
+      ],
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "metric": "rougeL",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.09418786491952671,
+      "ci95": [
+        0.07737638286853468,
+        0.1127766661697258
+      ],
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "metric": "strategy_macro_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.08272861274198172,
+      "ci95": [
+        0.052402434017701345,
+        0.11237096239038177
+      ],
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "empathy",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.7357512953367875,
+      "ci95": [
+        2.5906735751295336,
+        2.880958549222798
+      ],
+      "delta_vs_none": 0.17098445595854922,
+      "delta_ci95": [
+        0.06735751295336788,
+        0.26424870466321243
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "appropriateness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 3.295336787564767,
+      "ci95": [
+        3.1761658031088085,
+        3.4248704663212437
+      ],
+      "delta_vs_none": 0.09326424870466321,
+      "delta_ci95": [
+        -0.010362694300518135,
+        0.19170984455958548
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "helpfulness",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.766839378238342,
+      "ci95": [
+        2.6319948186528497,
+        2.9068652849740935
+      ],
+      "delta_vs_none": 0.10880829015544041,
+      "delta_ci95": [
+        -0.010362694300518135,
+        0.22797927461139897
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "overall_quality",
+      "status": "Completed",
+      "n": 193,
+      "mean": 2.849740932642487,
+      "ci95": [
+        2.704663212435233,
+        2.994818652849741
+      ],
+      "delta_vs_none": 0.15544041450777202,
+      "delta_ci95": [
+        0.03626943005181347,
+        0.27461139896373055
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "bertscore_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.6162307438455097,
+      "ci95": [
+        0.6071930926621268,
+        0.6265821576967758
+      ],
+      "delta_vs_none": 0.00018670027737790438,
+      "delta_ci95": [
+        -0.003615585853553189,
+        0.003817720332911594
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "rougeL",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.09312728940541608,
+      "ci95": [
+        0.07634932796729144,
+        0.1140087562347002
+      ],
+      "delta_vs_none": -0.001060575514110629,
+      "delta_ci95": [
+        -0.007192424840764694,
+        0.003880184716978429
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "band": "all",
+      "metric": "strategy_macro_f1",
+      "status": "Completed",
+      "n": 193,
+      "mean": 0.05516564221497808,
+      "ci95": [
+        0.03317458455634889,
+        0.0766038035681258
+      ],
+      "delta_vs_none": -0.02756297052700364,
+      "delta_ci95": [
+        -0.05518747467119614,
+        -0.0012600948328652453
+      ]
+    }
+  ],
+  "pairwise": [
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "metric": "empathy",
+      "n": 193,
+      "win": 0.27461139896373055,
+      "tie": 0.5181347150259067,
+      "loss": 0.20725388601036268,
+      "preference": 0.533678756476684,
+      "ci95": [
+        0.4844559585492228,
+        0.5803108808290155
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "metric": "appropriateness",
+      "n": 193,
+      "win": 0.35233160621761656,
+      "tie": 0.39896373056994816,
+      "loss": 0.24870466321243523,
+      "preference": 0.5518134715025906,
+      "ci95": [
+        0.5,
+        0.6036269430051814
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "metric": "helpfulness",
+      "n": 193,
+      "win": 0.31088082901554404,
+      "tie": 0.43005181347150256,
+      "loss": 0.25906735751295334,
+      "preference": 0.5259067357512953,
+      "ci95": [
+        0.47402849740932645,
+        0.5803108808290155
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "metric": "overall_quality",
+      "n": 193,
+      "win": 0.34196891191709844,
+      "tie": 0.39378238341968913,
+      "loss": 0.26424870466321243,
+      "preference": 0.538860103626943,
+      "ci95": [
+        0.4844559585492228,
+        0.5958549222797928
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "metric": "empathy",
+      "n": 193,
+      "win": 0.2849740932642487,
+      "tie": 0.44559585492227977,
+      "loss": 0.2694300518134715,
+      "preference": 0.5077720207253886,
+      "ci95": [
+        0.45595854922279794,
+        0.5569948186528497
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "metric": "appropriateness",
+      "n": 193,
+      "win": 0.39896373056994816,
+      "tie": 0.3005181347150259,
+      "loss": 0.3005181347150259,
+      "preference": 0.5492227979274611,
+      "ci95": [
+        0.48957253886010366,
+        0.6088082901554405
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "metric": "helpfulness",
+      "n": 193,
+      "win": 0.34196891191709844,
+      "tie": 0.33678756476683935,
+      "loss": 0.32124352331606215,
+      "preference": 0.5103626943005182,
+      "ci95": [
+        0.4533678756476684,
+        0.5648316062176165
+      ]
+    },
+    {
+      "condition": "category_oracle",
+      "alpha": 2.0,
+      "metric": "overall_quality",
+      "n": 193,
+      "win": 0.38341968911917096,
+      "tie": 0.29533678756476683,
+      "loss": 0.32124352331606215,
+      "preference": 0.5310880829015544,
+      "ci95": [
+        0.47150259067357514,
+        0.5881476683937823
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "metric": "empathy",
+      "n": 193,
+      "win": 0.26424870466321243,
+      "tie": 0.5440414507772021,
+      "loss": 0.19170984455958548,
+      "preference": 0.5362694300518135,
+      "ci95": [
+        0.48957253886010366,
+        0.5854922279792746
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "metric": "appropriateness",
+      "n": 193,
+      "win": 0.2849740932642487,
+      "tie": 0.44041450777202074,
+      "loss": 0.27461139896373055,
+      "preference": 0.5051813471502591,
+      "ci95": [
+        0.45077720207253885,
+        0.5595854922279793
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "metric": "helpfulness",
+      "n": 193,
+      "win": 0.27461139896373055,
+      "tie": 0.44041450777202074,
+      "loss": 0.2849740932642487,
+      "preference": 0.4948186528497409,
+      "ci95": [
+        0.4430051813471503,
+        0.5466321243523317
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "metric": "overall_quality",
+      "n": 193,
+      "win": 0.31088082901554404,
+      "tie": 0.44041450777202074,
+      "loss": 0.24870466321243523,
+      "preference": 0.5310880829015544,
+      "ci95": [
+        0.48186528497409326,
+        0.582901554404145
+      ]
+    }
+  ],
+  "origin_counts": {
+    "reused_exact_prompt_intervention": 325,
+    "new_batched_inference": 447
+  },
+  "capability_summary": "results/stage2_frequency_k10/esconv/capability/summary.json",
+  "notes": "One task per conversation. Paired bootstrap; descriptive CIs. Strategy alignment is a train-only classifier proxy."
+}

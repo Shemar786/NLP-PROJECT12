@@ -1,0 +1,3724 @@
+{
+  "table": [
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.564766839378238,
+      "ci95": [
+        2.4404145077720205,
+        2.694300518134715
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.2020725388601035,
+      "ci95": [
+        3.082901554404145,
+        3.326424870466321
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.6580310880829017,
+      "ci95": [
+        2.518134715025907,
+        2.7927461139896375
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.694300518134715,
+      "ci95": [
+        2.5544041450777204,
+        2.8290155440414506
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.1818181818181817,
+      "ci95": [
+        2.6363636363636362,
+        3.6363636363636362
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.727272727272727,
+      "ci95": [
+        2.090909090909091,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.727272727272727,
+      "ci95": [
+        2.090909090909091,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.5365853658536586,
+      "ci95": [
+        2.2195121951219514,
+        2.8536585365853657
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.073170731707317,
+      "ci95": [
+        2.8048780487804876,
+        3.341463414634146
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.5853658536585367,
+      "ci95": [
+        2.2439024390243905,
+        2.902439024390244
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 2.658536585365854,
+      "ci95": [
+        2.317073170731707,
+        2.975609756097561
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.5531914893617023,
+      "ci95": [
+        2.404255319148936,
+        2.702127659574468
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.2411347517730498,
+      "ci95": [
+        3.0921985815602837,
+        3.382978723404255
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.673758865248227,
+      "ci95": [
+        2.517730496453901,
+        2.8368794326241136
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.702127659574468,
+      "ci95": [
+        2.5460992907801416,
+        2.858333333333332
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.564766839378238,
+      "ci95": [
+        2.435233160621762,
+        2.699481865284974
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        -0.08290155440414508,
+        0.07772020725388601
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.2176165803108807,
+      "ci95": [
+        3.098445595854922,
+        3.3419689119170983
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.015544041450777202,
+      "delta_ci95": [
+        -0.05699481865284974,
+        0.08290155440414508
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.6476683937823835,
+      "ci95": [
+        2.5077720207253886,
+        2.7823834196891193
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": -0.010362694300518135,
+      "delta_ci95": [
+        -0.09326424870466321,
+        0.06735751295336788
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.694300518134715,
+      "ci95": [
+        2.5595854922279795,
+        2.8341968911917097
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        -0.08290155440414508,
+        0.07772020725388601
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.727272727272727,
+      "ci95": [
+        2.1818181818181817,
+        3.272727272727273
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": -0.09090909090909091,
+      "delta_ci95": [
+        -0.2727272727272727,
+        0.0
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.3636363636363638,
+      "ci95": [
+        2.909090909090909,
+        3.8181818181818183
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        0.0,
+        0.45454545454545453
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.6363636363636362,
+      "ci95": [
+        2.0,
+        3.272727272727273
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": -0.09090909090909091,
+      "delta_ci95": [
+        -0.36363636363636365,
+        0.18181818181818182
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        -0.18181818181818182,
+        0.45454545454545453
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.5121951219512195,
+      "ci95": [
+        2.2195121951219514,
+        2.8048780487804876
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.024390243902439025,
+      "delta_ci95": [
+        -0.24390243902439024,
+        0.14634146341463414
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.024390243902439,
+      "ci95": [
+        2.7554878048780487,
+        3.292682926829268
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.04878048780487805,
+      "delta_ci95": [
+        -0.24390243902439024,
+        0.14634146341463414
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.6097560975609757,
+      "ci95": [
+        2.292682926829268,
+        2.902439024390244
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.024390243902439025,
+      "delta_ci95": [
+        -0.14634146341463414,
+        0.21951219512195122
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 2.6341463414634148,
+      "ci95": [
+        2.341463414634146,
+        2.926829268292683
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.024390243902439025,
+      "delta_ci95": [
+        -0.24390243902439024,
+        0.17073170731707318
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.5673758865248226,
+      "ci95": [
+        2.4182624113475177,
+        2.723404255319149
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.014184397163120567,
+      "delta_ci95": [
+        -0.07092198581560284,
+        0.10638297872340426
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.2624113475177303,
+      "ci95": [
+        3.1134751773049647,
+        3.4113475177304964
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.02127659574468085,
+      "delta_ci95": [
+        -0.06382978723404255,
+        0.09929078014184398
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.6595744680851063,
+      "ci95": [
+        2.49645390070922,
+        2.8226950354609928
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": -0.014184397163120567,
+      "delta_ci95": [
+        -0.10638297872340426,
+        0.07801418439716312
+      ]
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.702127659574468,
+      "ci95": [
+        2.5460992907801416,
+        2.872340425531915
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        -0.09219858156028368,
+        0.09219858156028368
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.5854922279792745,
+      "ci95": [
+        2.4559585492227978,
+        2.715155440414507
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.02072538860103627,
+      "delta_ci95": [
+        -0.03626943005181347,
+        0.08290155440414508
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.243523316062176,
+      "ci95": [
+        3.1191709844559585,
+        3.3678756476683938
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.04145077720207254,
+      "delta_ci95": [
+        -0.031088082901554404,
+        0.11398963730569948
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.6891191709844557,
+      "ci95": [
+        2.559455958549223,
+        2.8186528497409324
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.031088082901554404,
+      "delta_ci95": [
+        -0.04145077720207254,
+        0.10362694300518134
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.7305699481865284,
+      "ci95": [
+        2.6010362694300517,
+        2.865284974093264
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.03626943005181347,
+      "delta_ci95": [
+        -0.031088082901554404,
+        0.10880829015544041
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.909090909090909,
+      "ci95": [
+        2.270454545454546,
+        3.4568181818181696
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        0.0,
+        0.2727272727272727
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.5454545454545454,
+      "ci95": [
+        3.0,
+        4.0
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.36363636363636365,
+      "delta_ci95": [
+        0.0,
+        0.8181818181818182
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.909090909090909,
+      "ci95": [
+        2.1818181818181817,
+        3.5454545454545454
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        -0.18181818181818182,
+        0.5454545454545454
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.909090909090909,
+      "ci95": [
+        2.272727272727273,
+        3.4545454545454546
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        0.0,
+        0.45454545454545453
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.4634146341463414,
+      "ci95": [
+        2.1707317073170733,
+        2.7560975609756095
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.07317073170731707,
+      "delta_ci95": [
+        -0.1951219512195122,
+        0.04878048780487805
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 2.975609756097561,
+      "ci95": [
+        2.707317073170732,
+        3.2439024390243905
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.0975609756097561,
+      "delta_ci95": [
+        -0.24390243902439024,
+        0.04878048780487805
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.5121951219512195,
+      "ci95": [
+        2.1951219512195124,
+        2.8292682926829267
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.07317073170731707,
+      "delta_ci95": [
+        -0.24390243902439024,
+        0.0975609756097561
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 2.5609756097560976,
+      "ci95": [
+        2.2439024390243905,
+        2.8780487804878048
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.0975609756097561,
+      "delta_ci95": [
+        -0.2682926829268293,
+        0.07317073170731707
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.595744680851064,
+      "ci95": [
+        2.4468085106382977,
+        2.74468085106383
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0425531914893617,
+      "delta_ci95": [
+        -0.028368794326241134,
+        0.11347517730496454
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.297872340425532,
+      "ci95": [
+        3.1560283687943262,
+        3.4326241134751774
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.05673758865248227,
+      "delta_ci95": [
+        -0.02127659574468085,
+        0.14184397163120568
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.723404255319149,
+      "ci95": [
+        2.5673758865248226,
+        2.879432624113475
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.04964539007092199,
+      "delta_ci95": [
+        -0.03546099290780142,
+        0.1276595744680851
+      ]
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.765957446808511,
+      "ci95": [
+        2.617021276595745,
+        2.921985815602837
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.06382978723404255,
+      "delta_ci95": [
+        -0.02127659574468085,
+        0.14184397163120568
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.6010362694300517,
+      "ci95": [
+        2.476683937823834,
+        2.7357512953367875
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.03626943005181347,
+      "delta_ci95": [
+        -0.03626943005181347,
+        0.10880829015544041
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.2538860103626943,
+      "ci95": [
+        3.134715025906736,
+        3.373056994818653
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.05181347150259067,
+      "delta_ci95": [
+        -0.015544041450777202,
+        0.12435233160621761
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.66839378238342,
+      "ci95": [
+        2.533678756476684,
+        2.8082901554404147
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.010362694300518135,
+      "delta_ci95": [
+        -0.06735751295336788,
+        0.08808290155440414
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.7461139896373057,
+      "ci95": [
+        2.6112694300518133,
+        2.8860103626943006
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.05181347150259067,
+      "delta_ci95": [
+        -0.02085492227979274,
+        0.12953367875647667
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.727272727272727,
+      "ci95": [
+        2.090909090909091,
+        3.272727272727273
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": -0.09090909090909091,
+      "delta_ci95": [
+        -0.36363636363636365,
+        0.18181818181818182
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.090909090909091,
+      "ci95": [
+        2.5454545454545454,
+        3.6363636363636362
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": -0.09090909090909091,
+      "delta_ci95": [
+        -0.45454545454545453,
+        0.18181818181818182
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.6363636363636362,
+      "ci95": [
+        1.9090909090909092,
+        3.272727272727273
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": -0.09090909090909091,
+      "delta_ci95": [
+        -0.45454545454545453,
+        0.18181818181818182
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.6363636363636362,
+      "ci95": [
+        2.0,
+        3.1818181818181817
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": -0.09090909090909091,
+      "delta_ci95": [
+        -0.36363636363636365,
+        0.18181818181818182
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.658536585365854,
+      "ci95": [
+        2.341463414634146,
+        2.951219512195122
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.12195121951219512,
+      "delta_ci95": [
+        -0.04878048780487805,
+        0.3170731707317073
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.2195121951219514,
+      "ci95": [
+        2.975609756097561,
+        3.4634146341463414
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.14634146341463414,
+      "delta_ci95": [
+        -0.024390243902439025,
+        0.3170731707317073
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.6341463414634148,
+      "ci95": [
+        2.317073170731707,
+        2.926829268292683
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.04878048780487805,
+      "delta_ci95": [
+        -0.12195121951219512,
+        0.24390243902439024
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 2.7804878048780486,
+      "ci95": [
+        2.4634146341463414,
+        3.097560975609756
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.12195121951219512,
+      "delta_ci95": [
+        -0.04878048780487805,
+        0.34146341463414637
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.574468085106383,
+      "ci95": [
+        2.4326241134751774,
+        2.723404255319149
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.02127659574468085,
+      "delta_ci95": [
+        -0.06382978723404255,
+        0.09929078014184398
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.276595744680851,
+      "ci95": [
+        3.127659574468085,
+        3.4184397163120566
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.03546099290780142,
+      "delta_ci95": [
+        -0.0425531914893617,
+        0.11347517730496454
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.6808510638297873,
+      "ci95": [
+        2.524822695035461,
+        2.8299645390070913
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0070921985815602835,
+      "delta_ci95": [
+        -0.0851063829787234,
+        0.08528368794326144
+      ]
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.74468085106383,
+      "ci95": [
+        2.5886524822695036,
+        2.900709219858156
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0425531914893617,
+      "delta_ci95": [
+        -0.04964539007092199,
+        0.1276595744680851
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.5803108808290154,
+      "ci95": [
+        2.4455958549222796,
+        2.709844559585492
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.015544041450777202,
+      "delta_ci95": [
+        -0.03626943005181347,
+        0.06217616580310881
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.233160621761658,
+      "ci95": [
+        3.1036269430051813,
+        3.3575129533678756
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.031088082901554404,
+      "delta_ci95": [
+        -0.031088082901554404,
+        0.09326424870466321
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.6424870466321244,
+      "ci95": [
+        2.5025906735751295,
+        2.772020725388601
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": -0.015544041450777202,
+      "delta_ci95": [
+        -0.08808290155440414,
+        0.05181347150259067
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.709844559585492,
+      "ci95": [
+        2.569948186528497,
+        2.844559585492228
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.015544041450777202,
+      "delta_ci95": [
+        -0.046632124352331605,
+        0.07266839378238271
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.3636363636363638,
+      "ci95": [
+        2.909090909090909,
+        3.8181818181818183
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        0.0,
+        0.45454545454545453
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        -0.18181818181818182,
+        0.36363636363636365
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.909090909090909,
+      "ci95": [
+        2.272727272727273,
+        3.4545454545454546
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        0.0,
+        0.45454545454545453
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.4878048780487805,
+      "ci95": [
+        2.1707317073170733,
+        2.8048780487804876
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.04878048780487805,
+      "delta_ci95": [
+        -0.17073170731707318,
+        0.0975609756097561
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.048780487804878,
+      "ci95": [
+        2.7804878048780486,
+        3.317073170731707
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.024390243902439025,
+      "delta_ci95": [
+        -0.14634146341463414,
+        0.0975609756097561
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.4634146341463414,
+      "ci95": [
+        2.1463414634146343,
+        2.7560975609756095
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.12195121951219512,
+      "delta_ci95": [
+        -0.3170731707317073,
+        0.04878048780487805
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 2.6341463414634148,
+      "ci95": [
+        2.292682926829268,
+        2.951219512195122
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.024390243902439025,
+      "delta_ci95": [
+        -0.17073170731707318,
+        0.12195121951219512
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.5886524822695036,
+      "ci95": [
+        2.4468085106382977,
+        2.7375886524822697
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.03546099290780142,
+      "delta_ci95": [
+        -0.02127659574468085,
+        0.09219858156028368
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.276595744680851,
+      "ci95": [
+        3.127659574468085,
+        3.4113475177304964
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.03546099290780142,
+      "delta_ci95": [
+        -0.0425531914893617,
+        0.10638297872340426
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.6808510638297873,
+      "ci95": [
+        2.517730496453901,
+        2.8439716312056738
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0070921985815602835,
+      "delta_ci95": [
+        -0.07092198581560284,
+        0.0851063829787234
+      ]
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.7163120567375887,
+      "ci95": [
+        2.5531914893617023,
+        2.872340425531915
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.014184397163120567,
+      "delta_ci95": [
+        -0.06382978723404255,
+        0.0851063829787234
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.61139896373057,
+      "ci95": [
+        2.481865284974093,
+        2.7461139896373057
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.046632124352331605,
+      "delta_ci95": [
+        -0.015544041450777202,
+        0.10880829015544041
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.2590673575129534,
+      "ci95": [
+        3.134715025906736,
+        3.378238341968912
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.05699481865284974,
+      "delta_ci95": [
+        0.0,
+        0.11398963730569948
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.683937823834197,
+      "ci95": [
+        2.5440414507772022,
+        2.8186528497409324
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.025906735751295335,
+      "delta_ci95": [
+        -0.046632124352331605,
+        0.09326424870466321
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.7357512953367875,
+      "ci95": [
+        2.5958549222797926,
+        2.870595854922279
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.04145077720207254,
+      "delta_ci95": [
+        -0.02072538860103627,
+        0.10362694300518134
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.909090909090909,
+      "ci95": [
+        2.270454545454546,
+        3.4568181818181696
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        0.0,
+        0.2727272727272727
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.4545454545454546,
+      "ci95": [
+        2.909090909090909,
+        4.0
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.2727272727272727,
+      "delta_ci95": [
+        0.0,
+        0.5454545454545454
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.909090909090909,
+      "ci95": [
+        2.272727272727273,
+        3.4545454545454546
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        0.0,
+        0.45454545454545453
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.909090909090909,
+      "ci95": [
+        2.272727272727273,
+        3.4545454545454546
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        0.0,
+        0.45454545454545453
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.5365853658536586,
+      "ci95": [
+        2.2439024390243905,
+        2.8536585365853657
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        -0.12195121951219512,
+        0.14634146341463414
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.097560975609756,
+      "ci95": [
+        2.8536585365853657,
+        3.341463414634146
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.024390243902439025,
+      "delta_ci95": [
+        -0.0975609756097561,
+        0.14634146341463414
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.5609756097560976,
+      "ci95": [
+        2.268292682926829,
+        2.8780487804878048
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.024390243902439025,
+      "delta_ci95": [
+        -0.21951219512195122,
+        0.14695121951219178
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 2.6341463414634148,
+      "ci95": [
+        2.317073170731707,
+        2.975609756097561
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.024390243902439025,
+      "delta_ci95": [
+        -0.14634146341463414,
+        0.0975609756097561
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.6099290780141846,
+      "ci95": [
+        2.4539007092198584,
+        2.7588652482269502
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.05673758865248227,
+      "delta_ci95": [
+        -0.02127659574468085,
+        0.1347517730496454
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.2907801418439715,
+      "ci95": [
+        3.1347517730496453,
+        3.4326241134751774
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.04964539007092199,
+      "delta_ci95": [
+        -0.014184397163120567,
+        0.12056737588652482
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.702127659574468,
+      "ci95": [
+        2.5460992907801416,
+        2.858156028368794
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.028368794326241134,
+      "delta_ci95": [
+        -0.04964539007092199,
+        0.10638297872340426
+      ]
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.75177304964539,
+      "ci95": [
+        2.5886524822695036,
+        2.9148936170212765
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.04964539007092199,
+      "delta_ci95": [
+        -0.028368794326241134,
+        0.1276595744680851
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.5751295336787563,
+      "ci95": [
+        2.4455958549222796,
+        2.699481865284974
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.010362694300518135,
+      "delta_ci95": [
+        -0.046632124352331605,
+        0.06735751295336788
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.22279792746114,
+      "ci95": [
+        3.1036269430051813,
+        3.3367875647668392
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.02072538860103627,
+      "delta_ci95": [
+        -0.046632124352331605,
+        0.08290155440414508
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.626943005181347,
+      "ci95": [
+        2.4922279792746114,
+        2.761658031088083
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": -0.031088082901554404,
+      "delta_ci95": [
+        -0.09844559585492228,
+        0.03626943005181347
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.683937823834197,
+      "ci95": [
+        2.5544041450777204,
+        2.8186528497409324
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": -0.010362694300518135,
+      "delta_ci95": [
+        -0.07253886010362694,
+        0.046632124352331605
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.272727272727273,
+      "ci95": [
+        2.8181818181818183,
+        3.727272727272727
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        0.0,
+        0.2727272727272727
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.4545454545454546
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        -0.18181818181818182,
+        0.3659090909090785
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        -0.18181818181818182,
+        0.36363636363636365
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.4878048780487805,
+      "ci95": [
+        2.2195121951219514,
+        2.7560975609756095
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.04878048780487805,
+      "delta_ci95": [
+        -0.1951219512195122,
+        0.07317073170731707
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.1219512195121952,
+      "ci95": [
+        2.8292682926829267,
+        3.4146341463414633
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.04878048780487805,
+      "delta_ci95": [
+        -0.0975609756097561,
+        0.1951219512195122
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.5365853658536586,
+      "ci95": [
+        2.2439024390243905,
+        2.8292682926829267
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.04878048780487805,
+      "delta_ci95": [
+        -0.1951219512195122,
+        0.07317073170731707
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 2.5853658536585367,
+      "ci95": [
+        2.292682926829268,
+        2.8780487804878048
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": -0.07317073170731707,
+      "delta_ci95": [
+        -0.21951219512195122,
+        0.049390243902435696
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.5815602836879434,
+      "ci95": [
+        2.4326241134751774,
+        2.730496453900709
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.028368794326241134,
+      "delta_ci95": [
+        -0.03546099290780142,
+        0.09219858156028368
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.24822695035461,
+      "ci95": [
+        3.106382978723404,
+        3.382978723404255
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0070921985815602835,
+      "delta_ci95": [
+        -0.07092198581560284,
+        0.0851063829787234
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.6382978723404253,
+      "ci95": [
+        2.482269503546099,
+        2.801418439716312
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": -0.03546099290780142,
+      "delta_ci95": [
+        -0.12056737588652482,
+        0.04964539007092199
+      ]
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.702127659574468,
+      "ci95": [
+        2.5460992907801416,
+        2.8652482269503547
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.0,
+      "delta_ci95": [
+        -0.07092198581560284,
+        0.07092198581560284
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.715025906735751,
+      "ci95": [
+        2.5854922279792745,
+        2.844559585492228
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.15025906735751296,
+      "delta_ci95": [
+        0.015544041450777202,
+        0.29015544041450775
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.22279792746114,
+      "ci95": [
+        3.1036269430051813,
+        3.3419689119170983
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.02072538860103627,
+      "delta_ci95": [
+        -0.11917098445595854,
+        0.15544041450777202
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.7202072538860103,
+      "ci95": [
+        2.5854922279792745,
+        2.849740932642487
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.06217616580310881,
+      "delta_ci95": [
+        -0.08808290155440414,
+        0.21243523316062177
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.7927461139896375,
+      "ci95": [
+        2.6580310880829017,
+        2.922279792746114
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.09844559585492228,
+      "delta_ci95": [
+        -0.05181347150259067,
+        0.24870466321243523
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 2.727272727272727,
+      "ci95": [
+        2.090909090909091,
+        3.272727272727273
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": -0.09090909090909091,
+      "delta_ci95": [
+        -1.0,
+        0.8181818181818182
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.3636363636363638,
+      "ci95": [
+        2.727272727272727,
+        3.909090909090909
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.18181818181818182,
+      "delta_ci95": [
+        -0.7272727272727273,
+        1.1818181818181819
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        -0.9113636363636362,
+        1.1818181818181819
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 2.8181818181818183,
+      "ci95": [
+        2.1818181818181817,
+        3.3636363636363638
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.09090909090909091,
+      "delta_ci95": [
+        -0.9113636363636362,
+        1.1818181818181819
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.951219512195122,
+      "ci95": [
+        2.707317073170732,
+        3.1951219512195124
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.4146341463414634,
+      "delta_ci95": [
+        0.07317073170731707,
+        0.7317073170731707
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.3658536585365852,
+      "ci95": [
+        3.1219512195121952,
+        3.5853658536585367
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.2926829268292683,
+      "delta_ci95": [
+        0.04878048780487805,
+        0.5365853658536586
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 3.0,
+      "ci95": [
+        2.73109756097561,
+        3.268292682926829
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.4146341463414634,
+      "delta_ci95": [
+        0.0975609756097561,
+        0.7317073170731707
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 3.048780487804878,
+      "ci95": [
+        2.7804878048780486,
+        3.292682926829268
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.3902439024390244,
+      "delta_ci95": [
+        0.07317073170731707,
+        0.7073170731707317
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.645390070921986,
+      "ci95": [
+        2.49645390070922,
+        2.7943262411347516
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.09219858156028368,
+      "delta_ci95": [
+        -0.06382978723404255,
+        0.24113475177304963
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.1702127659574466,
+      "ci95": [
+        3.0281914893617023,
+        3.3191489361702127
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": -0.07092198581560284,
+      "delta_ci95": [
+        -0.24113475177304963,
+        0.09219858156028368
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.631205673758865,
+      "ci95": [
+        2.4820921985815603,
+        2.7872340425531914
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": -0.0425531914893617,
+      "delta_ci95": [
+        -0.20567375886524822,
+        0.1276595744680851
+      ]
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.7163120567375887,
+      "ci95": [
+        2.567198581560284,
+        2.879432624113475
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.014184397163120567,
+      "delta_ci95": [
+        -0.15602836879432624,
+        0.19148936170212766
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "empathy",
+      "mean": 2.7979274611398965,
+      "ci95": [
+        2.6632124352331608,
+        2.9326424870466323
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.23316062176165803,
+      "delta_ci95": [
+        0.09844559585492228,
+        0.36787564766839376
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "appropriateness",
+      "mean": 3.393782383419689,
+      "ci95": [
+        3.2694300518134716,
+        3.523316062176166
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.19170984455958548,
+      "delta_ci95": [
+        0.05181347150259067,
+        0.326554404145077
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "helpfulness",
+      "mean": 2.766839378238342,
+      "ci95": [
+        2.6321243523316062,
+        2.9016839378238335
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.10880829015544041,
+      "delta_ci95": [
+        -0.04158031088082901,
+        0.26424870466321243
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "all",
+      "score": "overall_quality",
+      "mean": 2.911917098445596,
+      "ci95": [
+        2.7822538860103627,
+        3.0519430051813465
+      ],
+      "n_conversations": 193,
+      "delta_vs_none": 0.21761658031088082,
+      "delta_ci95": [
+        0.08277202072538861,
+        0.3626943005181347
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "empathy",
+      "mean": 3.090909090909091,
+      "ci95": [
+        2.5454545454545454,
+        3.5454545454545454
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.2727272727272727,
+      "delta_ci95": [
+        -0.36363636363636365,
+        1.0
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "appropriateness",
+      "mean": 3.5454545454545454,
+      "ci95": [
+        2.909090909090909,
+        4.090909090909091
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.36363636363636365,
+      "delta_ci95": [
+        -0.2727272727272727,
+        1.0909090909090908
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "helpfulness",
+      "mean": 3.1818181818181817,
+      "ci95": [
+        2.6363636363636362,
+        3.6363636363636362
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.45454545454545453,
+      "delta_ci95": [
+        -0.18181818181818182,
+        1.2727272727272727
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "low",
+      "score": "overall_quality",
+      "mean": 3.090909090909091,
+      "ci95": [
+        2.5454545454545454,
+        3.5454545454545454
+      ],
+      "n_conversations": 11,
+      "delta_vs_none": 0.36363636363636365,
+      "delta_ci95": [
+        -0.36363636363636365,
+        1.2727272727272727
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "empathy",
+      "mean": 2.902439024390244,
+      "ci95": [
+        2.6097560975609757,
+        3.1707317073170733
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.36585365853658536,
+      "delta_ci95": [
+        0.07317073170731707,
+        0.6585365853658537
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "appropriateness",
+      "mean": 3.5365853658536586,
+      "ci95": [
+        3.268292682926829,
+        3.7804878048780486
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.4634146341463415,
+      "delta_ci95": [
+        0.17073170731707318,
+        0.7317073170731707
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "helpfulness",
+      "mean": 2.926829268292683,
+      "ci95": [
+        2.6097560975609757,
+        3.2195121951219514
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.34146341463414637,
+      "delta_ci95": [
+        0.024390243902439025,
+        0.6585365853658537
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "medium",
+      "score": "overall_quality",
+      "mean": 3.048780487804878,
+      "ci95": [
+        2.731707317073171,
+        3.341463414634146
+      ],
+      "n_conversations": 41,
+      "delta_vs_none": 0.3902439024390244,
+      "delta_ci95": [
+        0.07317073170731707,
+        0.6829268292682927
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "empathy",
+      "mean": 2.74468085106383,
+      "ci95": [
+        2.5886524822695036,
+        2.900886524822694
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.19148936170212766,
+      "delta_ci95": [
+        0.03546099290780142,
+        0.3475177304964539
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "appropriateness",
+      "mean": 3.3404255319148937,
+      "ci95": [
+        3.198581560283688,
+        3.482446808510637
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.09929078014184398,
+      "delta_ci95": [
+        -0.05673758865248227,
+        0.2695035460992908
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "helpfulness",
+      "mean": 2.6879432624113475,
+      "ci95": [
+        2.5390070921985815,
+        2.8441489361702117
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.014184397163120567,
+      "delta_ci95": [
+        -0.16312056737588654,
+        0.1916666666666657
+      ]
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "band": "high",
+      "score": "overall_quality",
+      "mean": 2.858156028368794,
+      "ci95": [
+        2.702127659574468,
+        3.028368794326241
+      ],
+      "n_conversations": 141,
+      "delta_vs_none": 0.15602836879432624,
+      "delta_ci95": [
+        -0.014184397163120567,
+        0.3333333333333333
+      ]
+    }
+  ],
+  "pairwise": [
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 17,
+        "tie": 156,
+        "loss": 20
+      },
+      "rates": {
+        "win": 0.08808290155440414,
+        "tie": 0.8082901554404145,
+        "loss": 0.10362694300518134
+      },
+      "rate_ci95": {
+        "win": [
+          0.046632124352331605,
+          0.12953367875647667
+        ],
+        "tie": [
+          0.7512953367875648,
+          0.8601036269430051
+        ],
+        "loss": [
+          0.06217616580310881,
+          0.15025906735751296
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.49222797927461137,
+        "ci95": [
+          0.46113989637305697,
+          0.5233160621761658
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 27,
+        "tie": 148,
+        "loss": 18
+      },
+      "rates": {
+        "win": 0.13989637305699482,
+        "tie": 0.7668393782383419,
+        "loss": 0.09326424870466321
+      },
+      "rate_ci95": {
+        "win": [
+          0.09326424870466321,
+          0.19170984455958548
+        ],
+        "tie": [
+          0.7046632124352331,
+          0.8238341968911918
+        ],
+        "loss": [
+          0.05699481865284974,
+          0.13989637305699482
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5233160621761658,
+        "ci95": [
+          0.4896373056994819,
+          0.5569948186528497
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 22,
+        "tie": 150,
+        "loss": 21
+      },
+      "rates": {
+        "win": 0.11398963730569948,
+        "tie": 0.7772020725388601,
+        "loss": 0.10880829015544041
+      },
+      "rate_ci95": {
+        "win": [
+          0.07253886010362694,
+          0.16062176165803108
+        ],
+        "tie": [
+          0.7150259067357513,
+          0.8341968911917098
+        ],
+        "loss": [
+          0.06735751295336788,
+          0.15544041450777202
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5025906735751295,
+        "ci95": [
+          0.4689119170984456,
+          0.5362694300518135
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "category",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 24,
+        "tie": 141,
+        "loss": 28
+      },
+      "rates": {
+        "win": 0.12435233160621761,
+        "tie": 0.7305699481865285,
+        "loss": 0.14507772020725387
+      },
+      "rate_ci95": {
+        "win": [
+          0.07772020725388601,
+          0.17098445595854922
+        ],
+        "tie": [
+          0.6632124352331606,
+          0.7927461139896373
+        ],
+        "loss": [
+          0.09844559585492228,
+          0.20207253886010362
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.4896373056994819,
+        "ci95": [
+          0.45077720207253885,
+          0.5259067357512953
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 21,
+        "tie": 157,
+        "loss": 15
+      },
+      "rates": {
+        "win": 0.10880829015544041,
+        "tie": 0.8134715025906736,
+        "loss": 0.07772020725388601
+      },
+      "rate_ci95": {
+        "win": [
+          0.06735751295336788,
+          0.15544041450777202
+        ],
+        "tie": [
+          0.7564766839378239,
+          0.8652849740932642
+        ],
+        "loss": [
+          0.04145077720207254,
+          0.11917098445595854
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5155440414507773,
+        "ci95": [
+          0.4844559585492228,
+          0.5466321243523317
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 24,
+        "tie": 149,
+        "loss": 20
+      },
+      "rates": {
+        "win": 0.12435233160621761,
+        "tie": 0.772020725388601,
+        "loss": 0.10362694300518134
+      },
+      "rate_ci95": {
+        "win": [
+          0.07772020725388601,
+          0.17098445595854922
+        ],
+        "tie": [
+          0.7150259067357513,
+          0.8290155440414507
+        ],
+        "loss": [
+          0.06217616580310881,
+          0.14507772020725387
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5103626943005182,
+        "ci95": [
+          0.47668393782383417,
+          0.5414507772020726
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 19,
+        "tie": 151,
+        "loss": 23
+      },
+      "rates": {
+        "win": 0.09844559585492228,
+        "tie": 0.7823834196891192,
+        "loss": 0.11917098445595854
+      },
+      "rate_ci95": {
+        "win": [
+          0.05699481865284974,
+          0.14507772020725387
+        ],
+        "tie": [
+          0.7253886010362695,
+          0.8393782383419689
+        ],
+        "loss": [
+          0.07772020725388601,
+          0.16593264248704592
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.4896373056994819,
+        "ci95": [
+          0.45595854922279794,
+          0.5233160621761658
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_0",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 29,
+        "tie": 140,
+        "loss": 24
+      },
+      "rates": {
+        "win": 0.15025906735751296,
+        "tie": 0.7253886010362695,
+        "loss": 0.12435233160621761
+      },
+      "rate_ci95": {
+        "win": [
+          0.10362694300518134,
+          0.20207253886010362
+        ],
+        "tie": [
+          0.6632124352331606,
+          0.7823834196891192
+        ],
+        "loss": [
+          0.07772020725388601,
+          0.17616580310880828
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5129533678756477,
+        "ci95": [
+          0.4740932642487047,
+          0.5492227979274611
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 20,
+        "tie": 161,
+        "loss": 12
+      },
+      "rates": {
+        "win": 0.10362694300518134,
+        "tie": 0.8341968911917098,
+        "loss": 0.06217616580310881
+      },
+      "rate_ci95": {
+        "win": [
+          0.06217616580310881,
+          0.15025906735751296
+        ],
+        "tie": [
+          0.7823834196891192,
+          0.8860103626943006
+        ],
+        "loss": [
+          0.031088082901554404,
+          0.09844559585492228
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5207253886010362,
+        "ci95": [
+          0.49222797927461137,
+          0.5466321243523317
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 24,
+        "tie": 148,
+        "loss": 21
+      },
+      "rates": {
+        "win": 0.12435233160621761,
+        "tie": 0.7668393782383419,
+        "loss": 0.10880829015544041
+      },
+      "rate_ci95": {
+        "win": [
+          0.07772020725388601,
+          0.17616580310880828
+        ],
+        "tie": [
+          0.7046632124352331,
+          0.8238341968911918
+        ],
+        "loss": [
+          0.06735751295336788,
+          0.15544041450777202
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5077720207253886,
+        "ci95": [
+          0.4740932642487047,
+          0.5440414507772021
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 24,
+        "tie": 147,
+        "loss": 22
+      },
+      "rates": {
+        "win": 0.12435233160621761,
+        "tie": 0.7616580310880829,
+        "loss": 0.11398963730569948
+      },
+      "rate_ci95": {
+        "win": [
+          0.07772020725388601,
+          0.17616580310880828
+        ],
+        "tie": [
+          0.6994818652849741,
+          0.8186528497409327
+        ],
+        "loss": [
+          0.07253886010362694,
+          0.16062176165803108
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5051813471502591,
+        "ci95": [
+          0.4689119170984456,
+          0.538860103626943
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_1",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 26,
+        "tie": 146,
+        "loss": 21
+      },
+      "rates": {
+        "win": 0.13471502590673576,
+        "tie": 0.7564766839378239,
+        "loss": 0.10880829015544041
+      },
+      "rate_ci95": {
+        "win": [
+          0.08808290155440414,
+          0.18147668393782312
+        ],
+        "tie": [
+          0.694300518134715,
+          0.8134715025906736
+        ],
+        "loss": [
+          0.06735751295336788,
+          0.15544041450777202
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5129533678756477,
+        "ci95": [
+          0.47668393782383417,
+          0.5466321243523317
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 14,
+        "tie": 163,
+        "loss": 16
+      },
+      "rates": {
+        "win": 0.07253886010362694,
+        "tie": 0.844559585492228,
+        "loss": 0.08290155440414508
+      },
+      "rate_ci95": {
+        "win": [
+          0.03626943005181347,
+          0.10880829015544041
+        ],
+        "tie": [
+          0.7927461139896373,
+          0.8911917098445595
+        ],
+        "loss": [
+          0.046632124352331605,
+          0.12435233160621761
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.4948186528497409,
+        "ci95": [
+          0.46632124352331605,
+          0.5233160621761658
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 21,
+        "tie": 153,
+        "loss": 19
+      },
+      "rates": {
+        "win": 0.10880829015544041,
+        "tie": 0.7927461139896373,
+        "loss": 0.09844559585492228
+      },
+      "rate_ci95": {
+        "win": [
+          0.06735751295336788,
+          0.15544041450777202
+        ],
+        "tie": [
+          0.7357512953367875,
+          0.844559585492228
+        ],
+        "loss": [
+          0.05699481865284974,
+          0.13989637305699482
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5051813471502591,
+        "ci95": [
+          0.4740932642487047,
+          0.5362694300518135
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 17,
+        "tie": 156,
+        "loss": 20
+      },
+      "rates": {
+        "win": 0.08808290155440414,
+        "tie": 0.8082901554404145,
+        "loss": 0.10362694300518134
+      },
+      "rate_ci95": {
+        "win": [
+          0.05181347150259067,
+          0.12953367875647667
+        ],
+        "tie": [
+          0.7512953367875648,
+          0.8601036269430051
+        ],
+        "loss": [
+          0.06217616580310881,
+          0.14507772020725387
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.49222797927461137,
+        "ci95": [
+          0.46113989637305697,
+          0.5233160621761658
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_2",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 20,
+        "tie": 151,
+        "loss": 22
+      },
+      "rates": {
+        "win": 0.10362694300518134,
+        "tie": 0.7823834196891192,
+        "loss": 0.11398963730569948
+      },
+      "rate_ci95": {
+        "win": [
+          0.06217616580310881,
+          0.14520725388600964
+        ],
+        "tie": [
+          0.7253886010362695,
+          0.8341968911917098
+        ],
+        "loss": [
+          0.07253886010362694,
+          0.15544041450777202
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.4948186528497409,
+        "ci95": [
+          0.46113989637305697,
+          0.5284974093264249
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 16,
+        "tie": 156,
+        "loss": 21
+      },
+      "rates": {
+        "win": 0.08290155440414508,
+        "tie": 0.8082901554404145,
+        "loss": 0.10880829015544041
+      },
+      "rate_ci95": {
+        "win": [
+          0.046632124352331605,
+          0.11930051813471432
+        ],
+        "tie": [
+          0.7512953367875648,
+          0.8601036269430051
+        ],
+        "loss": [
+          0.06735751295336788,
+          0.15544041450777202
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.48704663212435234,
+        "ci95": [
+          0.45595854922279794,
+          0.5181347150259067
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 26,
+        "tie": 153,
+        "loss": 14
+      },
+      "rates": {
+        "win": 0.13471502590673576,
+        "tie": 0.7927461139896373,
+        "loss": 0.07253886010362694
+      },
+      "rate_ci95": {
+        "win": [
+          0.08808290155440414,
+          0.18134715025906736
+        ],
+        "tie": [
+          0.7357512953367875,
+          0.8497409326424871
+        ],
+        "loss": [
+          0.03626943005181347,
+          0.10880829015544041
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5310880829015544,
+        "ci95": [
+          0.5,
+          0.5647668393782384
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 25,
+        "tie": 150,
+        "loss": 18
+      },
+      "rates": {
+        "win": 0.12953367875647667,
+        "tie": 0.7772020725388601,
+        "loss": 0.09326424870466321
+      },
+      "rate_ci95": {
+        "win": [
+          0.08290155440414508,
+          0.18134715025906736
+        ],
+        "tie": [
+          0.7150259067357513,
+          0.8341968911917098
+        ],
+        "loss": [
+          0.05699481865284974,
+          0.13989637305699482
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5181347150259067,
+        "ci95": [
+          0.4844559585492228,
+          0.5518134715025906
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_3",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 20,
+        "tie": 148,
+        "loss": 25
+      },
+      "rates": {
+        "win": 0.10362694300518134,
+        "tie": 0.7668393782383419,
+        "loss": 0.12953367875647667
+      },
+      "rate_ci95": {
+        "win": [
+          0.06217616580310881,
+          0.14507772020725387
+        ],
+        "tie": [
+          0.7046632124352331,
+          0.8239637305699475
+        ],
+        "loss": [
+          0.08290155440414508,
+          0.17616580310880828
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.48704663212435234,
+        "ci95": [
+          0.4533678756476684,
+          0.5207253886010362
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 15,
+        "tie": 161,
+        "loss": 17
+      },
+      "rates": {
+        "win": 0.07772020725388601,
+        "tie": 0.8341968911917098,
+        "loss": 0.08808290155440414
+      },
+      "rate_ci95": {
+        "win": [
+          0.04145077720207254,
+          0.11398963730569948
+        ],
+        "tie": [
+          0.7772020725388601,
+          0.8860103626943006
+        ],
+        "loss": [
+          0.05181347150259067,
+          0.13471502590673576
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.4948186528497409,
+        "ci95": [
+          0.4637305699481865,
+          0.5233160621761658
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 20,
+        "tie": 150,
+        "loss": 23
+      },
+      "rates": {
+        "win": 0.10362694300518134,
+        "tie": 0.7772020725388601,
+        "loss": 0.11917098445595854
+      },
+      "rate_ci95": {
+        "win": [
+          0.06217616580310881,
+          0.14507772020725387
+        ],
+        "tie": [
+          0.7202072538860104,
+          0.8341968911917098
+        ],
+        "loss": [
+          0.07772020725388601,
+          0.16580310880829016
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.49222797927461137,
+        "ci95": [
+          0.45595854922279794,
+          0.5259067357512953
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 18,
+        "tie": 151,
+        "loss": 24
+      },
+      "rates": {
+        "win": 0.09326424870466321,
+        "tie": 0.7823834196891192,
+        "loss": 0.12435233160621761
+      },
+      "rate_ci95": {
+        "win": [
+          0.05181347150259067,
+          0.13471502590673576
+        ],
+        "tie": [
+          0.7253886010362695,
+          0.8393782383419689
+        ],
+        "loss": [
+          0.08290155440414508,
+          0.17616580310880828
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.4844559585492228,
+        "ci95": [
+          0.45077720207253885,
+          0.5181347150259067
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "random_4",
+      "alpha": 1.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 21,
+        "tie": 143,
+        "loss": 29
+      },
+      "rates": {
+        "win": 0.10880829015544041,
+        "tie": 0.7409326424870466,
+        "loss": 0.15025906735751296
+      },
+      "rate_ci95": {
+        "win": [
+          0.06735751295336788,
+          0.15544041450777202
+        ],
+        "tie": [
+          0.6787564766839378,
+          0.8031088082901554
+        ],
+        "loss": [
+          0.09844559585492228,
+          0.20207253886010362
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.4792746113989637,
+        "ci95": [
+          0.44294041450777205,
+          0.5129533678756477
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 58,
+        "tie": 97,
+        "loss": 38
+      },
+      "rates": {
+        "win": 0.3005181347150259,
+        "tie": 0.5025906735751295,
+        "loss": 0.19689119170984457
+      },
+      "rate_ci95": {
+        "win": [
+          0.23834196891191708,
+          0.3628238341968905
+        ],
+        "tie": [
+          0.43523316062176165,
+          0.5699481865284974
+        ],
+        "loss": [
+          0.13989637305699482,
+          0.25906735751295334
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5518134715025906,
+        "ci95": [
+          0.5,
+          0.6010362694300518
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 61,
+        "tie": 77,
+        "loss": 55
+      },
+      "rates": {
+        "win": 0.3160621761658031,
+        "tie": 0.39896373056994816,
+        "loss": 0.2849740932642487
+      },
+      "rate_ci95": {
+        "win": [
+          0.25375647668393786,
+          0.38341968911917096
+        ],
+        "tie": [
+          0.3316062176165803,
+          0.47150259067357514
+        ],
+        "loss": [
+          0.22279792746113988,
+          0.35233160621761656
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5155440414507773,
+        "ci95": [
+          0.46113989637305697,
+          0.572538860103627
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 73,
+        "tie": 76,
+        "loss": 44
+      },
+      "rates": {
+        "win": 0.37823834196891193,
+        "tie": 0.39378238341968913,
+        "loss": 0.22797927461139897
+      },
+      "rate_ci95": {
+        "win": [
+          0.31088082901554404,
+          0.44559585492227977
+        ],
+        "tie": [
+          0.32642487046632124,
+          0.46632124352331605
+        ],
+        "loss": [
+          0.17098445595854922,
+          0.29533678756476683
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5751295336787565,
+        "ci95": [
+          0.5181347150259067,
+          0.6295336787564767
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_category",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 76,
+        "tie": 69,
+        "loss": 48
+      },
+      "rates": {
+        "win": 0.39378238341968913,
+        "tie": 0.35751295336787564,
+        "loss": 0.24870466321243523
+      },
+      "rate_ci95": {
+        "win": [
+          0.32642487046632124,
+          0.46632124352331605
+        ],
+        "tie": [
+          0.29015544041450775,
+          0.42487046632124353
+        ],
+        "loss": [
+          0.18652849740932642,
+          0.3160621761658031
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.572538860103627,
+        "ci95": [
+          0.5129533678756477,
+          0.6295336787564767
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "empathy",
+      "counts": {
+        "win": 54,
+        "tie": 101,
+        "loss": 38
+      },
+      "rates": {
+        "win": 0.27979274611398963,
+        "tie": 0.5233160621761658,
+        "loss": 0.19689119170984457
+      },
+      "rate_ci95": {
+        "win": [
+          0.21761658031088082,
+          0.34196891191709844
+        ],
+        "tie": [
+          0.45077720207253885,
+          0.5958549222797928
+        ],
+        "loss": [
+          0.14507772020725387,
+          0.2540155440414501
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5414507772020726,
+        "ci95": [
+          0.49222797927461137,
+          0.5906735751295337
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "appropriateness",
+      "counts": {
+        "win": 64,
+        "tie": 73,
+        "loss": 56
+      },
+      "rates": {
+        "win": 0.3316062176165803,
+        "tie": 0.37823834196891193,
+        "loss": 0.29015544041450775
+      },
+      "rate_ci95": {
+        "win": [
+          0.2694300518134715,
+          0.39896373056994816
+        ],
+        "tie": [
+          0.31088082901554404,
+          0.44559585492227977
+        ],
+        "loss": [
+          0.22797927461139897,
+          0.35246113989637234
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5207253886010362,
+        "ci95": [
+          0.4662564766839378,
+          0.5751295336787565
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "helpfulness",
+      "counts": {
+        "win": 67,
+        "tie": 78,
+        "loss": 48
+      },
+      "rates": {
+        "win": 0.3471502590673575,
+        "tie": 0.40414507772020725,
+        "loss": 0.24870466321243523
+      },
+      "rate_ci95": {
+        "win": [
+          0.27979274611398963,
+          0.41450777202072536
+        ],
+        "tie": [
+          0.33678756476683935,
+          0.47668393782383417
+        ],
+        "loss": [
+          0.18652849740932642,
+          0.31088082901554404
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5492227979274611,
+        "ci95": [
+          0.49222797927461137,
+          0.6062176165803109
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "oracle_joint",
+      "alpha": 0.0,
+      "reference": "none",
+      "score": "overall_quality",
+      "counts": {
+        "win": 69,
+        "tie": 75,
+        "loss": 49
+      },
+      "rates": {
+        "win": 0.35751295336787564,
+        "tie": 0.38860103626943004,
+        "loss": 0.2538860103626943
+      },
+      "rate_ci95": {
+        "win": [
+          0.29015544041450775,
+          0.42487046632124353
+        ],
+        "tie": [
+          0.32124352331606215,
+          0.45595854922279794
+        ],
+        "loss": [
+          0.19676165803108808,
+          0.3160621761658031
+        ]
+      },
+      "preference_half_ties": {
+        "mean": 0.5518134715025906,
+        "ci95": [
+          0.49740932642487046,
+          0.6062176165803109
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "category",
+      "reference": "mean_random_seeds",
+      "score": "empathy",
+      "paired_score_difference": {
+        "mean": -0.025906735751295346,
+        "ci95": [
+          -0.09948186528497409,
+          0.04147668393782369
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "category",
+      "reference": "mean_random_seeds",
+      "score": "appropriateness",
+      "paired_score_difference": {
+        "mean": -0.024870466321243526,
+        "ci95": [
+          -0.09119170984455956,
+          0.03523316062176164
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "category",
+      "reference": "mean_random_seeds",
+      "score": "helpfulness",
+      "paired_score_difference": {
+        "mean": -0.014507772020725384,
+        "ci95": [
+          -0.08914507772020727,
+          0.057020725388600896
+        ],
+        "n_conversations": 193
+      }
+    },
+    {
+      "condition": "category",
+      "reference": "mean_random_seeds",
+      "score": "overall_quality",
+      "paired_score_difference": {
+        "mean": -0.026943005181347138,
+        "ci95": [
+          -0.10362694300518134,
+          0.043523316062176166
+        ],
+        "n_conversations": 193
+      }
+    }
+  ],
+  "intensity_name": "initial_intensity",
+  "note": "One task per conversation. Paired conversation bootstrap; descriptive unadjusted intervals. Small intensity cells are exploratory. All per-seed contrasts are retained."
+}

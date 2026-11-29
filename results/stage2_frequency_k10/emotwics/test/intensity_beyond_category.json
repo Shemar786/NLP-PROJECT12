@@ -1,0 +1,834 @@
+[
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "all",
+    "metric": "empathy",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "all",
+    "metric": "appropriateness",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "all",
+    "metric": "helpfulness",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "all",
+    "metric": "overall_quality",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "low",
+    "metric": "empathy",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "low",
+    "metric": "appropriateness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "low",
+    "metric": "helpfulness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "low",
+    "metric": "overall_quality",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "medium",
+    "metric": "empathy",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "medium",
+    "metric": "appropriateness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "medium",
+    "metric": "helpfulness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "medium",
+    "metric": "overall_quality",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "high",
+    "metric": "empathy",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "high",
+    "metric": "appropriateness",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "high",
+    "metric": "helpfulness",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity",
+    "reference": "category",
+    "band": "high",
+    "metric": "overall_quality",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "all",
+    "metric": "empathy",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "all",
+    "metric": "appropriateness",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "all",
+    "metric": "helpfulness",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "all",
+    "metric": "overall_quality",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "low",
+    "metric": "empathy",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "low",
+    "metric": "appropriateness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "low",
+    "metric": "helpfulness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "low",
+    "metric": "overall_quality",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "medium",
+    "metric": "empathy",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "medium",
+    "metric": "appropriateness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "medium",
+    "metric": "helpfulness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "medium",
+    "metric": "overall_quality",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "high",
+    "metric": "empathy",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "high",
+    "metric": "appropriateness",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "high",
+    "metric": "helpfulness",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint",
+    "reference": "category",
+    "band": "high",
+    "metric": "overall_quality",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "empathy",
+    "n": 200,
+    "difference": -0.025,
+    "ci95": [
+      -0.06,
+      0.005
+    ],
+    "p_permutation": 0.24875124875124874
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "appropriateness",
+    "n": 200,
+    "difference": -0.03,
+    "ci95": [
+      -0.06012499999999999,
+      0.005
+    ],
+    "p_permutation": 0.16183816183816183
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "helpfulness",
+    "n": 200,
+    "difference": -0.025,
+    "ci95": [
+      -0.06,
+      0.01
+    ],
+    "p_permutation": 0.2987012987012987
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "overall_quality",
+    "n": 200,
+    "difference": -0.025,
+    "ci95": [
+      -0.065,
+      0.015
+    ],
+    "p_permutation": 0.38161838161838163
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "empathy",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "appropriateness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "helpfulness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "overall_quality",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "empathy",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "appropriateness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "helpfulness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "overall_quality",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "empathy",
+    "n": 56,
+    "difference": -0.08928571428571429,
+    "ci95": [
+      -0.21428571428571427,
+      0.017857142857142856
+    ],
+    "p_permutation": 0.22577422577422576
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "appropriateness",
+    "n": 56,
+    "difference": -0.10714285714285714,
+    "ci95": [
+      -0.23214285714285715,
+      0.0
+    ],
+    "p_permutation": 0.13586413586413587
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "helpfulness",
+    "n": 56,
+    "difference": -0.08928571428571429,
+    "ci95": [
+      -0.21428571428571427,
+      0.03571428571428571
+    ],
+    "p_permutation": 0.3066933066933067
+  },
+  {
+    "condition": "intensity_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "overall_quality",
+    "n": 56,
+    "difference": -0.08928571428571429,
+    "ci95": [
+      -0.25,
+      0.05357142857142857
+    ],
+    "p_permutation": 0.37462537462537465
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "empathy",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "appropriateness",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "helpfulness",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "all",
+    "metric": "overall_quality",
+    "n": 200,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "empathy",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "appropriateness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "helpfulness",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "low",
+    "metric": "overall_quality",
+    "n": 3,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "empathy",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "appropriateness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "helpfulness",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "medium",
+    "metric": "overall_quality",
+    "n": 141,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "empathy",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "appropriateness",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "helpfulness",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  },
+  {
+    "condition": "joint_oracle",
+    "reference": "category_oracle",
+    "band": "high",
+    "metric": "overall_quality",
+    "n": 56,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "p_permutation": 1.0
+  }
+]

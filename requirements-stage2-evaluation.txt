@@ -1,0 +1,4 @@
+-r requirements-capability.txt
+bert-score>=0.3.13,<0.4
+rouge-score>=0.1.2,<0.2
+tqdm>=4.66

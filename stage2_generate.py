@@ -23,6 +23,7 @@ import numpy as np
 import torch
 from emotion_common import (load_dataset,aligned,load_manifest,load_features,load_token_stats,stage1_dir,STAGE1,STAGE2,ROOT,write_json,
     category_ranking,fit_category,dense)
+from stage2_protocol import digest, file_digest, lock_config
 from gemma_sae import add_model_args,resolve_device,load_gemma,load_sae,decoder_layers,Steerer
 
 STEERED=['category_oracle','category_predicted','intensity','combined']
@@ -52,19 +53,17 @@ def build_prompt(shots,message,emotion=None,intensity=None):
 
 def stratified_sample(ds,split,n,seed,allowed):
     """Proportional allocation over (emotion, intensity) strata, at least one per emotion; only Stage-1 extracted rows."""
-    rows=np.where((ds.split==split)&np.isfinite(ds.intensity)&np.isin(ds.ids,list(allowed)))[0];rng=np.random.default_rng(seed)
+    rows=np.where((ds.split==split)&np.isfinite(ds.intensity)&np.isin(ds.ids,list(allowed)))[0]
+    if n < 1 or not len(rows):raise ValueError('Sample size must be positive and split nonempty')
+    n=min(n,len(rows));rng=np.random.default_rng(seed)
     strata={}
     for i in rows:strata.setdefault((ds.y[i],int(ds.intensity[i])),[]).append(i)
-    keys=sorted(strata);quota={k:n*len(strata[k])/len(rows) for k in keys};take={k:int(quota[k]) for k in keys}
-    for e in sorted(set(ds.y[rows])):
-        if sum(take[k] for k in keys if k[0]==e)==0:take[max((k for k in keys if k[0]==e),key=lambda k:len(strata[k]))]+=1
-    for k in sorted(keys,key=lambda k:take[k]-quota[k]):
-        if sum(take.values())>=n:break
-        if take[k]<len(strata[k]):take[k]+=1
+    keys=sorted(strata);quota={k:n*len(strata[k])/len(rows) for k in keys}
+    take={k:int(quota[k]) for k in keys}
+    for k in sorted(keys,key=lambda k: (-(quota[k]-take[k]),k))[:n-sum(take.values())]:take[k]+=1
     chosen=[]
-    for k in keys:
-        c=list(strata[k]);rng.shuffle(c);chosen.extend(c[:take[k]])
-    return sorted(chosen,key=lambda i:int(ds.ids[i]))
+    for k in keys:chosen.extend(rng.permutation(strata[k])[:take[k]].tolist())
+    return sorted(chosen,key=lambda i:str(ds.ids[i]))
 
 def predicted_labels(manifest,layer,pooling,rows_ids,ks=(32,128,512)):
     """Stage-1 category probe (training fit, validation-chosen k and C) applied to the sampled inputs."""
@@ -89,7 +88,12 @@ class RandomMatcher:
         out=[]
         for s in range(n_sets):
             rng=np.random.default_rng(seed*1000+s)
-            R=[int(rng.choice(self.pools[self.bin[j]] if len(self.pools[self.bin[j]]) else self.eligible)) for j in selected]
+            R=[]
+            for j in selected:
+                pool=np.setdiff1d(self.pools[self.bin[j]],R)
+                if not len(pool):pool=np.setdiff1d(self.eligible,R)
+                if not len(pool):raise ValueError('Insufficient random control features')
+                R.append(int(rng.choice(pool)))
             out.append((R,self.size(selected)/max(self.size(R),1e-12)))
         return out
 
@@ -102,24 +106,41 @@ def main(args):
     out=STAGE2/args.split;out.mkdir(parents=True,exist_ok=True)
     ds=load_dataset('esconv',manifest['split_seed']);raw=json.loads((ROOT/'data/ESConv.json').read_text())
     sample_path=out/'sample.json'
-    if sample_path.exists():sample=json.loads(sample_path.read_text())
+    if sample_path.exists():
+        sample=json.loads(sample_path.read_text())
+        expected=stratified_sample(ds,args.split,args.n,args.seed,set(manifest['ids']))
+        if sample['ids'] != [str(ds.ids[i]) for i in expected]:raise ValueError('Sample size/seed changed; use a new output root')
     else:
         rows=stratified_sample(ds,args.split,args.n,args.seed,set(manifest['ids']));sample={'split':args.split,'ids':[ds.ids[i] for i in rows]};write_json(sample_path,sample)
     rows=ds.index(sample['ids'])
     shots_path=STAGE2/'prompt_shots.json'
     if shots_path.exists():shots=json.loads(shots_path.read_text())
     else:shots=choose_shots(ds,raw,args.shots,args.seed,set());write_json(shots_path,shots)
+    if shots!=choose_shots(ds,raw,args.shots,args.seed,set()):raise ValueError('Few-shot configuration changed')
     predicted,probe_info=predicted_labels(manifest,layer,sets['pooling'],sample['ids'])
     if args.split=='test':
         frozen=json.loads((STAGE2/'frozen_config.json').read_text());alpha_of=frozen['alpha']
+        for name,sha in frozen.get('validation_files',{}).items():
+            if file_digest(STAGE2/'validation'/name)!=sha:raise ValueError('Validation changed after freezing: '+name)
+
         # Test reuses the validation steering unit so frozen alphas keep their meaning.
         val_unit=json.loads((STAGE2/'validation/generation_config.json').read_text()).get('unit_name','sd')
         if args.unit!=val_unit:print(f'Using validation steering unit {val_unit!r} (not {args.unit!r})');args.unit=val_unit
-        plan=[(c,alpha_of.get(c,alpha_of.get('category_predicted'))) for c in args.conditions]
+        plan=[(c,alpha_of[c]) for c in args.conditions]
     else:
         plan=[(c,a) for c in args.conditions for a in ([0.] if c in ('none','prompt_gt') else args.alphas)]
     random_conditions=[f'random_{s}' for s in range(args.random_sets)]
     if 'random' in args.conditions:plan=[(c,a) for c,a in plan if c!='random']+[(r,a) for c,a in plan if c=='random' for r in random_conditions]
+    if not set(args.conditions)<=set(['none','prompt_gt','random','shuffled_label']+STEERED):
+        raise ValueError('Unknown condition; random expands to random_0,...')
+    contract={'version':2,'layer':layer,'pooling':sets['pooling'],'feature_sets':digest(sets),
+        'manifest':digest(manifest),'token_stats':file_digest(stage1_dir('esconv')/f'layer_{layer}/token_stats.npz'),
+        'unit':args.unit,'seed':args.seed,'shots':shots,'header':HEADER,'conditions':args.conditions,
+        'random_sets':args.random_sets,'max_new_tokens':args.max_new_tokens,'repetition_penalty':args.repetition_penalty,
+        'model_dir':args.model_dir,'sae_dir':args.sae_dir,'dtype':args.dtype,'target_l0':args.target_l0}
+    if args.split=='test' and frozen.get('contract')!=contract:
+        raise ValueError('Test protocol differs from frozen validation protocol (or freeze is legacy)')
+    lock_config(out/'protocol.json',{'contract':contract,'plan':plan,'sample':sample},[out/'generations.jsonl'])
     tok,model,model_info=load_gemma(args,device);tok.padding_side='left'
     if tok.pad_token is None:tok.pad_token=tok.eos_token
     sae,sae_info=load_sae(layer,args,device);dec_norm=sae.p['W_dec'].norm(dim=1).cpu().numpy()
@@ -127,11 +148,11 @@ def main(args):
     all_real={j for v in [*sets['category'].values(),sets['intensity_pos'],sets['intensity_neg']] for j in v}
     matcher=RandomMatcher(stats,dec_norm,all_real,unit)
     randoms={i:matcher.sets(sets['category'][predicted[ds.ids[i]]],args.random_sets,int(ds.ids[i])+args.seed) for i in rows}
-    config={'layer':layer,'pooling':sets['pooling'],'sae':sae_info,'model':model_info,'k':sets['k'],'unit_name':args.unit,'unit':{'sd':'token-level training SD of SAE activation','active_mean':'training mean SAE activation when active'}[args.unit],
+    config={'contract':contract,'layer':layer,'pooling':sets['pooling'],'sae':sae_info,'model':model_info,'k':sets['k'],'unit_name':args.unit,'unit':{'sd':'token-level training SD of SAE activation','active_mean':'training mean SAE activation when active'}[args.unit],
         'decoder_row_norm':{'min':float(dec_norm.min()),'max':float(dec_norm.max()),'mean':float(dec_norm.mean())},'probe':probe_info,
         'decoding':{'greedy':True,'max_new_tokens':args.max_new_tokens,'repetition_penalty':args.repetition_penalty,'stop':'first newline'},
         'plan':plan,'shots':[s['id'] for s in shots],'header':HEADER}
-    write_json(out/'generation_config.json',config)
+    lock_config(out/'generation_config.json',config,[out/'generations.jsonl'])
     gen_path=out/'generations.jsonl';done=set()
     if gen_path.exists():done={(r['condition'],r['alpha'],r['id']) for r in map(json.loads,gen_path.read_text().splitlines())}
     def features_for(cond,i,alpha):
@@ -166,7 +187,7 @@ def main(args):
                     rec={'id':ds.ids[i],'condition':cond,'alpha':alpha,'split':args.split,'emotion':ds.y[i],'intensity':float(ds.intensity[i]),'predicted_emotion':predicted[ds.ids[i]],
                          'seeker':msgs[r],'response':text,'features':[int(j) for j in feats[r][0]],'coefficients':[float(c) for c in feats[r][1]],
                          'steer_delta_norm':None if stat is None else stat[0][r],'steer_abs_dz':None if stat is None else stat[1][r],
-                         'prompt_sha1':hashlib.sha1(prompts[r].encode()).hexdigest()[:12]}
+                         'protocol_sha256':digest(contract),'prompt_sha1':hashlib.sha1(prompts[r].encode()).hexdigest()[:12]}
                     fh.write(json.dumps(rec)+'\n')
                 fh.flush()
             print(f'{args.split} {cond} alpha={alpha} done ({time.perf_counter()-start:.0f}s)',flush=True)

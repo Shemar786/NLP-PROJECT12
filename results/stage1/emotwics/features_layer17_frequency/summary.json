@@ -1,0 +1,35 @@
+{
+  "dataset": "emotwics",
+  "layer": 17,
+  "pooling": "sae_frequency",
+  "active_features": 10306,
+  "type_counts": {
+    "intensity": 159,
+    "category": 516,
+    "both": 47,
+    "none": 9584
+  },
+  "category_significant_per_label": {
+    "Anger": 72,
+    "Annoyance": 50,
+    "Desire": 80,
+    "Disappointment": 46,
+    "Gratitude": 228,
+    "Joy": 69,
+    "Nervousness": 57,
+    "Neutral": 221,
+    "Relief": 137
+  },
+  "intensity_within_q_below_05": 289,
+  "intensity_perm_p_below_05": 1447,
+  "intensity_adjusted_q_below_05": 341,
+  "thresholds": {
+    "min_auroc": 0.6,
+    "min_val_auroc": 0.55,
+    "min_sign_consistency": 0.6,
+    "max_category_deviation": 0.15,
+    "min_frequency": 0.01,
+    "permutations": 1000
+  },
+  "note": "Feature names require inspection of feature_examples.json; associations are not causal evidence."
+}

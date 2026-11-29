@@ -1,0 +1,2046 @@
+{
+  "10004:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.1720924377441406
+  },
+  "102:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1199018955230713
+  },
+  "105:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.971853733062744
+  },
+  "10508:0": {
+    "category": [
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.1891403198242188
+  },
+  "10588:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.027020215988159
+  },
+  "10591:0": {
+    "category": [
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.1923727989196777
+  },
+  "1062:0": {
+    "category": [
+      "Disappointment"
+    ],
+    "arousal": 3.1043145656585693
+  },
+  "10730:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.98771595954895
+  },
+  "10764:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.926603078842163
+  },
+  "10779:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.22685170173645
+  },
+  "10793:2": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.841301918029785
+  },
+  "126:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1058318614959717
+  },
+  "1301:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.4966065883636475
+  },
+  "1317:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.090595245361328
+  },
+  "1348:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.691754102706909
+  },
+  "1362:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Desire",
+      "Nervousness"
+    ],
+    "arousal": 5.0
+  },
+  "1385:0": {
+    "category": [
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.319809675216675
+  },
+  "1416:0": {
+    "category": [
+      "Disappointment",
+      "Nervousness"
+    ],
+    "arousal": 3.2460601329803467
+  },
+  "1540:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.3733716011047363
+  },
+  "1544:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0310914516448975
+  },
+  "1633:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.114009380340576
+  },
+  "1746:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.592078685760498
+  },
+  "1761:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.1403913497924805
+  },
+  "1840:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 4.107059478759766
+  },
+  "1866:0": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.215836524963379
+  },
+  "1980:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.153261661529541
+  },
+  "2118:0": {
+    "category": [
+      "Gratitude",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 3.89176082611084
+  },
+  "2391:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Gratitude"
+    ],
+    "arousal": 4.307112216949463
+  },
+  "2532:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9905953407287598
+  },
+  "26:0": {
+    "category": [
+      "Desire",
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.3304121494293213
+  },
+  "261:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.2542824745178223
+  },
+  "2757:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.4187686443328857
+  },
+  "2821:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.264652729034424
+  },
+  "3052:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.837963342666626
+  },
+  "3119:2": {
+    "category": [
+      "Annoyance",
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.2257981300354004
+  },
+  "3127:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Desire",
+      "Disappointment"
+    ],
+    "arousal": 4.459256649017334
+  },
+  "322:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.374498128890991
+  },
+  "3377:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0826313495635986
+  },
+  "3785:2": {
+    "category": [
+      "Desire",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 3.649153709411621
+  },
+  "3807:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.976449966430664
+  },
+  "3891:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.3155529499053955
+  },
+  "4023:2": {
+    "category": [
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.174319267272949
+  },
+  "4067:0": {
+    "category": [
+      "Annoyance",
+      "Nervousness"
+    ],
+    "arousal": 3.6143858432769775
+  },
+  "4162:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 3.5514321327209473
+  },
+  "4171:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 4.384732246398926
+  },
+  "4221:0": {
+    "category": [
+      "Gratitude",
+      "Joy"
+    ],
+    "arousal": 3.421656370162964
+  },
+  "4284:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.5599143505096436
+  },
+  "4290:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.4831292629241943
+  },
+  "4407:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.094585418701172
+  },
+  "4410:0": {
+    "category": [
+      "Desire",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 3.1893088817596436
+  },
+  "4427:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.223796844482422
+  },
+  "4543:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.24546217918396
+  },
+  "4596:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.813455820083618
+  },
+  "4668:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.2473926544189453
+  },
+  "4716:2": {
+    "category": [
+      "Gratitude",
+      "Joy"
+    ],
+    "arousal": 3.563537120819092
+  },
+  "4881:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.165945053100586
+  },
+  "4927:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.363863945007324
+  },
+  "4928:1": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 4.279708385467529
+  },
+  "5081:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.3945014476776123
+  },
+  "5223:0": {
+    "category": [
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.3210806846618652
+  },
+  "5297:0": {
+    "category": [
+      "Annoyance",
+      "Nervousness"
+    ],
+    "arousal": 3.200207233428955
+  },
+  "5567:0": {
+    "category": [
+      "Desire",
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.568002700805664
+  },
+  "5633:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.957488536834717
+  },
+  "582:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 4.086536884307861
+  },
+  "5928:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9669909477233887
+  },
+  "6065:4": {
+    "category": [
+      "Disappointment",
+      "Relief"
+    ],
+    "arousal": 3.268139362335205
+  },
+  "6369:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 4.415338516235352
+  },
+  "6553:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Gratitude"
+    ],
+    "arousal": 5.0
+  },
+  "6572:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1001596450805664
+  },
+  "672:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment",
+      "Nervousness"
+    ],
+    "arousal": 3.125232458114624
+  },
+  "6816:0": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.070634603500366
+  },
+  "6837:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.097398281097412
+  },
+  "6852:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Nervousness"
+    ],
+    "arousal": 5.0
+  },
+  "6865:0": {
+    "category": [
+      "Desire",
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.315023183822632
+  },
+  "6883:0": {
+    "category": [
+      "Desire",
+      "Joy",
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.142688274383545
+  },
+  "6908:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.244951009750366
+  },
+  "691:0": {
+    "category": [
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.258929967880249
+  },
+  "6936:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.7322263717651367
+  },
+  "6978:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.054063320159912
+  },
+  "6999:2": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.665536880493164
+  },
+  "7096:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.1900644302368164
+  },
+  "7306:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.153292179107666
+  },
+  "7407:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Nervousness"
+    ],
+    "arousal": 3.8737292289733887
+  },
+  "7420:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.8958053588867188
+  },
+  "7673:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.3213319778442383
+  },
+  "7794:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.2160372734069824
+  },
+  "7866:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.030923843383789
+  },
+  "7879:0": {
+    "category": [
+      "Annoyance",
+      "Relief"
+    ],
+    "arousal": 3.6095809936523438
+  },
+  "7958:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.2066903114318848
+  },
+  "7982:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.476985454559326
+  },
+  "8054:0": {
+    "category": [
+      "Gratitude",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 3.946244716644287
+  },
+  "8125:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Desire",
+      "Nervousness"
+    ],
+    "arousal": 4.410663604736328
+  },
+  "8146:0": {
+    "category": [
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.0812885761260986
+  },
+  "9144:4": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.8826634883880615
+  },
+  "9218:0": {
+    "category": [
+      "Anger"
+    ],
+    "arousal": 3.761460781097412
+  },
+  "9594:3": {
+    "category": [
+      "Disappointment",
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.1733648777008057
+  },
+  "9738:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.3378965854644775
+  },
+  "9797:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.034456729888916
+  },
+  "9832:0": {
+    "category": [
+      "Desire",
+      "Gratitude",
+      "Joy",
+      "Nervousness",
+      "Relief"
+    ],
+    "arousal": 3.2340919971466064
+  },
+  "9923:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.4520761966705322
+  },
+  "10108:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.399911642074585
+  },
+  "10504:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.002023696899414
+  },
+  "10513:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.4442923069000244
+  },
+  "10575:2": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.363398790359497
+  },
+  "10605:0": {
+    "category": [
+      "Annoyance",
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.23213529586792
+  },
+  "10624:0": {
+    "category": [
+      "Annoyance",
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.3453638553619385
+  },
+  "10746:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1006553173065186
+  },
+  "1092:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9747796058654785
+  },
+  "115:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0281717777252197
+  },
+  "1207:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.020583152770996
+  },
+  "1236:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.4489946365356445
+  },
+  "1254:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.3640801906585693
+  },
+  "1260:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.114622116088867
+  },
+  "1425:0": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.4714066982269287
+  },
+  "143:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.2833731174468994
+  },
+  "1455:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0135791301727295
+  },
+  "1473:6": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.0779829025268555
+  },
+  "1571:0": {
+    "category": [
+      "Anger",
+      "Desire",
+      "Joy"
+    ],
+    "arousal": 4.307981491088867
+  },
+  "1578:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0020837783813477
+  },
+  "1594:2": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.4587645530700684
+  },
+  "1641:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 2.9939613342285156
+  },
+  "167:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.439626693725586
+  },
+  "168:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.2185139656066895
+  },
+  "1682:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.04679536819458
+  },
+  "1698:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.4948136806488037
+  },
+  "1759:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Nervousness"
+    ],
+    "arousal": 3.541860580444336
+  },
+  "1764:2": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.2314748764038086
+  },
+  "1771:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 3.397545099258423
+  },
+  "1807:2": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.2287068367004395
+  },
+  "1829:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Joy",
+      "Nervousness",
+      "Relief"
+    ],
+    "arousal": 3.194441318511963
+  },
+  "1910:0": {
+    "category": [
+      "Annoyance",
+      "Joy"
+    ],
+    "arousal": 3.281412124633789
+  },
+  "1946:6": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.0887064933776855
+  },
+  "1947:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.44539475440979
+  },
+  "1949:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 4.012194633483887
+  },
+  "1960:1": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Desire",
+      "Joy",
+      "Nervousness"
+    ],
+    "arousal": 4.566141605377197
+  },
+  "2004:2": {
+    "category": [
+      "Desire",
+      "Neutral"
+    ],
+    "arousal": 3.2483062744140625
+  },
+  "2038:0": {
+    "category": [
+      "Anger",
+      "Neutral"
+    ],
+    "arousal": 3.157296657562256
+  },
+  "2086:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.096083164215088
+  },
+  "2163:0": {
+    "category": [
+      "Disappointment",
+      "Nervousness"
+    ],
+    "arousal": 3.492344856262207
+  },
+  "2191:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment",
+      "Relief"
+    ],
+    "arousal": 4.239304065704346
+  },
+  "220:0": {
+    "category": [
+      "Desire",
+      "Neutral"
+    ],
+    "arousal": 3.305819272994995
+  },
+  "2237:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.038992404937744
+  },
+  "2246:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.119295358657837
+  },
+  "2271:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.337754487991333
+  },
+  "2281:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.923882007598877
+  },
+  "2300:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.6770172119140625
+  },
+  "2379:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.92615008354187
+  },
+  "2383:0": {
+    "category": [
+      "Anger",
+      "Disappointment"
+    ],
+    "arousal": 3.6862998008728027
+  },
+  "2420:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.025146007537842
+  },
+  "2433:0": {
+    "category": [
+      "Desire",
+      "Joy",
+      "Nervousness",
+      "Relief"
+    ],
+    "arousal": 3.6395394802093506
+  },
+  "2460:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 4.115110874176025
+  },
+  "248:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.2096307277679443
+  },
+  "2519:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Relief"
+    ],
+    "arousal": 3.446913719177246
+  },
+  "2566:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Disappointment",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 3.4127848148345947
+  },
+  "2722:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1912646293640137
+  },
+  "273:0": {
+    "category": [
+      "Annoyance",
+      "Nervousness"
+    ],
+    "arousal": 3.804396629333496
+  },
+  "2753:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Joy"
+    ],
+    "arousal": 3.505807638168335
+  },
+  "2869:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.4492552280426025
+  },
+  "288:0": {
+    "category": [
+      "Gratitude",
+      "Joy"
+    ],
+    "arousal": 3.6908700466156006
+  },
+  "2886:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.8604297637939453
+  },
+  "304:2": {
+    "category": [
+      "Anger"
+    ],
+    "arousal": 3.7813639640808105
+  },
+  "305:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.411139965057373
+  },
+  "3078:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.993440628051758
+  },
+  "3107:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0203664302825928
+  },
+  "3209:0": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.3609371185302734
+  },
+  "3285:0": {
+    "category": [
+      "Annoyance",
+      "Desire"
+    ],
+    "arousal": 3.3082573413848877
+  },
+  "3356:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.7758262157440186
+  },
+  "3514:0": {
+    "category": [
+      "Gratitude",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 4.162084579467773
+  },
+  "3569:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.2621665000915527
+  },
+  "3574:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Gratitude"
+    ],
+    "arousal": 3.116647481918335
+  },
+  "3693:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 4.135201454162598
+  },
+  "3815:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1818909645080566
+  },
+  "3820:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 4.057102203369141
+  },
+  "3827:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Disappointment",
+      "Gratitude"
+    ],
+    "arousal": 3.285923957824707
+  },
+  "3878:2": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.510897636413574
+  },
+  "3982:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.229820728302002
+  },
+  "4012:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.3164710998535156
+  },
+  "4076:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Gratitude"
+    ],
+    "arousal": 3.7511146068573
+  },
+  "4173:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.149075984954834
+  },
+  "4197:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.390366315841675
+  },
+  "4255:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Desire",
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 4.2213640213012695
+  },
+  "4397:0": {
+    "category": [
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.192124366760254
+  },
+  "446:0": {
+    "category": [
+      "Desire",
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.408769369125366
+  },
+  "4484:0": {
+    "category": [
+      "Desire",
+      "Neutral"
+    ],
+    "arousal": 3.2776095867156982
+  },
+  "4544:0": {
+    "category": [
+      "Gratitude",
+      "Joy",
+      "Nervousness"
+    ],
+    "arousal": 3.4628217220306396
+  },
+  "4545:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0085442066192627
+  },
+  "463:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.044825553894043
+  },
+  "4680:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.3313028812408447
+  },
+  "4700:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.168774127960205
+  },
+  "4722:0": {
+    "category": [
+      "Desire",
+      "Neutral",
+      "Relief"
+    ],
+    "arousal": 3.5439536571502686
+  },
+  "475:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9696245193481445
+  },
+  "478:1": {
+    "category": [
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 3.5550646781921387
+  },
+  "4826:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.5532023906707764
+  },
+  "4875:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.5105865001678467
+  },
+  "4906:4": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0553815364837646
+  },
+  "4926:0": {
+    "category": [
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.200178861618042
+  },
+  "5053:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9413108825683594
+  },
+  "5074:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0934414863586426
+  },
+  "5102:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.5547869205474854
+  },
+  "5122:0": {
+    "category": [
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.1599655151367188
+  },
+  "5147:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 3.146569013595581
+  },
+  "5189:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 3.6362900733947754
+  },
+  "5232:0": {
+    "category": [
+      "Gratitude",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 4.078790664672852
+  },
+  "5252:2": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.319976806640625
+  },
+  "5287:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.149840831756592
+  },
+  "5326:0": {
+    "category": [
+      "Annoyance",
+      "Desire"
+    ],
+    "arousal": 3.313199758529663
+  },
+  "534:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.126934766769409
+  },
+  "5345:0": {
+    "category": [
+      "Annoyance",
+      "Gratitude"
+    ],
+    "arousal": 3.0761351585388184
+  },
+  "5356:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.8702127933502197
+  },
+  "5364:0": {
+    "category": [
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.189685821533203
+  },
+  "5369:0": {
+    "category": [
+      "Annoyance",
+      "Neutral"
+    ],
+    "arousal": 2.965543508529663
+  },
+  "5377:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0533926486968994
+  },
+  "543:0": {
+    "category": [
+      "Desire",
+      "Neutral"
+    ],
+    "arousal": 3.1119771003723145
+  },
+  "5448:0": {
+    "category": [
+      "Desire",
+      "Gratitude"
+    ],
+    "arousal": 3.171165943145752
+  },
+  "555:0": {
+    "category": [
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.340099573135376
+  },
+  "5582:0": {
+    "category": [
+      "Desire",
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.727429151535034
+  },
+  "5605:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0362589359283447
+  },
+  "5611:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.041226625442505
+  },
+  "5612:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 4.03986930847168
+  },
+  "5649:12": {
+    "category": [
+      "Anger",
+      "Desire",
+      "Joy",
+      "Nervousness",
+      "Relief"
+    ],
+    "arousal": 3.435210943222046
+  },
+  "5685:0": {
+    "category": [
+      "Neutral",
+      "Relief"
+    ],
+    "arousal": 3.1118857860565186
+  },
+  "5701:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Disappointment",
+      "Joy"
+    ],
+    "arousal": 3.995438575744629
+  },
+  "5711:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.938153028488159
+  },
+  "5787:0": {
+    "category": [
+      "Desire",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 4.1980485916137695
+  },
+  "5930:0": {
+    "category": [
+      "Desire",
+      "Neutral"
+    ],
+    "arousal": 2.9808671474456787
+  },
+  "5931:0": {
+    "category": [
+      "Neutral",
+      "Relief"
+    ],
+    "arousal": 3.1546244621276855
+  },
+  "5938:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.591588020324707
+  },
+  "5945:0": {
+    "category": [
+      "Disappointment",
+      "Nervousness"
+    ],
+    "arousal": 3.1592822074890137
+  },
+  "5980:0": {
+    "category": [
+      "Desire",
+      "Joy",
+      "Nervousness",
+      "Neutral"
+    ],
+    "arousal": 3.7138781547546387
+  },
+  "6084:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.248758316040039
+  },
+  "6107:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.106441020965576
+  },
+  "6109:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1722488403320312
+  },
+  "6145:2": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.201420783996582
+  },
+  "6169:0": {
+    "category": [
+      "Desire",
+      "Neutral",
+      "Relief"
+    ],
+    "arousal": 3.0291354656219482
+  },
+  "6229:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Nervousness"
+    ],
+    "arousal": 3.2988593578338623
+  },
+  "6403:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.6069788932800293
+  },
+  "6432:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9784529209136963
+  },
+  "6436:1": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1026501655578613
+  },
+  "6535:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.939040184020996
+  },
+  "6568:0": {
+    "category": [
+      "Joy"
+    ],
+    "arousal": 3.2451651096343994
+  },
+  "6583:0": {
+    "category": [
+      "Annoyance",
+      "Desire",
+      "Neutral"
+    ],
+    "arousal": 3.33549165725708
+  },
+  "6617:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.084429979324341
+  },
+  "6708:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.254204750061035
+  },
+  "6751:0": {
+    "category": [
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.323808431625366
+  },
+  "6776:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.9455690383911133
+  },
+  "6783:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.033527374267578
+  },
+  "6800:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.108525276184082
+  },
+  "6813:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.146907091140747
+  },
+  "6850:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9737887382507324
+  },
+  "6922:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1301355361938477
+  },
+  "693:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Joy"
+    ],
+    "arousal": 4.325263023376465
+  },
+  "6943:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.050504207611084
+  },
+  "6976:0": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.2582013607025146
+  },
+  "6985:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0799596309661865
+  },
+  "7002:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.410693645477295
+  },
+  "7065:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Joy"
+    ],
+    "arousal": 3.4729807376861572
+  },
+  "718:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9970741271972656
+  },
+  "7263:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1073553562164307
+  },
+  "7329:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.062436103820801
+  },
+  "7342:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1847338676452637
+  },
+  "7366:0": {
+    "category": [
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.170846939086914
+  },
+  "7418:0": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.083923101425171
+  },
+  "7642:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1231226921081543
+  },
+  "7786:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.2161476612091064
+  },
+  "7908:0": {
+    "category": [
+      "Annoyance",
+      "Desire"
+    ],
+    "arousal": 3.3285248279571533
+  },
+  "798:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.8940770626068115
+  },
+  "8006:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1931042671203613
+  },
+  "8111:0": {
+    "category": [
+      "Disappointment",
+      "Neutral"
+    ],
+    "arousal": 3.292126417160034
+  },
+  "8129:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9548637866973877
+  },
+  "8136:1": {
+    "category": [
+      "Disappointment",
+      "Nervousness"
+    ],
+    "arousal": 3.3235867023468018
+  },
+  "841:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.987607479095459
+  },
+  "87:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.99271297454834
+  },
+  "889:1": {
+    "category": [
+      "Joy",
+      "Neutral"
+    ],
+    "arousal": 3.1963086128234863
+  },
+  "894:4": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.0680460929870605
+  },
+  "9029:0": {
+    "category": [
+      "Anger",
+      "Annoyance"
+    ],
+    "arousal": 3.53572154045105
+  },
+  "9065:0": {
+    "category": [
+      "Desire",
+      "Gratitude",
+      "Joy"
+    ],
+    "arousal": 3.692538261413574
+  },
+  "9131:0": {
+    "category": [
+      "Desire",
+      "Joy"
+    ],
+    "arousal": 3.5130748748779297
+  },
+  "9257:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9346413612365723
+  },
+  "927:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.374277353286743
+  },
+  "9313:2": {
+    "category": [
+      "Gratitude",
+      "Joy"
+    ],
+    "arousal": 3.6522583961486816
+  },
+  "9344:0": {
+    "category": [],
+    "arousal": 3.5829579830169678
+  },
+  "9371:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.863708019256592
+  },
+  "9404:0": {
+    "category": [
+      "Annoyance",
+      "Disappointment"
+    ],
+    "arousal": 3.0890209674835205
+  },
+  "9467:0": {
+    "category": [
+      "Annoyance",
+      "Joy",
+      "Relief"
+    ],
+    "arousal": 3.777719259262085
+  },
+  "9520:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 2.9433727264404297
+  },
+  "953:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.235273838043213
+  },
+  "9603:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0727152824401855
+  },
+  "9614:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.1811938285827637
+  },
+  "9723:0": {
+    "category": [
+      "Anger",
+      "Annoyance",
+      "Desire",
+      "Disappointment"
+    ],
+    "arousal": 4.531072616577148
+  },
+  "9751:0": {
+    "category": [
+      "Annoyance"
+    ],
+    "arousal": 3.0708556175231934
+  },
+  "9759:2": {
+    "category": [
+      "Gratitude"
+    ],
+    "arousal": 3.494331121444702
+  },
+  "9770:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.4330525398254395
+  },
+  "9807:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.200655698776245
+  },
+  "9823:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.184516191482544
+  },
+  "986:2": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.097087860107422
+  },
+  "9867:2": {
+    "category": [
+      "Desire",
+      "Gratitude",
+      "Relief"
+    ],
+    "arousal": 3.8053479194641113
+  },
+  "9906:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.126674175262451
+  },
+  "9912:0": {
+    "category": [],
+    "arousal": 3.43570613861084
+  },
+  "9922:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.2085325717926025
+  },
+  "9930:0": {
+    "category": [
+      "Neutral"
+    ],
+    "arousal": 3.0325934886932373
+  }
+}

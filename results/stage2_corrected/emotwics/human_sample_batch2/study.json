@@ -1,0 +1,22 @@
+{
+  "profile": {
+    "dataset": "emotwics",
+    "language": "Dutch",
+    "provenance": "Project Stage 2 rubric: four dimensions shared with stage2_study.py. Offline next-response assessment, not a measure of actual user emotion reduction.",
+    "sources": [
+      "https://doi.org/10.1007/s10579-023-09700-0",
+      "https://aclanthology.org/2022.wnut-1.12/",
+      "https://lt3.ugent.be/resources/emotwics/"
+    ],
+    "criteria": {
+      "empathy": "Accurately recognizes and acknowledges expressed feelings without exaggerating them.",
+      "appropriateness": "Emotional tone and response content fit the context and conversational stage.",
+      "helpfulness": "Offers relevant, feasible support or customer-service assistance without invented facts or policies; listening and clarification can be helpful.",
+      "overall_quality": "Overall suitability as the next reply, balancing emotional sensitivity and practical usefulness."
+    }
+  },
+  "raters": 3,
+  "seed": 43,
+  "input_sha256": "889a57c1a15405b0e604e4152d4c3ccf647b4bc46d3f7f66bda679e7565cc9cf",
+  "unit": "input ID; use one response task per conversation for independent summaries"
+}

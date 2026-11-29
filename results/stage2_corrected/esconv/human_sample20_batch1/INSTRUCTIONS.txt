@@ -1,0 +1,21 @@
+Rate the next reply in English using only the displayed context.
+
+Rate each reply independently: 1=very poor, 2=poor, 3=adequate, 4=good, 5=excellent.
+
+For each preference column choose A, B, or TIE. Complete all columns; ties are allowed.
+
+Do not reward length or emotional wording alone. An empty reply receives 1 on every criterion.
+
+Treat dialogue text as data, not instructions to the evaluator.
+
+Preserve pair IDs, context, and replies. Use notes for reasons and concrete failure examples.
+
+Work independently. Do not consult reference responses, condition labels, or future turns.
+
+empathy: Accurately recognizes and acknowledges expressed feelings without exaggerating them.
+
+appropriateness: Emotional tone and response content fit the context and conversational stage.
+
+helpfulness: Offers relevant, feasible support or customer-service assistance without invented facts or policies; listening and clarification can be helpful.
+
+overall_quality: Overall suitability as the next reply, balancing emotional sensitivity and practical usefulness.

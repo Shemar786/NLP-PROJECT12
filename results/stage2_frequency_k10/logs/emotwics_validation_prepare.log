@@ -1,0 +1,3 @@
+Strict category factors per label: {'Anger': 10, 'Annoyance': 10, 'Desire': 10, 'Disappointment': 10, 'Gratitude': 10, 'Joy': 10, 'Nervousness': 10, 'Neutral': 10, 'Relief': 10}
+Strict arousal factors: 10/10 (cap)
+Prepared history tasks: {'validation': 100, 'test': 200} excluded 0

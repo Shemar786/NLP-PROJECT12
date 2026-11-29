@@ -14,6 +14,7 @@ from collections import Counter
 import numpy as np
 from emotion_common import STAGE2,write_json,MASK
 from stage2_generate import STEERED
+from stage2_protocol import file_digest, unique, paired_mean
 
 SCORES=['empathy','appropriateness','helpfulness','coherence']
 PRIMARY=['category_predicted','intensity','combined']
@@ -56,8 +57,9 @@ def paired(a,b,metric,samples,seed):
     if len(ids)<2:return None
     d=np.array([da[i]-db[i] for i in ids]);rng=np.random.default_rng(seed)
     boot=np.array([d[rng.integers(0,len(d),len(d))].mean() for _ in range(samples)])
-    p=min(1.,2*min((boot<=0).mean(),(boot>=0).mean()))
-    return {'n':len(ids),'diff':float(d.mean()),'ci95':list(map(float,np.percentile(boot,[2.5,97.5]))),'p_boot':float(max(p,1/samples))}
+    null=np.array([(d*rng.choice([-1,1],len(d))).mean() for _ in range(samples)])
+    p=(1+np.sum(np.abs(null)>=abs(d.mean())-1e-12))/(samples+1)
+    return {'n':len(ids),'diff':float(d.mean()),'ci95':list(map(float,np.percentile(boot,[2.5,97.5]))),'p_permutation':float(p)}
 
 def holm(ps):
     order=np.argsort(ps);adj=np.empty(len(ps));running=0
@@ -75,22 +77,58 @@ def summarize(rows,args):
 def main(args):
     folder=STAGE2/args.split;rows=items(folder)
     if not rows:raise FileNotFoundError(f'No generations in {folder}')
+    unique(read(folder/'generations.jsonl'))
+    config=json.loads((folder/'generation_config.json').read_text())
+    if config.get('contract'):
+        protocol=json.loads((folder/'protocol.json').read_text())
+        expected={(c,a,i) for c,a in protocol['plan'] for i in protocol['sample']['ids']}
+        if set(unique(read(folder/'generations.jsonl')))!=expected:raise ValueError('Generation incomplete')
+        invalid=[r['key'] for r in rows if r['condition']!='random' and not r['judge_parsed']]
+        if invalid:
+            raise ValueError(f'{len(invalid)} missing/invalid judge ratings (examples: {invalid[:5]}). '
+                'Reparse saved judgments with stage2_judge.py --reparse-only, or rerun judging to retry failed keys. '
+                'Generation and recognition do not need to be repeated.')
+
     by,table=summarize(rows,args);out={'split':args.split,'table':table}
+
     base=by.get(('none',0.0)) or next(v for (c,a),v in by.items() if c=='none')
     base_coh=mean([r['coherence'] for r in base]);base_words=mean([r['words'] for r in base])
     if args.split=='validation':
         alpha={'none':0.,'prompt_gt':0.};why={}
+        recognition={}
+        if args.selection_metric=='recognition':
+            recognition_summary=json.loads((folder/'recognition_summary.json').read_text())
+            if config.get('contract') and recognition_summary.get('generation_sha256')!=file_digest(folder/'generations.jsonl'):
+                raise ValueError('Recognition summary refers to different generations')
+            recognition={(r['condition'],r['alpha']):r for r in recognition_summary['table']}
+
         for cond in STEERED:
+            if not any(t['condition']==cond for t in table):continue
             cands=[t for t in table if t['condition']==cond and t['composite'] is not None]
             ok=[t for t in cands if (t['coherence'] or 0)>=(base_coh or 0)-args.max_coherence_drop and base_words and .5<=t['words']/base_words<=2]
-            pick=max(ok or cands,key=lambda t:t['composite']) if cands else None
-            alpha[cond]=pick['alpha'] if pick else 1.;why[cond]={'composite':pick and pick['composite'],'guards_passed':bool(ok)}
+            if not ok:raise ValueError(f'No guarded validation candidate for {cond}; revise validation sweep')
+            if args.selection_metric=='recognition':
+                if any((cond,t['alpha']) not in recognition for t in ok):raise ValueError('Recognition results incomplete')
+                pick=max(ok,key=lambda t:(recognition[(cond,t['alpha'])]['macro_f1'],-abs(t['alpha'])))
+            else:pick=max(ok,key=lambda t:(t['composite'],-abs(t['alpha'])))
+            alpha[cond]=pick['alpha'];why[cond]={'composite':pick['composite'],'guards_passed':True,
+                'recognition_macro_f1':recognition.get((cond,pick['alpha']),{}).get('macro_f1')}
+
         # Controls inherit the setting of the deployment-like category condition they are matched to.
+        if 'category_predicted' not in alpha:raise ValueError('category_predicted required to freeze matched controls')
         alpha['shuffled_label']=alpha['random']=alpha['category_predicted']
-        frozen={'alpha':alpha,'selection':why,'rule':f'max validation composite; coherence >= none - {args.max_coherence_drop}; words within 0.5-2x none',
+        frozen={'alpha':alpha,'selection':why,'selection_metric':args.selection_metric,'rule':f'max validation {args.selection_metric}; coherence >= none - {args.max_coherence_drop}; words within 0.5-2x none',
                 'baseline':{'coherence':base_coh,'words':base_words},'n_validation_conversations':len({r['id'] for r in rows})}
-        if (STAGE2/'frozen_config.json').exists() and not args.overwrite_frozen:print('frozen_config.json exists; not overwritten (pass --overwrite-frozen)')
-        else:write_json(STAGE2/'frozen_config.json',frozen);print('Frozen:',alpha)
+        frozen['contract']=config.get('contract')
+        frozen['validation_files']={name:file_digest(folder/name) for name in
+            ['generation_config.json','generations.jsonl','judgments_pointwise.jsonl']+
+            (['recognition.jsonl','recognition_summary.json'] if args.selection_metric=='recognition' else [])}
+        path=STAGE2/'frozen_config.json'
+        if path.exists() and json.loads(path.read_text())!=frozen:
+            if (STAGE2/'test/generations.jsonl').exists() or not args.overwrite_frozen:
+                raise ValueError('Different frozen config exists; use a new output root (or --overwrite-frozen before test)')
+        write_json(path,frozen);print('Frozen:',alpha)
+
         out['frozen']=frozen
     else:
         comps={};pvals=[]
@@ -101,7 +139,7 @@ def main(args):
             if 'random' in {c for c,_ in by} and cond in STEERED:
                 rnd=[r for (c,a),rs in by.items() if c=='random' for r in rs];comps[cond]['vs_random']={m:paired(v,rnd,m,args.bootstrap,args.seed) for m in METRICS}
         primary=[(c,m) for c in PRIMARY if c in comps for m in ['empathy','appropriateness','helpfulness']]
-        ps=[comps[c]['vs_none'][m]['p_boot'] if comps[c]['vs_none'][m] else 1. for c,m in primary]
+        ps=[comps[c]['vs_none'][m]['p_permutation'] if comps[c]['vs_none'][m] else 1. for c,m in primary]
         for (c,m),q in zip(primary,holm(np.array(ps)) if ps else []):
             if comps[c]['vs_none'][m]:comps[c]['vs_none'][m]['p_holm']=float(q)
         out['comparisons']=comps;out['primary_family']=[f'{c}:{m}' for c,m in primary]
@@ -137,5 +175,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--split',choices=['validation','test'],required=True)
     p.add_argument('--max-coherence-drop',type=float,default=.5);p.add_argument('--bootstrap',type=int,default=2000);p.add_argument('--seed',type=int,default=42)
+    p.add_argument('--selection-metric',choices=['recognition','composite'],default='composite')
     p.add_argument('--overwrite-frozen',action='store_true')
     main(p.parse_args())

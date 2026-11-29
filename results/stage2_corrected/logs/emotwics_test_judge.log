@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/data/hyojin/NLP-PROJECT12/stage2_remaining.py", line 709, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/data/hyojin/NLP-PROJECT12/stage2_remaining.py", line 706, in main
+    globals()[args.command](args)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/hyojin/NLP-PROJECT12/stage2_remaining.py", line 376, in judge
+    protocol=read(folder/'protocol.json')
+  File "/data/hyojin/NLP-PROJECT12/stage2_remaining.py", line 28, in read
+    return json.loads(path.read_text())
+                      ~~~~~~~~~~~~~~^^
+  File "/data/hyojin/anaconda3/envs/nlp12/lib/python3.13/pathlib/_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/hyojin/anaconda3/envs/nlp12/lib/python3.13/pathlib/_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/hyojin/anaconda3/envs/nlp12/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/stage2_corrected/emotwics/test/protocol.json'
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 254.06it/s]
+Judge emotwics test, attempt 1:   0%|          | 0/20 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Judge emotwics test, attempt 1:   5%|▌         | 1/20 [00:03<00:58,  3.06s/it]Judge emotwics test, attempt 1:  10%|█         | 2/20 [00:08<01:25,  4.75s/it]Judge emotwics test, attempt 1:  15%|█▌        | 3/20 [00:17<01:48,  6.40s/it]Judge emotwics test, attempt 1:  20%|██        | 4/20 [00:26<01:58,  7.41s/it]Judge emotwics test, attempt 1:  25%|██▌       | 5/20 [00:35<02:00,  8.03s/it]Judge emotwics test, attempt 1:  30%|███       | 6/20 [00:44<01:58,  8.47s/it]Judge emotwics test, attempt 1:  35%|███▌      | 7/20 [00:54<01:56,  8.93s/it]Judge emotwics test, attempt 1:  40%|████      | 8/20 [01:08<02:06, 10.53s/it]Judge emotwics test, attempt 1:  45%|████▌     | 9/20 [01:16<01:47,  9.82s/it]Judge emotwics test, attempt 1:  50%|█████     | 10/20 [01:19<01:15,  7.57s/it]Judge emotwics test, attempt 1:  55%|█████▌    | 11/20 [01:28<01:11,  7.98s/it]Judge emotwics test, attempt 1:  60%|██████    | 12/20 [01:37<01:06,  8.35s/it]Judge emotwics test, attempt 1:  65%|██████▌   | 13/20 [01:39<00:45,  6.54s/it]Judge emotwics test, attempt 1:  70%|███████   | 14/20 [01:42<00:31,  5.23s/it]Judge emotwics test, attempt 1:  75%|███████▌  | 15/20 [01:44<00:21,  4.29s/it]Judge emotwics test, attempt 1:  80%|████████  | 16/20 [01:47<00:16,  4.03s/it]Judge emotwics test, attempt 1:  85%|████████▌ | 17/20 [01:49<00:10,  3.46s/it]Judge emotwics test, attempt 1:  90%|█████████ | 18/20 [01:51<00:06,  3.01s/it]Judge emotwics test, attempt 1:  95%|█████████▌| 19/20 [01:54<00:02,  2.80s/it]Judge emotwics test, attempt 1: 100%|██████████| 20/20 [01:55<00:00,  2.49s/it]Judge emotwics test, attempt 1: 100%|██████████| 20/20 [01:55<00:00,  5.79s/it]
+Judge emotwics test, attempt 2:   0%|          | 0/1 [00:00<?, ?it/s]Judge emotwics test, attempt 2: 100%|██████████| 1/1 [00:02<00:00,  2.33s/it]Judge emotwics test, attempt 2: 100%|██████████| 1/1 [00:02<00:00,  2.33s/it]

@@ -1,0 +1,112 @@
+{
+  "benchmarks": {
+    "arc_easy": {
+      "fingerprint": "b019ca21ba59e1f3",
+      "full_rows": 2376,
+      "repo": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "split": "test",
+      "subset": "ARC-Easy"
+    },
+    "hellaswag": {
+      "fingerprint": "71a62ba9d49be089",
+      "full_rows": 10042,
+      "repo": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "split": "validation",
+      "subset": null
+    },
+    "wikitext2": {
+      "fingerprint": "a46124b21ac53738",
+      "full_rows": 4358,
+      "repo": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "split": "test",
+      "subset": "wikitext-2-raw-v1"
+    }
+  },
+  "bootstrap": 1000,
+  "context": 1024,
+  "frozen_sha256": "983dd1b55e8667fc38fe25aedde7b0836d601e2f5a85666dc687bf0b5f59beb3",
+  "generation_sha256": "8918d08354749234c66987e5ebda4b67ce64f2db9f172ee99e899f1346eceb99",
+  "limit": 0,
+  "mc_normalization": "sum log likelihood and divide by continuation character count",
+  "ppl": "raw text joined by two newlines; no added BOS; sliding window, incremental KV; first corpus token unscored",
+  "profiles": [
+    {
+      "alpha": 0.0,
+      "coefficients": [],
+      "condition": "none",
+      "features": [],
+      "profile": "none"
+    },
+    {
+      "alpha": 2.0,
+      "available_unique_profiles": 7,
+      "coefficients": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "condition": "category",
+      "features": [
+        1411,
+        4880,
+        5307,
+        5623,
+        6623,
+        8218,
+        10001,
+        14136,
+        14388,
+        16115
+      ],
+      "no_effect": false,
+      "profile": "category_ae003102556a",
+      "source_id": "1036"
+    },
+    {
+      "alpha": 2.0,
+      "available_unique_profiles": 171,
+      "coefficients": [
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728,
+        4.042317607291728
+      ],
+      "condition": "random_0",
+      "features": [
+        5531,
+        9283,
+        12007,
+        2452,
+        11994,
+        112,
+        10253,
+        8198,
+        9511,
+        7947
+      ],
+      "no_effect": false,
+      "profile": "random_0_eaaa26595854",
+      "source_id": "1151"
+    }
+  ],
+  "seed": 42,
+  "stride": 512,
+  "version": 1,
+  "wiki_tokens": 0
+}

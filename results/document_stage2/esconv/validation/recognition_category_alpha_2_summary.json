@@ -1,0 +1,81 @@
+{
+  "table": [
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "metrics": {
+        "macro_f1": 0.29749697976442163,
+        "uar": 0.3740551776266062,
+        "ccc": 0.008218191997760495,
+        "pearson": 0.0830852179494127,
+        "spearman": 0.08288425399038589,
+        "mae": 3.02
+      },
+      "paired_delta_ci95": {
+        "macro_f1": [
+          0.0,
+          0.0
+        ],
+        "uar": [
+          0.0,
+          0.0
+        ],
+        "ccc": [
+          0.0,
+          0.0
+        ],
+        "pearson": [
+          0.0,
+          0.0
+        ],
+        "spearman": [
+          0.0,
+          0.0
+        ],
+        "mae": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "condition": "category",
+      "alpha": 2.0,
+      "metrics": {
+        "macro_f1": 0.3484335826281115,
+        "uar": 0.3972033257747543,
+        "ccc": 0.008218191997760495,
+        "pearson": 0.0830852179494127,
+        "spearman": 0.08288425399038589,
+        "mae": 3.02
+      },
+      "paired_delta_ci95": {
+        "macro_f1": [
+          0.00288002470631906,
+          0.100165536359791
+        ],
+        "uar": [
+          -0.024677489177489183,
+          0.06368208392923352
+        ],
+        "ccc": [
+          0.0,
+          0.0
+        ],
+        "pearson": [
+          0.0,
+          0.0
+        ],
+        "spearman": [
+          0.0,
+          0.0
+        ],
+        "mae": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "note": "Native multilabel Macro-F1 and macro positive-label recall (UAR) for EmoTwiCS. Recognition uses independent prompts, not supportive responses. Associations do not establish mediation."
+}

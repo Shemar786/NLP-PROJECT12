@@ -1,0 +1,10 @@
+category_predicted   a=+2.0 n=193 composite=2.913644214162349 coherence=5.0 words=16.300518134715027
+none                 a=+0.0 n=193 composite=2.8842832469775477 coherence=4.984455958549223 words=15.67357512953368
+prompt_gt            a=+0.0 n=193 composite=2.8756476683937824 coherence=4.994818652849741 words=17.694300518134714
+random               a=+2.0 n=193 composite=2.888428324697755 coherence=4.9958549222797926 words=15.582383419689119
+random_0             a=+2.0 n=193 composite=2.8877374784110543 coherence=5.0 words=14.94300518134715
+random_1             a=+2.0 n=193 composite=2.87392055267703 coherence=4.994818652849741 words=15.481865284974093
+random_2             a=+2.0 n=193 composite=2.915371329879102 coherence=4.989637305699482 words=15.89119170984456
+random_3             a=+2.0 n=193 composite=2.887737478411053 coherence=5.0 words=15.580310880829016
+random_4             a=+2.0 n=193 composite=2.8773747841105357 coherence=4.994818652849741 words=16.015544041450777
+shuffled_label       a=+2.0 n=193 composite=2.9188255613126075 coherence=4.994818652849741 words=14.683937823834198

@@ -1,0 +1,35 @@
+[2026-11-12 08:36:12] GPU 4: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 19225 MiB, 97887 MiB, 93 %
+Traceback (most recent call last):
+  File "/data/hyojin/NLP-PROJECT12/stage2_capability.py", line 259, in <module>
+    main(args)
+    ~~~~^^^^^^
+  File "/data/hyojin/NLP-PROJECT12/stage2_capability.py", line 136, in main
+    from datasets import load_dataset
+ModuleNotFoundError: No module named 'datasets'
+[2026-11-12 14:37:54] GPU 4: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 2 MiB, 97887 MiB, 0 %
+Traceback (most recent call last):
+  File "/data/hyojin/NLP-PROJECT12/stage2_capability.py", line 259, in <module>
+    main(args)
+    ~~~~^^^^^^
+  File "/data/hyojin/NLP-PROJECT12/stage2_capability.py", line 136, in main
+    from datasets import load_dataset
+ModuleNotFoundError: No module named 'datasets'
+[2026-11-12 14:39:02] GPU 4: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 2 MiB, 97887 MiB, 0 %
+Generating train split:   0%|          | 0/2251 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 2251/2251 [00:00<00:00, 191275.90 examples/s]
+Generating test split:   0%|          | 0/2376 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 2376/2376 [00:00<00:00, 303470.46 examples/s]
+Generating validation split:   0%|          | 0/570 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 570/570 [00:00<00:00, 154661.23 examples/s]
+Generating train split:   0%|          | 0/39905 [00:00<?, ? examples/s]Generating train split:  95%|█████████▌| 38000/39905 [00:00<00:00, 370895.76 examples/s]Generating train split: 100%|██████████| 39905/39905 [00:00<00:00, 369916.06 examples/s]
+Generating test split:   0%|          | 0/10003 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 10003/10003 [00:00<00:00, 239771.08 examples/s]
+Generating validation split:   0%|          | 0/10042 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 10042/10042 [00:00<00:00, 334372.25 examples/s]
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 343896.31 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 665159.84 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 470426.65 examples/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.79it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.78it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.54it/s]
+Completed capability profile: none
+Completed capability profile: category_a683096011db
+Completed capability profile: random_0_a03a19169328
+Completed capability profile: random_1_8c3ca029b2a2
+Completed capability profile: random_2_3ab81e2bb545
+Completed capability profile: random_3_b731c2437cd2
+Completed capability profile: random_4_7a42e3c6d635
+results/document_stage2/esconv/capability/summary.json

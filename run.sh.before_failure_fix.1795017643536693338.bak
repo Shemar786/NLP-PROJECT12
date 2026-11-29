@@ -1,0 +1,29 @@
+# #!/bin/zsh
+# set -e
+# cd "$(dirname "$0")"
+# if [[ ! -x .venv/bin/python ]]; then
+#   python3 -m venv .venv
+#   .venv/bin/python -m pip install --disable-pip-version-check -r requirements-lock.txt
+# fi
+# exec .venv/bin/python run_baselines.py
+
+export GPU=4 ENV_NAME=nlp12
+export LEGACY_ROOT=results/document_stage2
+export CORRECTED_ROOT=results/stage2_corrected
+
+# Complete one dataset
+bash scripts/run_stage2_remaining.sh all esconv
+bash scripts/run_stage2_remaining.sh all emotwics
+
+# Missing response-quality judgments only
+SPLIT=test bash scripts/run_stage2_remaining.sh judge both
+
+# Missing reference metrics on saved responses only
+SPLIT=test bash scripts/run_stage2_remaining.sh metrics both
+
+# Capability benchmarks, importing compatible saved predictions first
+bash scripts/run_stage2_remaining.sh capability both
+
+# Aggregate saved outputs and refresh completion status
+SPLIT=test bash scripts/run_stage2_remaining.sh aggregate both
+bash scripts/run_stage2_remaining.sh audit

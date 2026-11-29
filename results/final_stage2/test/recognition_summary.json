@@ -1,0 +1,262 @@
+{
+  "generation_sha256": "a6fc69694b8d88771b8dd9270a7b6c73d8b1abbab9d6eba77513e6792b9d5060",
+  "table": [
+    {
+      "condition": "category_predicted",
+      "alpha": 2.0,
+      "n": 193,
+      "macro_f1": 0.33607390652400443,
+      "uar": 0.45568662247507696,
+      "accuracy": 0.29015544041450775,
+      "intensity_mae": 2.9533678756476682,
+      "intensity_ccc": -0.0044738705724980616,
+      "accuracy_vs_none": {
+        "n": 193,
+        "difference": 0.010362694300518135,
+        "ci95": [
+          -0.015544041450777202,
+          0.03626943005181347
+        ],
+        "p_permutation": 0.6826586706646677
+      },
+      "mae_vs_none": {
+        "n": 193,
+        "difference": 0.02072538860103627,
+        "ci95": [
+          0.0,
+          0.06217616580310881
+        ],
+        "p_permutation": 1.0
+      },
+      "macro_f1_vs_none": {
+        "difference": 0.02431269476279263,
+        "ci95": [
+          -0.019947770731547385,
+          0.08043656061978874
+        ],
+        "p_permutation": 0.3213393303348326
+      }
+    },
+    {
+      "condition": "none",
+      "alpha": 0.0,
+      "n": 193,
+      "macro_f1": 0.3117612117612118,
+      "uar": 0.41457452546235884,
+      "accuracy": 0.27979274611398963,
+      "intensity_mae": 2.9326424870466323,
+      "intensity_ccc": -0.00015806171180833897
+    },
+    {
+      "condition": "random_0",
+      "alpha": 2.0,
+      "n": 193,
+      "macro_f1": 0.3179418855475193,
+      "uar": 0.4114689354002471,
+      "accuracy": 0.27461139896373055,
+      "intensity_mae": 2.9326424870466323,
+      "intensity_ccc": -0.00015806171180833897,
+      "accuracy_vs_none": {
+        "n": 193,
+        "difference": -0.0051813471502590676,
+        "ci95": [
+          -0.015544041450777202,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "mae_vs_none": {
+        "n": 193,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "macro_f1_vs_none": {
+        "difference": 0.006180673786307489,
+        "ci95": [
+          -0.007349276032531865,
+          0.03219716419622934
+        ]
+      }
+    },
+    {
+      "condition": "random_1",
+      "alpha": 2.0,
+      "n": 193,
+      "macro_f1": 0.31763486223416537,
+      "uar": 0.4114689354002471,
+      "accuracy": 0.27461139896373055,
+      "intensity_mae": 2.9326424870466323,
+      "intensity_ccc": -0.00015806171180833897,
+      "accuracy_vs_none": {
+        "n": 193,
+        "difference": -0.0051813471502590676,
+        "ci95": [
+          -0.025906735751295335,
+          0.010362694300518135
+        ],
+        "p_permutation": 1.0
+      },
+      "mae_vs_none": {
+        "n": 193,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "macro_f1_vs_none": {
+        "difference": 0.005873650472953573,
+        "ci95": [
+          -0.010201174961545252,
+          0.03167698795805556
+        ]
+      }
+    },
+    {
+      "condition": "random_2",
+      "alpha": 2.0,
+      "n": 193,
+      "macro_f1": 0.32037907268170424,
+      "uar": 0.41457452546235884,
+      "accuracy": 0.27979274611398963,
+      "intensity_mae": 2.9326424870466323,
+      "intensity_ccc": -0.00015806171180833897,
+      "accuracy_vs_none": {
+        "n": 193,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "mae_vs_none": {
+        "n": 193,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "macro_f1_vs_none": {
+        "difference": 0.008617860920492437,
+        "ci95": [
+          -0.0013706776929623577,
+          0.030784166724981032
+        ]
+      }
+    },
+    {
+      "condition": "random_3",
+      "alpha": 2.0,
+      "n": 193,
+      "macro_f1": 0.32030710679619057,
+      "uar": 0.42788419715712367,
+      "accuracy": 0.29015544041450775,
+      "intensity_mae": 2.9326424870466323,
+      "intensity_ccc": -0.00015806171180833897,
+      "accuracy_vs_none": {
+        "n": 193,
+        "difference": 0.010362694300518135,
+        "ci95": [
+          0.0,
+          0.025906735751295335
+        ],
+        "p_permutation": 0.4867566216891554
+      },
+      "mae_vs_none": {
+        "n": 193,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "macro_f1_vs_none": {
+        "difference": 0.008545895034978768,
+        "ci95": [
+          0.0003260911190384769,
+          0.02075451174357965
+        ]
+      }
+    },
+    {
+      "condition": "random_4",
+      "alpha": 2.0,
+      "n": 193,
+      "macro_f1": 0.3290080770600251,
+      "uar": 0.4330862779894566,
+      "accuracy": 0.2849740932642487,
+      "intensity_mae": 2.9326424870466323,
+      "intensity_ccc": -0.00015806171180833897,
+      "accuracy_vs_none": {
+        "n": 193,
+        "difference": 0.0051813471502590676,
+        "ci95": [
+          -0.010362694300518135,
+          0.025906735751295335
+        ],
+        "p_permutation": 1.0
+      },
+      "mae_vs_none": {
+        "n": 193,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "macro_f1_vs_none": {
+        "difference": 0.017246865298813308,
+        "ci95": [
+          -0.008602077451914153,
+          0.07474820921520917
+        ]
+      }
+    },
+    {
+      "condition": "shuffled_label",
+      "alpha": 2.0,
+      "n": 193,
+      "macro_f1": 0.31501210653753026,
+      "uar": 0.41768011552447065,
+      "accuracy": 0.2849740932642487,
+      "intensity_mae": 2.9326424870466323,
+      "intensity_ccc": -0.00015806171180833897,
+      "accuracy_vs_none": {
+        "n": 193,
+        "difference": 0.0051813471502590676,
+        "ci95": [
+          0.0,
+          0.015544041450777202
+        ],
+        "p_permutation": 1.0
+      },
+      "mae_vs_none": {
+        "n": 193,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_permutation": 1.0
+      },
+      "macro_f1_vs_none": {
+        "difference": 0.003250894776318458,
+        "ci95": [
+          -0.0006107493803287706,
+          0.009560303714439052
+        ]
+      }
+    }
+  ],
+  "note": "Category is primary; ESConv intensity is exploratory. Recognition changes do not establish causal mediation."
+}

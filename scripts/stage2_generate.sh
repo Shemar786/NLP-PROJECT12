@@ -6,7 +6,7 @@
 #      BATCH=8  MAX_NEW_TOKENS=80  GPU=1  DEVICE  DTYPE  MODEL_DIR  SAE_DIR
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 SPLIT="${SPLIT:-validation}"; ALPHAS="${ALPHAS:--2 -1 1 2}"; RANDOM_SETS="${RANDOM_SETS:-5}"; BATCH="${BATCH:-8}"; MAX_NEW_TOKENS="${MAX_NEW_TOKENS:-80}"
-[[ "$SPLIT" == test && ! -f "${EMOTION_RESULTS:-results}/stage2/frozen_config.json" ]] && { echo "Run the validation stage first (frozen_config.json missing)" >&2; exit 1; }
+[[ "$SPLIT" == test && ! -f "${EMOTION_STAGE2_ROOT:-${EMOTION_RESULTS:-results}/stage2}/frozen_config.json" ]] && { echo "Run the validation stage first (frozen_config.json missing)" >&2; exit 1; }
 extra=(--unit "${STEER_UNIT:-sd}"); [[ -n "${N:-}" ]] && extra+=(--n "$N"); [[ -n "${LAYER:-}" ]] && extra+=(--layer "$LAYER"); [[ -n "${CONDITIONS:-}" ]] && extra+=(--conditions $CONDITIONS)
 use_gpu; gemma_args
 log "generate $SPLIT"

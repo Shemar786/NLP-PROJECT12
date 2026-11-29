@@ -1,0 +1,28 @@
+{
+  "category_counts": {
+    "anger": 10,
+    "anxiety": 10,
+    "depression": 10,
+    "disgust": 0,
+    "fear": 10,
+    "sadness": 10,
+    "shame": 0
+  },
+  "intensity_count": 0,
+  "unavailable_category_fallback": "no category intervention",
+  "intensity_construct": "initial_intensity",
+  "stage1_counts": {
+    "intensity": 0,
+    "category": 138,
+    "both": 0,
+    "none": 8617
+  },
+  "supported_conditions": [
+    "none",
+    "category",
+    "random",
+    "oracle_category",
+    "oracle_joint"
+  ],
+  "warning": "Do not interpret unavailable ESConv intensity/joint conditions as measured null effects."
+}
