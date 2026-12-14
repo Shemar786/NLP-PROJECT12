@@ -4,10 +4,6 @@ Project by Jin Jon and Shemar Stewart.
 
 The study retains the proposal's two questions: how emotion category and intensity are represented internally, and whether steering those representations improves empathy and response quality.
 
-## Progress report
-
-`NLP_Project_Progress_Report.tex` is a standalone LaTeX document with task definition, finalized dataset details, measured initial results, methodology, the final experimental plan, and references. It compiles with standard LaTeX packages. Both task datasets have been downloaded and audited. Licensed Gemma activation collection is the next experimental milestone; the report distinguishes completed lexical baselines from planned representation and steering experiments.
-
 ## Local experiments
 
 The completed runs used an Apple M2 Pro MacBook with 16 GB memory and CPU execution. PyTorch reported MPS unavailable in that runtime. ESConv has five split seeds; EmoTwiCS preserves the release's temporal test split and a training-only validation holdout. Emotion-category targets and intensity/arousal targets remain specific to each corpus.
